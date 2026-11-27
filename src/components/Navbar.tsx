@@ -26,10 +26,10 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-3">
         <a href={`${base}index.html`} className="flex items-center gap-2.5 text-slate-900">
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-white font-serif-reader font-bold text-lg">
-            L
+            E
           </div>
           <div>
-            <span className="font-bold tracking-tight text-lg">Litera Vocab</span>
+            <span className="font-bold tracking-tight text-lg">English Literature</span>
             <span className="hidden md:inline-block ml-2 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
               Graded Classics
             </span>

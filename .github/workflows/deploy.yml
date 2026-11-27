@@ -1,4 +1,4 @@
-name: Deploy Litera Vocab to GitHub Pages
+name: Deploy English Literature to GitHub Pages
 
 on:
   push:

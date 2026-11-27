@@ -1,4 +1,4 @@
-# Litera Vocab
+# English Literature
 
 Web bacaan bahasa Inggris bertingkat (*graded reading*) berbasis buku klasik *public domain* untuk meningkatkan penguasaan *vocabulary* secara kontekstual. Dirancang **Static-First** untuk di-host gratis di **GitHub Pages**.
 
