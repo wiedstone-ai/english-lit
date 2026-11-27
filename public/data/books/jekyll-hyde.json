@@ -1,0 +1,5523 @@
+{
+  "id": "jekyll-hyde",
+  "title": "Dr. Jekyll and Mr. Hyde",
+  "author": "Robert Louis Stevenson",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 90,
+  "estimatedTime": "5 - 6 jam",
+  "coverColor": "amber",
+  "description": "Thriller psikologis klasik dengan gaya bahasa analitis dan formal. Cocok untuk meningkatkan penguasaan kosakata tingkat B2 dan persiapan TOEFL.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Chapter I: Story of the Door (Excerpt)",
+      "uniqueLemmas": [
+        "a",
+        "acquaintance",
+        "act",
+        "affection",
+        "after",
+        "almost",
+        "alone",
+        "an",
+        "and",
+        "any",
+        "approv",
+        "at",
+        "austere",
+        "backward",
+        "be",
+        "beacon",
+        "brother",
+        "but",
+        "by",
+        "cain",
+        "character",
+        "cold",
+        "countenance",
+        "cros",
+        "devil",
+        "dinner",
+        "discourse",
+        "door",
+        "down",
+        "drank",
+        "dreary",
+        "dusty",
+        "embarras",
+        "eminently",
+        "enjoy",
+        "envy",
+        "establish",
+        "extremity",
+        "eye",
+        "face",
+        "find",
+        "for",
+        "fortune",
+        "frequently",
+        "friendly",
+        "friendship",
+        "from",
+        "gin",
+        "go",
+        "good",
+        "grow",
+        "have",
+        "he",
+        "help",
+        "heresy",
+        "high",
+        "himself",
+        "his",
+        "human",
+        "i",
+        "in",
+        "inclin",
+        "incline",
+        "inde",
+        "influence",
+        "into",
+        "involv",
+        "it",
+        "its",
+        "last",
+        "lawyer",
+        "lean",
+        "let",
+        "life",
+        "light",
+        "live",
+        "long",
+        "loudly",
+        "lovable",
+        "man",
+        "meeting",
+        "misdeed",
+        "more",
+        "mortify",
+        "mr",
+        "my",
+        "never",
+        "no",
+        "not",
+        "of",
+        "often",
+        "once",
+        "one",
+        "only",
+        "other",
+        "own",
+        "pressure",
+        "quaintly",
+        "rather",
+        "remarkably",
+        "reprove",
+        "reputable",
+        "rug",
+        "say",
+        "scanty",
+        "sentiment",
+        "silent",
+        "slow",
+        "smile",
+        "somehow",
+        "someth",
+        "sometime",
+        "sought",
+        "speak",
+        "spirit",
+        "steadfast",
+        "symbol",
+        "talk",
+        "taste",
+        "than",
+        "that",
+        "the",
+        "theatre",
+        "their",
+        "these",
+        "this",
+        "though",
+        "to",
+        "tolerance",
+        "twenty",
+        "used",
+        "utterson",
+        "vintage",
+        "way",
+        "when",
+        "which",
+        "wine",
+        "with",
+        "wonder",
+        "year",
+        "yet"
+      ],
+      "paragraphs": [
+        {
+          "raw": "Mr. Utterson the lawyer was a man of a rugged countenance that was never lighted by a smile; cold, scanty and embarrassed in discourse; backward in sentiment; lean, long, dusty, dreary and yet somehow lovable.",
+          "tokens": [
+            {
+              "t": "Mr",
+              "w": true,
+              "l": "mr",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Utterson",
+              "w": true,
+              "l": "utterson",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lawyer",
+              "w": true,
+              "l": "lawyer",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "man",
+              "w": true,
+              "l": "man",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "rugged",
+              "w": true,
+              "l": "rug",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "countenance",
+              "w": true,
+              "l": "countenance",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "that",
+              "w": true,
+              "l": "that",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "never",
+              "w": true,
+              "l": "never",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lighted",
+              "w": true,
+              "l": "light",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "by",
+              "w": true,
+              "l": "by",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "smile",
+              "w": true,
+              "l": "smile",
+              "c": false
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "cold",
+              "w": true,
+              "l": "cold",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "scanty",
+              "w": true,
+              "l": "scanty",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "embarrassed",
+              "w": true,
+              "l": "embarras",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "discourse",
+              "w": true,
+              "l": "discourse",
+              "c": false
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "backward",
+              "w": true,
+              "l": "backward",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sentiment",
+              "w": true,
+              "l": "sentiment",
+              "c": false
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lean",
+              "w": true,
+              "l": "lean",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "long",
+              "w": true,
+              "l": "long",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "dusty",
+              "w": true,
+              "l": "dusty",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "dreary",
+              "w": true,
+              "l": "dreary",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "yet",
+              "w": true,
+              "l": "yet",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "somehow",
+              "w": true,
+              "l": "somehow",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lovable",
+              "w": true,
+              "l": "lovable",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        },
+        {
+          "raw": "At friendly meetings, and when the wine was to his taste, something eminently human beaconed from his eye; something indeed which never found its way into his talk, but which spoke not only in these silent symbols of the after-dinner face, but more often and loudly in the acts of his life.",
+          "tokens": [
+            {
+              "t": "At",
+              "w": true,
+              "l": "at",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "friendly",
+              "w": true,
+              "l": "friendly",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "meetings",
+              "w": true,
+              "l": "meeting",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "when",
+              "w": true,
+              "l": "when",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "wine",
+              "w": true,
+              "l": "wine",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "taste",
+              "w": true,
+              "l": "taste",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "something",
+              "w": true,
+              "l": "someth",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "eminently",
+              "w": true,
+              "l": "eminently",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "human",
+              "w": true,
+              "l": "human",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "beaconed",
+              "w": true,
+              "l": "beacon",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "from",
+              "w": true,
+              "l": "from",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "eye",
+              "w": true,
+              "l": "eye",
+              "c": true
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "something",
+              "w": true,
+              "l": "someth",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "indeed",
+              "w": true,
+              "l": "inde",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "which",
+              "w": true,
+              "l": "which",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "never",
+              "w": true,
+              "l": "never",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "found",
+              "w": true,
+              "l": "find",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "its",
+              "w": true,
+              "l": "its",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "way",
+              "w": true,
+              "l": "way",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "into",
+              "w": true,
+              "l": "into",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "talk",
+              "w": true,
+              "l": "talk",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "but",
+              "w": true,
+              "l": "but",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "which",
+              "w": true,
+              "l": "which",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "spoke",
+              "w": true,
+              "l": "speak",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "not",
+              "w": true,
+              "l": "not",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "only",
+              "w": true,
+              "l": "only",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "these",
+              "w": true,
+              "l": "these",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "silent",
+              "w": true,
+              "l": "silent",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "symbols",
+              "w": true,
+              "l": "symbol",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "after",
+              "w": true,
+              "l": "after",
+              "c": true
+            },
+            {
+              "t": "-",
+              "w": false
+            },
+            {
+              "t": "dinner",
+              "w": true,
+              "l": "dinner",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "face",
+              "w": true,
+              "l": "face",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "but",
+              "w": true,
+              "l": "but",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "more",
+              "w": true,
+              "l": "more",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "often",
+              "w": true,
+              "l": "often",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "loudly",
+              "w": true,
+              "l": "loudly",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "acts",
+              "w": true,
+              "l": "act",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "life",
+              "w": true,
+              "l": "life",
+              "c": true
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        },
+        {
+          "raw": "He was austere with himself; drank gin when he was alone, to mortify a taste for vintages; and though he enjoyed the theatre, had not crossed the doors of one for twenty years. But he had an approved tolerance for others; sometimes wondering, almost with envy, at the high pressure of spirits involved in their misdeeds; and in any extremity inclined to help rather than to reprove.",
+          "tokens": [
+            {
+              "t": "He",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "austere",
+              "w": true,
+              "l": "austere",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "with",
+              "w": true,
+              "l": "with",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "himself",
+              "w": true,
+              "l": "himself",
+              "c": false
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "drank",
+              "w": true,
+              "l": "drank",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "gin",
+              "w": true,
+              "l": "gin",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "when",
+              "w": true,
+              "l": "when",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "he",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "alone",
+              "w": true,
+              "l": "alone",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "mortify",
+              "w": true,
+              "l": "mortify",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "taste",
+              "w": true,
+              "l": "taste",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "for",
+              "w": true,
+              "l": "for",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "vintages",
+              "w": true,
+              "l": "vintage",
+              "c": false
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "though",
+              "w": true,
+              "l": "though",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "he",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "enjoyed",
+              "w": true,
+              "l": "enjoy",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "theatre",
+              "w": true,
+              "l": "theatre",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "had",
+              "w": true,
+              "l": "have",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "not",
+              "w": true,
+              "l": "not",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "crossed",
+              "w": true,
+              "l": "cros",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "doors",
+              "w": true,
+              "l": "door",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "one",
+              "w": true,
+              "l": "one",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "for",
+              "w": true,
+              "l": "for",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "twenty",
+              "w": true,
+              "l": "twenty",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "years",
+              "w": true,
+              "l": "year",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "But",
+              "w": true,
+              "l": "but",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "he",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "had",
+              "w": true,
+              "l": "have",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "an",
+              "w": true,
+              "l": "an",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "approved",
+              "w": true,
+              "l": "approv",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "tolerance",
+              "w": true,
+              "l": "tolerance",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "for",
+              "w": true,
+              "l": "for",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "others",
+              "w": true,
+              "l": "other",
+              "c": true
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sometimes",
+              "w": true,
+              "l": "sometime",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "wondering",
+              "w": true,
+              "l": "wonder",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "almost",
+              "w": true,
+              "l": "almost",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "with",
+              "w": true,
+              "l": "with",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "envy",
+              "w": true,
+              "l": "envy",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "at",
+              "w": true,
+              "l": "at",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "high",
+              "w": true,
+              "l": "high",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "pressure",
+              "w": true,
+              "l": "pressure",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "spirits",
+              "w": true,
+              "l": "spirit",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "involved",
+              "w": true,
+              "l": "involv",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "their",
+              "w": true,
+              "l": "their",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "misdeeds",
+              "w": true,
+              "l": "misdeed",
+              "c": false
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "any",
+              "w": true,
+              "l": "any",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "extremity",
+              "w": true,
+              "l": "extremity",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "inclined",
+              "w": true,
+              "l": "inclin",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "help",
+              "w": true,
+              "l": "help",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "rather",
+              "w": true,
+              "l": "rather",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "than",
+              "w": true,
+              "l": "than",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "reprove",
+              "w": true,
+              "l": "reprove",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        },
+        {
+          "raw": "\"I incline to Cain's heresy,\" he used to say quaintly: \"I let my brother go to the devil in his own way.\" In this character, it was frequently his fortune to be the last reputable acquaintance and the last good influence in the lives of down-going men.",
+          "tokens": [
+            {
+              "t": "\"",
+              "w": false
+            },
+            {
+              "t": "I",
+              "w": true,
+              "l": "i",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "incline",
+              "w": true,
+              "l": "incline",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Cain's",
+              "w": true,
+              "l": "cain",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "heresy",
+              "w": true,
+              "l": "heresy",
+              "c": false
+            },
+            {
+              "t": ",\"",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "he",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "used",
+              "w": true,
+              "l": "used",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "say",
+              "w": true,
+              "l": "say",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "quaintly",
+              "w": true,
+              "l": "quaintly",
+              "c": false
+            },
+            {
+              "t": ":",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "\"",
+              "w": false
+            },
+            {
+              "t": "I",
+              "w": true,
+              "l": "i",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "let",
+              "w": true,
+              "l": "let",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "my",
+              "w": true,
+              "l": "my",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "brother",
+              "w": true,
+              "l": "brother",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "go",
+              "w": true,
+              "l": "go",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "devil",
+              "w": true,
+              "l": "devil",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "own",
+              "w": true,
+              "l": "own",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "way",
+              "w": true,
+              "l": "way",
+              "c": true
+            },
+            {
+              "t": ".\"",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "In",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "this",
+              "w": true,
+              "l": "this",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "character",
+              "w": true,
+              "l": "character",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "it",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "frequently",
+              "w": true,
+              "l": "frequently",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "fortune",
+              "w": true,
+              "l": "fortune",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "be",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "last",
+              "w": true,
+              "l": "last",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "reputable",
+              "w": true,
+              "l": "reputable",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "acquaintance",
+              "w": true,
+              "l": "acquaintance",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "last",
+              "w": true,
+              "l": "last",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "good",
+              "w": true,
+              "l": "good",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "influence",
+              "w": true,
+              "l": "influence",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lives",
+              "w": true,
+              "l": "live",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "down",
+              "w": true,
+              "l": "down",
+              "c": true
+            },
+            {
+              "t": "-",
+              "w": false
+            },
+            {
+              "t": "going",
+              "w": true,
+              "l": "go",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "men",
+              "w": true,
+              "l": "man",
+              "c": true
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        },
+        {
+          "raw": "It is no wonder that his friendship was sought after; and though his affection was slow to grow, it was remarkably steadfast when once established.",
+          "tokens": [
+            {
+              "t": "It",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "is",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "no",
+              "w": true,
+              "l": "no",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "wonder",
+              "w": true,
+              "l": "wonder",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "that",
+              "w": true,
+              "l": "that",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "friendship",
+              "w": true,
+              "l": "friendship",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sought",
+              "w": true,
+              "l": "sought",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "after",
+              "w": true,
+              "l": "after",
+              "c": true
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "though",
+              "w": true,
+              "l": "though",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "affection",
+              "w": true,
+              "l": "affection",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "slow",
+              "w": true,
+              "l": "slow",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "grow",
+              "w": true,
+              "l": "grow",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "it",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "remarkably",
+              "w": true,
+              "l": "remarkably",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "steadfast",
+              "w": true,
+              "l": "steadfast",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "when",
+              "w": true,
+              "l": "when",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "once",
+              "w": true,
+              "l": "once",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "established",
+              "w": true,
+              "l": "establish",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch-2",
+      "title": "Chapter II: Search for Mr. Hyde (Excerpt)",
+      "uniqueLemmas": [
+        "a",
+        "absence",
+        "all",
+        "and",
+        "any",
+        "as",
+        "assistance",
+        "away",
+        "bachelor",
+        "be",
+        "bed",
+        "benefactor",
+        "both",
+        "brow",
+        "business",
+        "but",
+        "by",
+        "c",
+        "calendar",
+        "candle",
+        "case",
+        "charge",
+        "church",
+        "clock",
+        "close",
+        "cloth",
+        "cloud",
+        "come",
+        "content",
+        "custom",
+        "customary",
+        "d",
+        "decease",
+        "delay",
+        "desk",
+        "dinner",
+        "disappearance",
+        "divinity",
+        "document",
+        "down",
+        "dr",
+        "dry",
+        "edward",
+        "endors",
+        "envelope",
+        "even",
+        "exceed",
+        "eyesore",
+        "f",
+        "fanciful",
+        "fire",
+        "for",
+        "friend",
+        "from",
+        "further",
+        "go",
+        "gratefully",
+        "hand",
+        "have",
+        "he",
+        "henry",
+        "him",
+        "his",
+        "holograph",
+        "home",
+        "hour",
+        "house",
+        "however",
+        "hyde",
+        "immodest",
+        "in",
+        "into",
+        "it",
+        "its",
+        "jekyll",
+        "l",
+        "lawyer",
+        "least",
+        "lend",
+        "life",
+        "ll",
+        "long",
+        "lover",
+        "m",
+        "make",
+        "meal",
+        "month",
+        "most",
+        "mr",
+        "neighbour",
+        "night",
+        "not",
+        "now",
+        "of",
+        "offend",
+        "on",
+        "only",
+        "open",
+        "or",
+        "out",
+        "over",
+        "part",
+        "pass",
+        "period",
+        "possession",
+        "private",
+        "provid",
+        "r",
+        "rang",
+        "read",
+        "refus",
+        "relish",
+        "room",
+        "s",
+        "safe",
+        "sane",
+        "say",
+        "shoe",
+        "should",
+        "side",
+        "sit",
+        "soberly",
+        "sombre",
+        "some",
+        "soon",
+        "spirit",
+        "step",
+        "study",
+        "sunday",
+        "take",
+        "that",
+        "the",
+        "there",
+        "this",
+        "though",
+        "three",
+        "to",
+        "twelve",
+        "unexplain",
+        "until",
+        "up",
+        "utterson",
+        "volume",
+        "when",
+        "whom",
+        "will",
+        "with",
+        "without",
+        "would"
+      ],
+      "paragraphs": [
+        {
+          "raw": "That evening Mr. Utterson came home to his bachelor house in sombre spirits and sat down to dinner without relish. It was his custom of a Sunday, when this meal was over, to sit close by the fire, a volume of some dry divinity on his reading desk, until the clock of the neighbouring church rang out the hour of twelve, when he would go soberly and gratefully to bed.",
+          "tokens": [
+            {
+              "t": "That",
+              "w": true,
+              "l": "that",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "evening",
+              "w": true,
+              "l": "even",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Mr",
+              "w": true,
+              "l": "mr",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Utterson",
+              "w": true,
+              "l": "utterson",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "came",
+              "w": true,
+              "l": "come",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "home",
+              "w": true,
+              "l": "home",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "bachelor",
+              "w": true,
+              "l": "bachelor",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "house",
+              "w": true,
+              "l": "house",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sombre",
+              "w": true,
+              "l": "sombre",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "spirits",
+              "w": true,
+              "l": "spirit",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sat",
+              "w": true,
+              "l": "sit",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "down",
+              "w": true,
+              "l": "down",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "dinner",
+              "w": true,
+              "l": "dinner",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "without",
+              "w": true,
+              "l": "without",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "relish",
+              "w": true,
+              "l": "relish",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "It",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "custom",
+              "w": true,
+              "l": "custom",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Sunday",
+              "w": true,
+              "l": "sunday",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "when",
+              "w": true,
+              "l": "when",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "this",
+              "w": true,
+              "l": "this",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "meal",
+              "w": true,
+              "l": "meal",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "over",
+              "w": true,
+              "l": "over",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sit",
+              "w": true,
+              "l": "sit",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "close",
+              "w": true,
+              "l": "close",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "by",
+              "w": true,
+              "l": "by",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "fire",
+              "w": true,
+              "l": "fire",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "volume",
+              "w": true,
+              "l": "volume",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "some",
+              "w": true,
+              "l": "some",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "dry",
+              "w": true,
+              "l": "dry",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "divinity",
+              "w": true,
+              "l": "divinity",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "on",
+              "w": true,
+              "l": "on",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "reading",
+              "w": true,
+              "l": "read",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "desk",
+              "w": true,
+              "l": "desk",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "until",
+              "w": true,
+              "l": "until",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "clock",
+              "w": true,
+              "l": "clock",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "neighbouring",
+              "w": true,
+              "l": "neighbour",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "church",
+              "w": true,
+              "l": "church",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "rang",
+              "w": true,
+              "l": "rang",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "out",
+              "w": true,
+              "l": "out",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "hour",
+              "w": true,
+              "l": "hour",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "twelve",
+              "w": true,
+              "l": "twelve",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "when",
+              "w": true,
+              "l": "when",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "he",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "would",
+              "w": true,
+              "l": "would",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "go",
+              "w": true,
+              "l": "go",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "soberly",
+              "w": true,
+              "l": "soberly",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "gratefully",
+              "w": true,
+              "l": "gratefully",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "bed",
+              "w": true,
+              "l": "bed",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        },
+        {
+          "raw": "On this night, however, as soon as the cloth was taken away, he took up a candle and went into his business room. There he opened his safe, took from the most private part of it a document endorsed on the envelope as Dr. Jekyll's Will, and sat down with a clouded brow to study its contents.",
+          "tokens": [
+            {
+              "t": "On",
+              "w": true,
+              "l": "on",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "this",
+              "w": true,
+              "l": "this",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "night",
+              "w": true,
+              "l": "night",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "however",
+              "w": true,
+              "l": "however",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "as",
+              "w": true,
+              "l": "as",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "soon",
+              "w": true,
+              "l": "soon",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "as",
+              "w": true,
+              "l": "as",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "cloth",
+              "w": true,
+              "l": "cloth",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "taken",
+              "w": true,
+              "l": "take",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "away",
+              "w": true,
+              "l": "away",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "he",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "took",
+              "w": true,
+              "l": "take",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "up",
+              "w": true,
+              "l": "up",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "candle",
+              "w": true,
+              "l": "candle",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "went",
+              "w": true,
+              "l": "go",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "into",
+              "w": true,
+              "l": "into",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "business",
+              "w": true,
+              "l": "business",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "room",
+              "w": true,
+              "l": "room",
+              "c": true
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "There",
+              "w": true,
+              "l": "there",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "he",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "opened",
+              "w": true,
+              "l": "open",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "safe",
+              "w": true,
+              "l": "safe",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "took",
+              "w": true,
+              "l": "take",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "from",
+              "w": true,
+              "l": "from",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "most",
+              "w": true,
+              "l": "most",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "private",
+              "w": true,
+              "l": "private",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "part",
+              "w": true,
+              "l": "part",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "it",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "document",
+              "w": true,
+              "l": "document",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "endorsed",
+              "w": true,
+              "l": "endors",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "on",
+              "w": true,
+              "l": "on",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "envelope",
+              "w": true,
+              "l": "envelope",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "as",
+              "w": true,
+              "l": "as",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Dr",
+              "w": true,
+              "l": "dr",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Jekyll's",
+              "w": true,
+              "l": "jekyll",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Will",
+              "w": true,
+              "l": "will",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sat",
+              "w": true,
+              "l": "sit",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "down",
+              "w": true,
+              "l": "down",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "with",
+              "w": true,
+              "l": "with",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "clouded",
+              "w": true,
+              "l": "cloud",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "brow",
+              "w": true,
+              "l": "brow",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "study",
+              "w": true,
+              "l": "study",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "its",
+              "w": true,
+              "l": "its",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "contents",
+              "w": true,
+              "l": "content",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        },
+        {
+          "raw": "The will was holograph, for Mr. Utterson, though he took charge of it now that it was made, had refused to lend the least assistance in the making of it; it provided not only that, in case of the decease of Henry Jekyll, M.D., D.C.L., LL.D., F.R.S., all his possessions were to pass into the hands of his \"friend and benefactor Edward Hyde,\" but that in case of Dr. Jekyll's \"disappearance or unexplained absence for any period exceeding three calendar months,\" the said Edward Hyde should step into the said Henry Jekyll's shoes without further delay.",
+          "tokens": [
+            {
+              "t": "The",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "will",
+              "w": true,
+              "l": "will",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "holograph",
+              "w": true,
+              "l": "holograph",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "for",
+              "w": true,
+              "l": "for",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Mr",
+              "w": true,
+              "l": "mr",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Utterson",
+              "w": true,
+              "l": "utterson",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "though",
+              "w": true,
+              "l": "though",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "he",
+              "w": true,
+              "l": "he",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "took",
+              "w": true,
+              "l": "take",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "charge",
+              "w": true,
+              "l": "charge",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "it",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "now",
+              "w": true,
+              "l": "now",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "that",
+              "w": true,
+              "l": "that",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "it",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "made",
+              "w": true,
+              "l": "make",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "had",
+              "w": true,
+              "l": "have",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "refused",
+              "w": true,
+              "l": "refus",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lend",
+              "w": true,
+              "l": "lend",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "least",
+              "w": true,
+              "l": "least",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "assistance",
+              "w": true,
+              "l": "assistance",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "making",
+              "w": true,
+              "l": "make",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "it",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": ";",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "it",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "provided",
+              "w": true,
+              "l": "provid",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "not",
+              "w": true,
+              "l": "not",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "only",
+              "w": true,
+              "l": "only",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "that",
+              "w": true,
+              "l": "that",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "case",
+              "w": true,
+              "l": "case",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "decease",
+              "w": true,
+              "l": "decease",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Henry",
+              "w": true,
+              "l": "henry",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Jekyll",
+              "w": true,
+              "l": "jekyll",
+              "c": false
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "M",
+              "w": true,
+              "l": "m",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": "D",
+              "w": true,
+              "l": "d",
+              "c": false
+            },
+            {
+              "t": ".,",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "D",
+              "w": true,
+              "l": "d",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": "C",
+              "w": true,
+              "l": "c",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": "L",
+              "w": true,
+              "l": "l",
+              "c": false
+            },
+            {
+              "t": ".,",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "LL",
+              "w": true,
+              "l": "ll",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": "D",
+              "w": true,
+              "l": "d",
+              "c": false
+            },
+            {
+              "t": ".,",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "F",
+              "w": true,
+              "l": "f",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": "R",
+              "w": true,
+              "l": "r",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": "S",
+              "w": true,
+              "l": "s",
+              "c": false
+            },
+            {
+              "t": ".,",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "all",
+              "w": true,
+              "l": "all",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "possessions",
+              "w": true,
+              "l": "possession",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "were",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "pass",
+              "w": true,
+              "l": "pass",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "into",
+              "w": true,
+              "l": "into",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "hands",
+              "w": true,
+              "l": "hand",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "his",
+              "w": true,
+              "l": "his",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "\"",
+              "w": false
+            },
+            {
+              "t": "friend",
+              "w": true,
+              "l": "friend",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "benefactor",
+              "w": true,
+              "l": "benefactor",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Edward",
+              "w": true,
+              "l": "edward",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Hyde",
+              "w": true,
+              "l": "hyde",
+              "c": false
+            },
+            {
+              "t": ",\"",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "but",
+              "w": true,
+              "l": "but",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "that",
+              "w": true,
+              "l": "that",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "in",
+              "w": true,
+              "l": "in",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "case",
+              "w": true,
+              "l": "case",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Dr",
+              "w": true,
+              "l": "dr",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Jekyll's",
+              "w": true,
+              "l": "jekyll",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "\"",
+              "w": false
+            },
+            {
+              "t": "disappearance",
+              "w": true,
+              "l": "disappearance",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "or",
+              "w": true,
+              "l": "or",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "unexplained",
+              "w": true,
+              "l": "unexplain",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "absence",
+              "w": true,
+              "l": "absence",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "for",
+              "w": true,
+              "l": "for",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "any",
+              "w": true,
+              "l": "any",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "period",
+              "w": true,
+              "l": "period",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "exceeding",
+              "w": true,
+              "l": "exceed",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "three",
+              "w": true,
+              "l": "three",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "calendar",
+              "w": true,
+              "l": "calendar",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "months",
+              "w": true,
+              "l": "month",
+              "c": false
+            },
+            {
+              "t": ",\"",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "said",
+              "w": true,
+              "l": "say",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Edward",
+              "w": true,
+              "l": "edward",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Hyde",
+              "w": true,
+              "l": "hyde",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "should",
+              "w": true,
+              "l": "should",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "step",
+              "w": true,
+              "l": "step",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "into",
+              "w": true,
+              "l": "into",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "said",
+              "w": true,
+              "l": "say",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Henry",
+              "w": true,
+              "l": "henry",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "Jekyll's",
+              "w": true,
+              "l": "jekyll",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "shoes",
+              "w": true,
+              "l": "shoe",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "without",
+              "w": true,
+              "l": "without",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "further",
+              "w": true,
+              "l": "further",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "delay",
+              "w": true,
+              "l": "delay",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        },
+        {
+          "raw": "This document had long been the lawyer's eyesore. It offended him both as a lawyer and as a lover of the sane and customary sides of life, to whom the fanciful was the immodest.",
+          "tokens": [
+            {
+              "t": "This",
+              "w": true,
+              "l": "this",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "document",
+              "w": true,
+              "l": "document",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "had",
+              "w": true,
+              "l": "have",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "long",
+              "w": true,
+              "l": "long",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "been",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lawyer's",
+              "w": true,
+              "l": "lawyer",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "eyesore",
+              "w": true,
+              "l": "eyesore",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "It",
+              "w": true,
+              "l": "it",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "offended",
+              "w": true,
+              "l": "offend",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "him",
+              "w": true,
+              "l": "him",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "both",
+              "w": true,
+              "l": "both",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "as",
+              "w": true,
+              "l": "as",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lawyer",
+              "w": true,
+              "l": "lawyer",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "as",
+              "w": true,
+              "l": "as",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "a",
+              "w": true,
+              "l": "a",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "lover",
+              "w": true,
+              "l": "lover",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sane",
+              "w": true,
+              "l": "sane",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "and",
+              "w": true,
+              "l": "and",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "customary",
+              "w": true,
+              "l": "customary",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "sides",
+              "w": true,
+              "l": "side",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "of",
+              "w": true,
+              "l": "of",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "life",
+              "w": true,
+              "l": "life",
+              "c": true
+            },
+            {
+              "t": ",",
+              "w": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "to",
+              "w": true,
+              "l": "to",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "whom",
+              "w": true,
+              "l": "whom",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "fanciful",
+              "w": true,
+              "l": "fanciful",
+              "c": false
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "was",
+              "w": true,
+              "l": "be",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "the",
+              "w": true,
+              "l": "the",
+              "c": true
+            },
+            {
+              "t": " ",
+              "w": false
+            },
+            {
+              "t": "immodest",
+              "w": true,
+              "l": "immodest",
+              "c": false
+            },
+            {
+              "t": ".",
+              "w": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

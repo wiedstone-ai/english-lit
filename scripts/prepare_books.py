@@ -1,0 +1,323 @@
+"""
+Pre-process public domain texts into tokenized JSON chapters for Litera Vocab.
+Run: python scripts/prepare_books.py
+"""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT_DIR = ROOT / "public" / "data"
+BOOKS_DIR = OUT_DIR / "books"
+BOOKS_DIR.mkdir(parents=True, exist_ok=True)
+
+# Lightweight irregular verb / common suffix lemmatizer so offline pipeline
+# requires zero external NLP downloads.
+IRREGULAR_LEMMAS = {
+    "ran": "run", "running": "run", "runs": "run",
+    "was": "be", "were": "be", "been": "be", "being": "be", "is": "be", "are": "be", "am": "be",
+    "had": "have", "has": "have", "having": "have",
+    "did": "do", "does": "do", "doing": "do", "done": "do",
+    "said": "say", "says": "say", "saying": "say",
+    "went": "go", "gone": "go", "going": "go", "goes": "go",
+    "came": "come", "comes": "come", "coming": "come",
+    "saw": "see", "seen": "see", "sees": "see", "seeing": "see",
+    "took": "take", "taken": "take", "takes": "take", "taking": "take",
+    "got": "get", "gotten": "get", "gets": "get", "getting": "get",
+    "made": "make", "makes": "make", "making": "make",
+    "knew": "know", "known": "know", "knows": "know", "knowing": "know",
+    "thought": "think", "thinks": "think", "thinking": "think",
+    "found": "find", "finds": "find", "finding": "find",
+    "gave": "give", "given": "give", "gives": "give", "giving": "give",
+    "told": "tell", "tells": "tell", "telling": "tell",
+    "felt": "feel", "feels": "feel", "feeling": "feel",
+    "left": "leave", "leaves": "leave", "leaving": "leave",
+    "kept": "keep", "keeps": "keep", "keeping": "keep",
+    "began": "begin", "begun": "begin", "begins": "begin", "beginning": "begin",
+    "fell": "fall", "fallen": "fall", "falls": "fall", "falling": "fall",
+    "sat": "sit", "sits": "sit", "sitting": "sit",
+    "stood": "stand", "stands": "stand", "standing": "stand",
+    "heard": "hear", "hears": "hear", "hearing": "hear",
+    "spoke": "speak", "spoken": "speak", "speaks": "speak", "speaking": "speak",
+    "wrote": "write", "written": "write", "writes": "write", "writing": "write",
+    "cried": "cry", "cries": "cry", "crying": "cry",
+    "tried": "try", "tries": "try", "trying": "try",
+    "hurried": "hurry", "hurries": "hurry", "hurrying": "hurry",
+    "replied": "reply", "replies": "reply", "replying": "reply",
+    "stopped": "stop", "stops": "stop", "stopping": "stop",
+    "children": "child", "men": "man", "women": "woman", "mice": "mouse", "feet": "foot",
+    "wolves": "wolf", "leaves": "leaf", "better": "good", "best": "good",
+}
+
+COMMON_A1_WORDS = {
+    "the", "a", "an", "and", "or", "but", "in", "on", "at", "to", "for", "of", "with",
+    "by", "from", "up", "out", "as", "into", "like", "after", "over", "under", "about",
+    "i", "you", "he", "she", "it", "we", "they", "me", "him", "her", "us", "them",
+    "my", "your", "his", "its", "our", "their", "this", "that", "these", "those",
+    "be", "have", "do", "say", "go", "get", "make", "know", "think", "take", "see",
+    "come", "want", "look", "use", "find", "give", "tell", "work", "call", "try",
+    "ask", "need", "feel", "become", "leave", "put", "mean", "keep", "let", "begin",
+    "seem", "help", "talk", "turn", "start", "show", "hear", "play", "run", "move",
+    "live", "believe", "hold", "bring", "happen", "write", "provide", "sit", "stand",
+    "not", "no", "yes", "so", "if", "when", "where", "who", "what", "why", "how",
+    "all", "one", "two", "three", "first", "last", "long", "great", "little", "own",
+    "other", "old", "right", "big", "high", "different", "small", "large", "next",
+    "early", "young", "good", "new", "very", "much", "more", "most", "well", "only",
+    "just", "now", "then", "there", "here", "time", "day", "way", "man", "woman",
+    "child", "world", "life", "hand", "part", "eye", "place", "case", "week", "head",
+    "house", "room", "door", "book", "water", "side", "night", "word", "fact", "name",
+    "can", "will", "would", "could", "should", "may", "might", "must", "shall",
+    "down", "off", "away", "back", "again", "once", "never", "always", "often",
+    "too", "also", "even", "still", "yet", "already", "soon", "before", "while",
+    "because", "though", "until", "than", "each", "every", "many", "some", "any",
+    "nothing", "something", "everything", "someone", "everyone", "much", "few",
+}
+
+
+def lemmatize(word: str) -> str:
+    w = word.lower()
+    if w in IRREGULAR_LEMMAS:
+        return IRREGULAR_LEMMAS[w]
+    if len(w) > 4 and w.endswith("ies"):
+        return w[:-3] + "y"
+    if len(w) > 4 and w.endswith("ied"):
+        return w[:-3] + "y"
+    if len(w) > 5 and w.endswith("ing"):
+        base = w[:-3]
+        if len(base) >= 3 and base[-1] == base[-2]:
+            return base[:-1]
+        return base
+    if len(w) > 4 and w.endswith("ed"):
+        base = w[:-2]
+        if len(base) >= 3 and base[-1] == base[-2]:
+            return base[:-1]
+        return base
+    if len(w) > 3 and w.endswith("s") and not w.endswith(("ss", "us", "is")):
+        return w[:-1]
+    return w
+
+
+def tokenize_paragraph(text: str):
+    # Split into words, whitespace, and punctuation while preserving exact text
+    parts = re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?|\d+|[^\w\s]+|\s+", text)
+    tokens = []
+    for part in parts:
+        if re.match(r"^[A-Za-z]+(?:'[A-Za-z]+)?$", part):
+            clean = part.split("'")[0].lower()
+            lemma = lemmatize(clean)
+            tokens.append({
+                "t": part,
+                "w": True,
+                "l": lemma,
+                "c": lemma in COMMON_A1_WORDS,
+            })
+        else:
+            tokens.append({"t": part, "w": False})
+    return tokens
+
+
+BOOKS_DATA = [
+    {
+        "id": "aesop-fables",
+        "title": "Aesop's Fables (Pilihan)",
+        "author": "Aesop",
+        "cefr": "A2",
+        "toeflIbt": "32 - 41",
+        "toeflItp": "380 - 459",
+        "estimatedPages": 45,
+        "estimatedTime": "2 - 3 jam",
+        "coverColor": "emerald",
+        "description": "Fabel klasik pendek dengan struktur kalimat sederhana dan pesan moral yang jelas. Ideal untuk membangun kepercayaan diri membaca.",
+        "chapters": [
+            {
+                "id": "ch-1",
+                "title": "The Tortoise and the Hare",
+                "paragraphs": [
+                    "A Hare was making fun of the Tortoise one day for being so slow.",
+                    "\"Do you ever get anywhere?\" he asked with a mocking laugh.",
+                    "\"Yes,\" replied the Tortoise, \"and I get there sooner than you think. I'll run you a race and prove it.\"",
+                    "The Hare was much amused at the idea of running a race with the Tortoise, but for the fun of the thing he agreed. So the Fox, who had consented to act as judge, marked the distance and started the runners off.",
+                    "The Hare was soon far out of sight, and to make the Tortoise feel very deeply how ridiculous it was for him to try a race with a Hare, he lay down beside the course to take a nap until the Tortoise should catch up.",
+                    "The Tortoise meanwhile kept going slowly but steadily, and, after a time, passed the place where the Hare was sleeping. But the Hare slept on very peacefully; and when at last he did wake up, the Tortoise was near the goal. The Hare now ran his swiftest, but he could not overtake the Tortoise in time.",
+                    "Moral: Slow and steady wins the race."
+                ]
+            },
+            {
+                "id": "ch-2",
+                "title": "The Fox and the Grapes",
+                "paragraphs": [
+                    "A Fox one day spied a beautiful bunch of ripe grapes hanging from a vine trained along the branches of a tree. The grapes seemed ready to burst with juice, and the Fox's mouth watered as he gazed longingly at them.",
+                    "The bunch hung from a high branch, and the Fox had to jump for it. The first time he jumped he missed it by a long way. So he walked off a short distance and took a running leap at it, only to fall short once more. Again and again he tried, but in vain.",
+                    "Now he sat down and looked at the grapes in disgust.",
+                    "\"What a fool I am,\" he said. \"Here I am wearing myself out to get a bunch of sour grapes that are not worth gaping for.\"",
+                    "And off he walked very, very scornfully.",
+                    "Moral: There are many who pretend to despise and belittle that which is beyond their reach."
+                ]
+            },
+            {
+                "id": "ch-3",
+                "title": "The Boy Who Cried Wolf",
+                "paragraphs": [
+                    "There was once a young Shepherd Boy who tended his sheep at the foot of a mountain near a dark forest. It was rather lonely for him all day, so he thought upon a plan by which he could get a little company and some excitement.",
+                    "He rushed down towards the village calling out \"Wolf, Wolf,\" and the villagers came out to meet him, and some of them stopped with him for a considerable time.",
+                    "This pleased the boy so much that a few days afterwards he tried the same trick, and again the villagers came to his help. But shortly after this a Wolf actually did come out from the forest, and began to worry the sheep, and the boy of course cried out \"Wolf, Wolf,\" still louder than before.",
+                    "But this time the villagers, who had been fooled twice before, thought the boy was again deceiving them, and nobody stirred to come to his help.",
+                    "So the Wolf made a good meal off the boy's flock, and when the boy complained, the wise man of the village said: \"A liar will not be believed, even when he speaks the truth.\""
+                ]
+            },
+            {
+                "id": "ch-4",
+                "title": "The Lion and the Mouse",
+                "paragraphs": [
+                    "A Lion lay asleep in the forest, his great head resting on his paws. A timid little Mouse came upon him unexpectedly, and in her fright and haste to get away, ran across the Lion's nose. Roused from his nap, the Lion laid his huge paw angrily on the tiny creature to kill her.",
+                    "\"Spare me!\" begged the poor Mouse. \"Please let me go and some day I will surely repay you.\"",
+                    "The Lion was much amused to think that a Mouse could ever help him. But he was generous and finally let the Mouse go.",
+                    "Some days later, while stalking his prey in the forest, the Lion was caught in the toils of a hunter's net. Unable to free himself, he filled the forest with his angry roaring. The Mouse knew the voice and quickly found the Lion struggling in the net. Running to one of the great ropes that bound him, she gnawed it until it parted, and soon the Lion was free.",
+                    "\"You laughed when I said I would repay you,\" said the Mouse. \"Now you see that even a Mouse can help a Lion.\""
+                ]
+            }
+        ]
+    },
+    {
+        "id": "alice-wonderland",
+        "title": "Alice's Adventures in Wonderland",
+        "author": "Lewis Carroll",
+        "cefr": "B1",
+        "toeflIbt": "42 - 71",
+        "toeflItp": "460 - 542",
+        "estimatedPages": 110,
+        "estimatedTime": "5 - 7 jam",
+        "coverColor": "sky",
+        "description": "Kisah klasik penuh imajinasi dan dialog aktif. Sangat bagus untuk memperkaya kosakata percakapan, ekspresi heran, dan deskripsi.",
+        "chapters": [
+            {
+                "id": "ch-1",
+                "title": "Chapter I: Down the Rabbit-Hole (Excerpt)",
+                "paragraphs": [
+                    "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, \"and what is the use of a book,\" thought Alice \"without pictures or conversations?\"",
+                    "So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.",
+                    "There was nothing so very remarkable in that; nor did Alice think it so very much out of the way to hear the Rabbit say to itself, \"Oh dear! Oh dear! I shall be late!\" (when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural); but when the Rabbit actually took a watch out of its waistcoat-pocket, and looked at it, and then hurried on, Alice started to her feet, for it flashed across her mind that she had never before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and fortunately was just in time to see it pop down a large rabbit-hole under the hedge.",
+                    "In another moment down went Alice after it, never once considering how in the world she was to get out again.",
+                    "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly that Alice had not a moment to think about stopping herself before she found herself falling down a very deep well."
+                ]
+            },
+            {
+                "id": "ch-2",
+                "title": "Chapter II: Drink Me",
+                "paragraphs": [
+                    "Suddenly she came upon a little three-legged table, all made of solid glass; there was nothing on it except a tiny golden key, and Alice's first thought was that it might belong to one of the doors of the hall; but, alas! either the locks were too large, or the key was too small, but at any rate it would not open any of them.",
+                    "However, on the second time round, she came upon a low curtain she had not noticed before, and behind it was a little door about fifteen inches high: she tried the little golden key in the lock, and to her great delight it fitted!",
+                    "Alice opened the door and found that it led into a small passage, not much larger than a rat-hole: she knelt down and looked along the passage into the loveliest garden you ever saw. How she longed to get out of that dark hall, and wander about among those beds of bright flowers and those cool fountains, but she could not even get her head through the doorway.",
+                    "\"Oh, how I wish I could shut up like a telescope! I think I could, if I only know how to begin.\" For, you see, so many out-of-the-way things had happened lately, that Alice had begun to think that very few things indeed were really impossible.",
+                    "There seemed to be no use in waiting by the little door, so she went back to the table, half hoping she might find another key on it, or at any rate a book of rules for shutting people up like telescopes: this time she found a little bottle on it, and round the neck of the bottle was a paper label, with the words \"DRINK ME\" beautifully printed on it in large letters."
+                ]
+            }
+        ]
+    },
+    {
+        "id": "jekyll-hyde",
+        "title": "Dr. Jekyll and Mr. Hyde",
+        "author": "Robert Louis Stevenson",
+        "cefr": "B2",
+        "toeflIbt": "72 - 94",
+        "toeflItp": "543 - 626",
+        "estimatedPages": 90,
+        "estimatedTime": "5 - 6 jam",
+        "coverColor": "amber",
+        "description": "Thriller psikologis klasik dengan gaya bahasa analitis dan formal. Cocok untuk meningkatkan penguasaan kosakata tingkat B2 dan persiapan TOEFL.",
+        "chapters": [
+            {
+                "id": "ch-1",
+                "title": "Chapter I: Story of the Door (Excerpt)",
+                "paragraphs": [
+                    "Mr. Utterson the lawyer was a man of a rugged countenance that was never lighted by a smile; cold, scanty and embarrassed in discourse; backward in sentiment; lean, long, dusty, dreary and yet somehow lovable.",
+                    "At friendly meetings, and when the wine was to his taste, something eminently human beaconed from his eye; something indeed which never found its way into his talk, but which spoke not only in these silent symbols of the after-dinner face, but more often and loudly in the acts of his life.",
+                    "He was austere with himself; drank gin when he was alone, to mortify a taste for vintages; and though he enjoyed the theatre, had not crossed the doors of one for twenty years. But he had an approved tolerance for others; sometimes wondering, almost with envy, at the high pressure of spirits involved in their misdeeds; and in any extremity inclined to help rather than to reprove.",
+                    "\"I incline to Cain's heresy,\" he used to say quaintly: \"I let my brother go to the devil in his own way.\" In this character, it was frequently his fortune to be the last reputable acquaintance and the last good influence in the lives of down-going men.",
+                    "It is no wonder that his friendship was sought after; and though his affection was slow to grow, it was remarkably steadfast when once established."
+                ]
+            },
+            {
+                "id": "ch-2",
+                "title": "Chapter II: Search for Mr. Hyde (Excerpt)",
+                "paragraphs": [
+                    "That evening Mr. Utterson came home to his bachelor house in sombre spirits and sat down to dinner without relish. It was his custom of a Sunday, when this meal was over, to sit close by the fire, a volume of some dry divinity on his reading desk, until the clock of the neighbouring church rang out the hour of twelve, when he would go soberly and gratefully to bed.",
+                    "On this night, however, as soon as the cloth was taken away, he took up a candle and went into his business room. There he opened his safe, took from the most private part of it a document endorsed on the envelope as Dr. Jekyll's Will, and sat down with a clouded brow to study its contents.",
+                    "The will was holograph, for Mr. Utterson, though he took charge of it now that it was made, had refused to lend the least assistance in the making of it; it provided not only that, in case of the decease of Henry Jekyll, M.D., D.C.L., LL.D., F.R.S., all his possessions were to pass into the hands of his \"friend and benefactor Edward Hyde,\" but that in case of Dr. Jekyll's \"disappearance or unexplained absence for any period exceeding three calendar months,\" the said Edward Hyde should step into the said Henry Jekyll's shoes without further delay.",
+                    "This document had long been the lawyer's eyesore. It offended him both as a lawyer and as a lover of the sane and customary sides of life, to whom the fanciful was the immodest."
+                ]
+            }
+        ]
+    }
+]
+
+
+def main():
+    catalog = []
+    for book in BOOKS_DATA:
+        processed_chapters = []
+        unique_lemmas = set()
+        total_words = 0
+
+        for ch in book["chapters"]:
+            paragraphs = []
+            ch_lemmas = set()
+            for p_text in ch["paragraphs"]:
+                tokens = tokenize_paragraph(p_text)
+                for tok in tokens:
+                    if tok.get("w"):
+                        total_words += 1
+                        unique_lemmas.add(tok["l"])
+                        ch_lemmas.add(tok["l"])
+                paragraphs.append({
+                    "raw": p_text,
+                    "tokens": tokens
+                })
+            processed_chapters.append({
+                "id": ch["id"],
+                "title": ch["title"],
+                "uniqueLemmas": sorted(ch_lemmas),
+                "paragraphs": paragraphs
+            })
+
+        book_payload = {
+            "id": book["id"],
+            "title": book["title"],
+            "author": book["author"],
+            "cefr": book["cefr"],
+            "toeflIbt": book["toeflIbt"],
+            "toeflItp": book["toeflItp"],
+            "estimatedPages": book["estimatedPages"],
+            "estimatedTime": book["estimatedTime"],
+            "coverColor": book["coverColor"],
+            "description": book["description"],
+            "chapters": processed_chapters
+        }
+
+        with open(BOOKS_DIR / f"{book['id']}.json", "w", encoding="utf-8") as f:
+            json.dump(book_payload, f, ensure_ascii=False, indent=2)
+
+        catalog.append({
+            "id": book["id"],
+            "title": book["title"],
+            "author": book["author"],
+            "cefr": book["cefr"],
+            "toeflIbt": book["toeflIbt"],
+            "toeflItp": book["toeflItp"],
+            "estimatedPages": book["estimatedPages"],
+            "estimatedTime": book["estimatedTime"],
+            "coverColor": book["coverColor"],
+            "description": book["description"],
+            "chapterCount": len(processed_chapters),
+            "totalWords": total_words,
+            "uniqueLemmas": sorted(unique_lemmas)
+        })
+
+    with open(OUT_DIR / "books.json", "w", encoding="utf-8") as f:
+        json.dump(catalog, f, ensure_ascii=False, indent=2)
+
+    print(f"Generated {len(catalog)} books in {OUT_DIR}")
+
+
+if __name__ == "__main__":
+    main()
