@@ -25,6 +25,6 @@ python scripts/prepare_books.py
 ```
 
 ## Deploy ke GitHub Pages
-1. Push repository ini ke GitHub dengan nama repo `litera-vocab` (branch `main`).
+1. Push repository ini ke GitHub dengan nama repo `english-lit` (branch `main`).
 2. Buka **Settings > Pages > Source** dan pilih **GitHub Actions**.
-3. Workflow `.github/workflows/deploy.yml` akan otomatis mem-build dan men-deploy ke `https://<username>.github.io/litera-vocab/`.
+3. Workflow `.github/workflows/deploy.yml` akan otomatis mem-build dan men-deploy ke `https://<username>.github.io/english-lit/`.
