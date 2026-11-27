@@ -1,5 +1,4 @@
 import React from 'react';
-import { HashRouter, Route, Routes } from 'react-router-dom';
 import { VocabProvider } from './store/vocabStore';
 import { Navbar } from './components/Navbar';
 import { LibraryPage } from './pages/LibraryPage';
@@ -7,20 +6,30 @@ import { ReaderPage } from './pages/ReaderPage';
 import { VocabBankPage } from './pages/VocabBankPage';
 import { ReviewPage } from './pages/ReviewPage';
 
-export const App: React.FC = () => {
+export type PageKind =
+  | 'home'
+  | 'level-a2'
+  | 'level-b1'
+  | 'level-b2'
+  | 'unabridged'
+  | 'reader'
+  | 'vocab'
+  | 'review';
+
+export const App: React.FC<{ page: PageKind }> = ({ page }) => {
   return (
     <VocabProvider>
-      <HashRouter>
-        <div className="min-h-screen bg-slate-50 text-slate-900">
-          <Navbar />
-          <Routes>
-            <Route path="/" element={<LibraryPage />} />
-            <Route path="/read/:bookId" element={<ReaderPage />} />
-            <Route path="/vocab" element={<VocabBankPage />} />
-            <Route path="/review" element={<ReviewPage />} />
-          </Routes>
-        </div>
-      </HashRouter>
+      <div className="min-h-screen bg-slate-50 text-slate-900">
+        <Navbar currentPage={page} />
+        {page === 'home' && <LibraryPage mode="home" />}
+        {page === 'level-a2' && <LibraryPage mode="level" level="A2" />}
+        {page === 'level-b1' && <LibraryPage mode="level" level="B1" />}
+        {page === 'level-b2' && <LibraryPage mode="level" level="B2" />}
+        {page === 'unabridged' && <LibraryPage mode="unabridged" />}
+        {page === 'reader' && <ReaderPage />}
+        {page === 'vocab' && <VocabBankPage />}
+        {page === 'review' && <ReviewPage />}
+      </div>
     </VocabProvider>
   );
 };

@@ -1,5 +1,4 @@
 import React, { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { CheckCircle2, RotateCw, Volume2 } from 'lucide-react';
 import { useVocab } from '../store/vocabStore';
 import { ReviewRating } from '../utils/srs';
@@ -45,12 +44,12 @@ export const ReviewPage: React.FC = () => {
           <p className="mt-1 text-sm text-slate-500 mb-6">
             Tidak ada kartu yang jatuh tempo saat ini. Lanjutkan membaca untuk menambah kosakata baru.
           </p>
-          <Link
-            to="/"
+          <a
+            href={`${import.meta.env.BASE_URL}index.html`}
             className="inline-flex items-center rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800"
           >
-            Kembali ke Katalog Buku
-          </Link>
+            Kembali ke Beranda
+          </a>
         </div>
       ) : (
         <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">

@@ -1,11 +1,11 @@
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
 import { BookOpen, Layers, Library } from 'lucide-react';
 import { useVocab } from '../store/vocabStore';
+import type { PageKind } from '../App';
 
-export const Navbar: React.FC = () => {
-  const location = useLocation();
+export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => {
   const { words } = useVocab();
+  const base = import.meta.env.BASE_URL;
 
   const now = Date.now();
   const dueCount = Object.values(words).filter(
@@ -13,56 +13,82 @@ export const Navbar: React.FC = () => {
   ).length;
   const savedCount = Object.keys(words).length;
 
-  const navItems = [
-    { to: '/', label: 'Katalog', icon: Library },
-    { to: '/vocab', label: `Kosakata (${savedCount})`, icon: BookOpen },
-    {
-      to: '/review',
-      label: 'Flashcard',
-      icon: Layers,
-      badge: dueCount > 0 ? dueCount : undefined,
-    },
+  const levelLinks: Array<{ page: PageKind; href: string; label: string }> = [
+    { page: 'home', href: `${base}index.html`, label: 'Beranda' },
+    { page: 'level-a2', href: `${base}level-a2.html`, label: 'A2' },
+    { page: 'level-b1', href: `${base}level-b1.html`, label: 'B1' },
+    { page: 'level-b2', href: `${base}level-b2.html`, label: 'B2' },
+    { page: 'unabridged', href: `${base}unabridged.html`, label: 'Unabridged' },
   ];
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
-        <Link to="/" className="flex items-center gap-2.5 text-slate-900">
+      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-3">
+        <a href={`${base}index.html`} className="flex items-center gap-2.5 text-slate-900">
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-white font-serif-reader font-bold text-lg">
             L
           </div>
           <div>
             <span className="font-bold tracking-tight text-lg">Litera Vocab</span>
-            <span className="hidden sm:inline-block ml-2 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
+            <span className="hidden md:inline-block ml-2 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
               Graded Classics
             </span>
           </div>
-        </Link>
+        </a>
 
-        <nav className="flex items-center gap-1 sm:gap-2">
-          {navItems.map(({ to, label, icon: Icon, badge }) => {
-            const active =
-              to === '/' ? location.pathname === '/' : location.pathname.startsWith(to);
+        <nav className="flex flex-wrap items-center gap-1">
+          {levelLinks.map(({ page, href, label }) => {
+            const active = currentPage === page;
             return (
-              <Link
-                key={to}
-                to={to}
-                className={`relative flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition-colors ${
+              <a
+                key={page}
+                href={href}
+                className={`rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium transition-colors ${
                   active
-                    ? 'bg-slate-900 text-white'
+                    ? page === 'unabridged'
+                      ? 'bg-rose-700 text-white'
+                      : 'bg-slate-900 text-white'
+                    : page === 'unabridged'
+                    ? 'text-rose-700 hover:bg-rose-50'
                     : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
                 }`}
               >
-                <Icon className="h-4 w-4" />
-                <span>{label}</span>
-                {badge !== undefined && (
-                  <span className="ml-1 rounded-full bg-amber-500 px-1.5 py-0.2 text-[11px] font-bold text-white">
-                    {badge}
-                  </span>
-                )}
-              </Link>
+                {page === 'home' && <Library className="inline h-3.5 w-3.5 mr-1 -mt-0.5" />}
+                {label}
+              </a>
             );
           })}
+
+          <span className="mx-1 h-4 w-px bg-slate-200 hidden sm:inline-block" />
+
+          <a
+            href={`${base}vocab.html`}
+            className={`flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium transition-colors ${
+              currentPage === 'vocab'
+                ? 'bg-slate-900 text-white'
+                : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+            }`}
+          >
+            <BookOpen className="h-3.5 w-3.5" />
+            <span>Kosakata ({savedCount})</span>
+          </a>
+
+          <a
+            href={`${base}review.html`}
+            className={`flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium transition-colors ${
+              currentPage === 'review'
+                ? 'bg-slate-900 text-white'
+                : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+            }`}
+          >
+            <Layers className="h-3.5 w-3.5" />
+            <span>Flashcard</span>
+            {dueCount > 0 && (
+              <span className="ml-0.5 rounded-full bg-amber-500 px-1.5 text-[11px] font-bold text-white">
+                {dueCount}
+              </span>
+            )}
+          </a>
         </nav>
       </div>
     </header>
