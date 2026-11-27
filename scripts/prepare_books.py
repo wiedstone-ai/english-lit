@@ -343,6 +343,7 @@ BOOKS_DATA = [
         "coverColor": "amber",
         "coverImage": "images/telltale-heart/cover.jpg",
         "isUnabridged": True,
+        "unabridgedType": "fiction",
         "category": "Sastra & Horor Psikologis",
         "canonSource": "Kanon Sastra Klasik Amerika",
         "description": "Cerpen horor psikologis lengkap (unabridged). Singkat namun intens, kaya kosakata emosi, persepsi, dan diksi sastrawi menuju C1.",
@@ -360,6 +361,7 @@ BOOKS_DATA = [
         "coverColor": "rose",
         "coverImage": "images/frankenstein/cover.jpg",
         "isUnabridged": True,
+        "unabridgedType": "fiction",
         "category": "Sastra & Novel Gotik",
         "canonSource": "Kanon Sastra Klasik Inggris",
         "description": "Versi lengkap (unabridged: 4 Surat + 24 Bab). Kaya kosakata emosional mendalam, filsafat moral, dan sains awal.",
@@ -417,6 +419,7 @@ for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc
             else:
                 chapters[target_idx]["illustration"] = art["interior"]
 
+        FICTION_CATS = ("Sastra & Epik", "Sastra & Drama", "Sastra & Novel")
         BOOKS_DATA.append({
             "id": bid,
             "title": title,
@@ -429,6 +432,7 @@ for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc
             "coverColor": color,
             "coverImage": art["cover"]["src"] if art.get("cover") else None,
             "isUnabridged": True,
+            "unabridgedType": "fiction" if cat in FICTION_CATS else "nonfiction",
             "category": cat,
             "canonSource": canon,
             "description": desc,
@@ -487,6 +491,7 @@ def main():
             "coverColor": book["coverColor"],
             "coverImage": book.get("coverImage"),
             "isUnabridged": book.get("isUnabridged", False),
+            "unabridgedType": book.get("unabridgedType"),
             "category": book.get("category"),
             "canonSource": book.get("canonSource"),
             "description": book["description"],
@@ -507,6 +512,7 @@ def main():
             "coverColor": book["coverColor"],
             "coverImage": book.get("coverImage"),
             "isUnabridged": book.get("isUnabridged", False),
+            "unabridgedType": book.get("unabridgedType"),
             "category": book.get("category"),
             "canonSource": book.get("canonSource"),
             "description": book["description"],

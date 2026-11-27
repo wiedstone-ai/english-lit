@@ -171,9 +171,15 @@ export const ReaderPage: React.FC = () => {
   }
 
   const backHref = book.isUnabridged
-    ? `${base}unabridged.html`
+    ? book.unabridgedType === 'fiction'
+      ? `${base}unabridged-fiction.html`
+      : `${base}unabridged-nonfiction.html`
     : `${base}level-${book.cefr.toLowerCase()}.html`;
-  const backLabel = book.isUnabridged ? 'Unabridged' : `Level ${book.cefr}`;
+  const backLabel = book.isUnabridged
+    ? book.unabridgedType === 'fiction'
+      ? 'Unabridged Fiction'
+      : 'Unabridged Non-Fiction'
+    : `Level ${book.cefr}`;
 
   const activeStatus = activeWord
     ? getWordStatus(activeWord.lemma, activeWord.isCommonA1)

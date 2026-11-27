@@ -44,6 +44,7 @@ export interface BookMeta {
   coverColor: string;
   coverImage?: string;
   isUnabridged?: boolean;
+  unabridgedType?: 'fiction' | 'nonfiction';
   category?: string;
   canonSource?: string;
   description: string;

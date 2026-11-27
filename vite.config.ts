@@ -14,6 +14,8 @@ export default defineConfig({
         levelB1: resolve(__dirname, 'level-b1.html'),
         levelB2: resolve(__dirname, 'level-b2.html'),
         unabridged: resolve(__dirname, 'unabridged.html'),
+        unabridgedFiction: resolve(__dirname, 'unabridged-fiction.html'),
+        unabridgedNonFiction: resolve(__dirname, 'unabridged-nonfiction.html'),
         reader: resolve(__dirname, 'reader.html'),
         vocab: resolve(__dirname, 'vocab.html'),
         review: resolve(__dirname, 'review.html'),

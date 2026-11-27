@@ -40,7 +40,7 @@ const LEVEL_DESCRIPTIONS: Record<string, { title: string; subtitle: string; toef
 };
 
 interface LibraryPageProps {
-  mode: 'home' | 'level' | 'unabridged';
+  mode: 'home' | 'level' | 'unabridged' | 'unabridged-fiction' | 'unabridged-nonfiction';
   level?: 'A2' | 'B1' | 'B2';
 }
 
@@ -74,7 +74,11 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
   const learningTotal = Object.values(words).filter((w) => w.status === 'learning').length;
 
   const displayedBooks =
-    mode === 'unabridged'
+    mode === 'unabridged-fiction'
+      ? books.filter((b) => Boolean(b.isUnabridged) && b.unabridgedType === 'fiction')
+      : mode === 'unabridged-nonfiction'
+      ? books.filter((b) => Boolean(b.isUnabridged) && b.unabridgedType === 'nonfiction')
+      : mode === 'unabridged'
       ? books.filter((b) => Boolean(b.isUnabridged))
       : mode === 'level' && level
       ? books.filter((b) => !b.isUnabridged && b.cefr === level)
@@ -220,7 +224,6 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
         toefl: LEVEL_DESCRIPTIONS.B2.toefl,
       },
     ];
-    const unabridgedCount = books.filter((b) => b.isUnabridged).length;
 
     return (
       <main className="mx-auto max-w-5xl px-4 py-8">
@@ -278,39 +281,87 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
         </div>
 
         <h2 className="text-lg font-bold text-slate-900 mb-4">Koleksi Teks Utuh (Unabridged)</h2>
-        <a
-          href={`${base}unabridged.html`}
-          className="group flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl border border-rose-200 bg-gradient-to-r from-rose-50 via-white to-amber-50 p-6 transition-all hover:border-rose-400 hover:shadow-sm"
-        >
-          <div className="max-w-2xl">
-            <div className="flex items-center gap-2 mb-2">
-              <span className="inline-flex items-center gap-1 rounded-full bg-rose-700 px-3 py-0.5 text-xs font-bold text-white">
-                <BookMarked className="h-3.5 w-3.5" />
-                Unabridged Classics
-              </span>
-              <span className="text-xs font-semibold text-slate-500">
-                {loading ? '...' : `${unabridgedCount} karya utuh (B2 & C1)`}
-              </span>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <a
+            href={`${base}unabridged-fiction.html`}
+            className="group flex flex-col justify-between gap-4 rounded-2xl border border-rose-200 bg-gradient-to-br from-rose-50 via-white to-amber-50 p-6 transition-all hover:border-rose-400 hover:shadow-sm"
+          >
+            <div>
+              <div className="flex items-center justify-between gap-2 mb-2">
+                <span className="inline-flex items-center gap-1 rounded-full bg-rose-700 px-3 py-0.5 text-xs font-bold text-white">
+                  <BookMarked className="h-3.5 w-3.5" />
+                  Unabridged Fiction
+                </span>
+                <span className="text-xs font-semibold text-slate-500">
+                  {loading
+                    ? '...'
+                    : `${books.filter((b) => b.isUnabridged && b.unabridgedType === 'fiction').length} karya`}
+                </span>
+              </div>
+              <h3 className="text-lg font-bold text-slate-900">
+                Novel, Cerpen, Epik &amp; Drama Klasik
+              </h3>
+              <p className="mt-1 text-sm text-slate-600">
+                Karya fiksi klasik utuh lengkap dengan ilustrasi dan penanda level CEFR &amp; TOEFL.
+              </p>
             </div>
-            <h3 className="text-lg font-bold text-slate-900">
-              Karya Sastra Klasik Lengkap Tanpa Pemotongan
-            </h3>
-            <p className="mt-1 text-sm text-slate-600">
-              Halaman khusus untuk buku dan cerpen versi asli (*unabridged*) lengkap dengan ilustrasi
-              klasik serta penanda level CEFR &amp; TOEFL di tiap judul.
-            </p>
-          </div>
-          <span className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-rose-700 px-4 py-2.5 text-xs font-bold text-white group-hover:bg-rose-800">
-            Buka Halaman Unabridged
-            <ArrowRight className="h-4 w-4" />
-          </span>
-        </a>
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-rose-700 group-hover:underline">
+              Buka Unabridged Fiction
+              <ArrowRight className="h-4 w-4" />
+            </span>
+          </a>
+
+          <a
+            href={`${base}unabridged-nonfiction.html`}
+            className="group flex flex-col justify-between gap-4 rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 via-white to-slate-50 p-6 transition-all hover:border-indigo-400 hover:shadow-sm"
+          >
+            <div>
+              <div className="flex items-center justify-between gap-2 mb-2">
+                <span className="inline-flex items-center gap-1 rounded-full bg-indigo-700 px-3 py-0.5 text-xs font-bold text-white">
+                  <BookMarked className="h-3.5 w-3.5" />
+                  Unabridged Non-Fiction
+                </span>
+                <span className="text-xs font-semibold text-slate-500">
+                  {loading
+                    ? '...'
+                    : `${books.filter((b) => b.isUnabridged && b.unabridgedType === 'nonfiction').length} karya`}
+                </span>
+              </div>
+              <h3 className="text-lg font-bold text-slate-900">
+                Filsafat, Esai, Politik, Ekonomi &amp; Sains
+              </h3>
+              <p className="mt-1 text-sm text-slate-600">
+                Karya pemikiran klasik dari daftar Great Books, Harvard Classics, dan Lubbock&apos;s 100.
+              </p>
+            </div>
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-700 group-hover:underline">
+              Buka Unabridged Non-Fiction
+              <ArrowRight className="h-4 w-4" />
+            </span>
+          </a>
+        </div>
       </main>
     );
   }
 
   const pageHeader =
-    mode === 'unabridged'
+    mode === 'unabridged-fiction'
+      ? {
+          badge: 'Unabridged Fiction',
+          badgeClass: 'bg-rose-700 text-white',
+          title: 'Koleksi Unabridged — Fiction (Fiksi Klasik)',
+          subtitle:
+            'Novel, cerpen, epik, dan drama klasik dalam teks utuh beserta ilustrasi serta keterangan kategori & level CEFR/TOEFL.',
+        }
+      : mode === 'unabridged-nonfiction'
+      ? {
+          badge: 'Unabridged Non-Fiction',
+          badgeClass: 'bg-indigo-700 text-white',
+          title: 'Koleksi Unabridged — Non-Fiction (Liberal Arts)',
+          subtitle:
+            'Karya filsafat, esai, sejarah pemikiran, politik, ekonomi, dan sains klasik dalam teks utuh beserta keterangan kategori & level CEFR/TOEFL.',
+        }
+      : mode === 'unabridged'
       ? {
           badge: 'Unabridged Collection',
           badgeClass: 'bg-rose-700 text-white',

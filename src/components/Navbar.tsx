@@ -13,12 +13,13 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
   ).length;
   const savedCount = Object.keys(words).length;
 
-  const levelLinks: Array<{ page: PageKind; href: string; label: string }> = [
+  const levelLinks: Array<{ page: PageKind; href: string; label: string; isUnabridged?: boolean }> = [
     { page: 'home', href: `${base}index.html`, label: 'Beranda' },
     { page: 'level-a2', href: `${base}level-a2.html`, label: 'A2' },
     { page: 'level-b1', href: `${base}level-b1.html`, label: 'B1' },
     { page: 'level-b2', href: `${base}level-b2.html`, label: 'B2' },
-    { page: 'unabridged', href: `${base}unabridged.html`, label: 'Unabridged' },
+    { page: 'unabridged-fiction', href: `${base}unabridged-fiction.html`, label: 'Fiction', isUnabridged: true },
+    { page: 'unabridged-nonfiction', href: `${base}unabridged-nonfiction.html`, label: 'Non-Fiction', isUnabridged: true },
   ];
 
   return (
@@ -37,7 +38,7 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
         </a>
 
         <nav className="flex flex-wrap items-center gap-1">
-          {levelLinks.map(({ page, href, label }) => {
+          {levelLinks.map(({ page, href, label, isUnabridged }) => {
             const active = currentPage === page;
             return (
               <a
@@ -45,10 +46,10 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
                 href={href}
                 className={`rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium transition-colors ${
                   active
-                    ? page === 'unabridged'
+                    ? isUnabridged
                       ? 'bg-rose-700 text-white'
                       : 'bg-slate-900 text-white'
-                    : page === 'unabridged'
+                    : isUnabridged
                     ? 'text-rose-700 hover:bg-rose-50'
                     : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
                 }`}
