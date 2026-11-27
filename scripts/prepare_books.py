@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "public" / "data"
 BOOKS_DIR = OUT_DIR / "books"
 RAW_FRANKENSTEIN = ROOT / "scripts" / "raw" / "frankenstein"
+RAW_POE = ROOT / "scripts" / "raw" / "poe"
 
 IRREGULAR_LEMMAS = {
     "ran": "run", "running": "run", "runs": "run",
@@ -153,6 +154,17 @@ def load_frankenstein_chapters():
     return chapters
 
 
+def load_telltale_heart():
+    p = RAW_POE / "the-telltale-heart.xhtml"
+    if not p.exists():
+        return []
+    return [{
+        "id": "story-1",
+        "title": "The Tell-Tale Heart (Unabridged)",
+        "paragraphs": parse_standard_ebooks_xhtml(p),
+    }]
+
+
 BOOKS_DATA = [
     {
         "id": "aesop-fables",
@@ -288,6 +300,20 @@ BOOKS_DATA = [
                 ]
             }
         ]
+    },
+    {
+        "id": "telltale-heart",
+        "title": "The Tell-Tale Heart",
+        "author": "Edgar Allan Poe",
+        "cefr": "B2",
+        "toeflIbt": "72 - 94",
+        "toeflItp": "543 - 626",
+        "estimatedPages": 10,
+        "estimatedTime": "30 - 45 menit",
+        "coverColor": "amber",
+        "isUnabridged": True,
+        "description": "Cerpen horor psikologis lengkap (unabridged). Singkat namun intens, kaya kosakata emosi, persepsi, dan diksi sastrawi menuju C1.",
+        "chapters": load_telltale_heart(),
     },
     {
         "id": "frankenstein",

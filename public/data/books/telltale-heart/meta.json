@@ -1,0 +1,20 @@
+{
+  "id": "telltale-heart",
+  "title": "The Tell-Tale Heart",
+  "author": "Edgar Allan Poe",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 10,
+  "estimatedTime": "30 - 45 menit",
+  "coverColor": "amber",
+  "isUnabridged": true,
+  "description": "Cerpen horor psikologis lengkap (unabridged). Singkat namun intens, kaya kosakata emosi, persepsi, dan diksi sastrawi menuju C1.",
+  "chapters": [
+    {
+      "id": "story-1",
+      "title": "The Tell-Tale Heart (Unabridged)",
+      "wordCount": 2155
+    }
+  ]
+}

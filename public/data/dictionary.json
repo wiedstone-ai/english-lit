@@ -50,5 +50,19 @@
   "endorse": { "pos": "v.", "ipa": "/ɪnˈdɔːs/", "id": "mengesahkan, menuliskan catatan di dokumen", "en": "to declare public approval or sign the back of a document", "cefr": "B2" },
   "benefactor": { "pos": "n.", "ipa": "/ˈben.ɪ.fæk.tər/", "id": "dermawan, penyokong", "en": "a person who gives money or other help to a person or cause", "cefr": "C1" },
   "decease": { "pos": "n.", "ipa": "/dɪˈsiːs/", "id": "kematian, wafat", "en": "a person's death", "cefr": "C1" },
-  "immodest": { "pos": "adj.", "ipa": "/ɪˈmɒd.ɪst/", "id": "tidak sopan, berlebihan", "en": "lacking humility or decency", "cefr": "C1" }
+  "immodest": { "pos": "adj.", "ipa": "/ɪˈmɒd.ɪst/", "id": "tidak sopan, berlebihan", "en": "lacking humility or decency", "cefr": "C1" },
+  "acute": { "pos": "adj.", "ipa": "/əˈkjuːt/", "id": "tajam, peka, parah", "en": "having or showing a perceptive understanding or keen senses", "cefr": "C1" },
+  "hearken": { "pos": "v.", "ipa": "/ˈhɑː.kən/", "id": "dengarkanlah, simak", "en": "listen (archaic or literary)", "cefr": "C2" },
+  "vex": { "pos": "v.", "ipa": "/veks/", "id": "mengganggu, menjengkelkan", "en": "make someone feel annoyed, frustrated, or worried", "cefr": "C1" },
+  "vulture": { "pos": "n.", "ipa": "/ˈvʌl.tʃər/", "id": "burung nasar / pemakan bangkai", "en": "a large bird of prey feeding chiefly on carrion", "cefr": "B2" },
+  "marrow": { "pos": "n.", "ipa": "/ˈmær.əʊ/", "id": "sumsum tulang", "en": "a soft fatty substance in the cavities of bones", "cefr": "C1" },
+  "dissimulation": { "pos": "n.", "ipa": "/dɪˌsɪm.jəˈleɪ.ʃən/", "id": "kepura-puraan, penyamaran niat", "en": "concealment of one's thoughts, feelings, or character", "cefr": "C2" },
+  "sagacity": { "pos": "n.", "ipa": "/səˈɡæs.ə.ti/", "id": "kecerdikan, ketajaman akal", "en": "the quality of being sagacious; keen mental discernment", "cefr": "C2" },
+  "stealthily": { "pos": "adv.", "ipa": "/ˈstel.θɪ.li/", "id": "secara diam-diam / mengendap-endap", "en": "in a cautious and surreptitious manner, so as not to be seen or heard", "cefr": "C1" },
+  "audacity": { "pos": "n.", "ipa": "/ɔːˈdæs.ə.ti/", "id": "keberanian nekat / kelancangan", "en": "a willingness to take bold risks; rude or disrespectful behavior", "cefr": "C1" },
+  "suavity": { "pos": "n.", "ipa": "/ˈswɑː.və.ti/", "id": "sikap ramah yang halus / memikat", "en": "the quality of being charming, confident, and elegant", "cefr": "C2" },
+  "vehemently": { "pos": "adv.", "ipa": "/ˈviː.ə.mənt.li/", "id": "dengan penuh emosi / keras", "en": "in a forceful, passionate, or intense manner", "cefr": "C1" },
+  "derision": { "pos": "n.", "ipa": "/dɪˈrɪʒ.ən/", "id": "cemoohan, ejekan", "en": "contemptuous ridicule or mockery", "cefr": "C1" },
+  "hypocritical": { "pos": "adj.", "ipa": "/ˌhɪp.əˈkrɪt.ɪ.kəl/", "id": "munafik, berpura-pura", "en": "behaving in a way that suggests higher standards than is the case", "cefr": "B2" },
+  "dissemble": { "pos": "v.", "ipa": "/dɪˈsem.bəl/", "id": "menyembunyikan perasaan / berpura-pura", "en": "conceal one's true motives, feelings, or beliefs", "cefr": "C2" }
 }
