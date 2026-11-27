@@ -1,0 +1,23 @@
+{
+  "id": "plato-republic",
+  "title": "The Republic",
+  "author": "Plato",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 320,
+  "estimatedTime": "18 - 25 jam",
+  "coverColor": "indigo",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Filsafat & Etika",
+  "canonSource": "Great Books; Lubbock's 100",
+  "description": "Karya induk tentang keadilan, negara ideal, alegori gua, dan filsafat politik.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Republic",
+      "wordCount": 216314
+    }
+  ]
+}

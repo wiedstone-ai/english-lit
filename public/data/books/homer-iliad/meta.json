@@ -1,0 +1,138 @@
+{
+  "id": "homer-iliad",
+  "title": "The Iliad",
+  "author": "Homer",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 380,
+  "estimatedTime": "20 - 28 jam",
+  "coverColor": "sky",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Sastra & Epik",
+  "canonSource": "Great Books; Lubbock's 100",
+  "description": "Epik perang Troya tentang kehormatan, amarah, dan tragedi manusia.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 6160
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 8498
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 4475
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 5471
+    },
+    {
+      "id": "ch-5",
+      "title": "Book V",
+      "wordCount": 9015
+    },
+    {
+      "id": "ch-6",
+      "title": "Book VI",
+      "wordCount": 5294
+    },
+    {
+      "id": "ch-7",
+      "title": "Book VII",
+      "wordCount": 4811
+    },
+    {
+      "id": "ch-8",
+      "title": "Book VIII",
+      "wordCount": 5549
+    },
+    {
+      "id": "ch-9",
+      "title": "Book IX",
+      "wordCount": 6949
+    },
+    {
+      "id": "ch-10",
+      "title": "Book X",
+      "wordCount": 5461
+    },
+    {
+      "id": "ch-11",
+      "title": "Book XI",
+      "wordCount": 8209
+    },
+    {
+      "id": "ch-12",
+      "title": "Book XII",
+      "wordCount": 4503
+    },
+    {
+      "id": "ch-13",
+      "title": "Book XIII",
+      "wordCount": 8304
+    },
+    {
+      "id": "ch-14",
+      "title": "Book XIV",
+      "wordCount": 5097
+    },
+    {
+      "id": "ch-15",
+      "title": "Book XV",
+      "wordCount": 7566
+    },
+    {
+      "id": "ch-16",
+      "title": "Book XVI",
+      "wordCount": 8539
+    },
+    {
+      "id": "ch-17",
+      "title": "Book XVII",
+      "wordCount": 7286
+    },
+    {
+      "id": "ch-18",
+      "title": "Book XVIII",
+      "wordCount": 6086
+    },
+    {
+      "id": "ch-19",
+      "title": "Book XIX",
+      "wordCount": 4185
+    },
+    {
+      "id": "ch-20",
+      "title": "Book XX",
+      "wordCount": 5118
+    },
+    {
+      "id": "ch-21",
+      "title": "Book XXI",
+      "wordCount": 6126
+    },
+    {
+      "id": "ch-22",
+      "title": "Book XXII",
+      "wordCount": 5218
+    },
+    {
+      "id": "ch-23",
+      "title": "Book XXIII",
+      "wordCount": 8681
+    },
+    {
+      "id": "ch-24",
+      "title": "Book XXIV",
+      "wordCount": 8218
+    }
+  ]
+}

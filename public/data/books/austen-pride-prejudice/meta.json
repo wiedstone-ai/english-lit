@@ -1,0 +1,323 @@
+{
+  "id": "austen-pride-prejudice",
+  "title": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 340,
+  "estimatedTime": "18 - 24 jam",
+  "coverColor": "rose",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Sastra & Novel",
+  "canonSource": "Lubbock's 100",
+  "description": "Ironi halus, struktur kalimat kompleks, dan kosakata tata krama sosial abad ke-19.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 853
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 803
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 1711
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 1066
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 968
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2360
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2010
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 1942
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 1746
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 2224
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 1612
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 680
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 1707
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 1124
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 1718
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 3403
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1290
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 5218
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 1921
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 1654
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 2016
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 1748
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 1627
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 1956
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 1534
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 2349
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 1271
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 1460
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 2415
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 1237
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 1579
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 1508
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 1877
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 2114
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 3020
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 2026
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 1380
+    },
+    {
+      "id": "ch-38",
+      "title": "XXXVIII",
+      "wordCount": 1042
+    },
+    {
+      "id": "ch-39",
+      "title": "XXXIX",
+      "wordCount": 1652
+    },
+    {
+      "id": "ch-40",
+      "title": "XL",
+      "wordCount": 1688
+    },
+    {
+      "id": "ch-41",
+      "title": "XLI",
+      "wordCount": 2297
+    },
+    {
+      "id": "ch-42",
+      "title": "XLII",
+      "wordCount": 1840
+    },
+    {
+      "id": "ch-43",
+      "title": "XLIII",
+      "wordCount": 4896
+    },
+    {
+      "id": "ch-44",
+      "title": "XLIV",
+      "wordCount": 2349
+    },
+    {
+      "id": "ch-45",
+      "title": "XLV",
+      "wordCount": 1750
+    },
+    {
+      "id": "ch-46",
+      "title": "XLVI",
+      "wordCount": 3033
+    },
+    {
+      "id": "ch-47",
+      "title": "XLVII",
+      "wordCount": 4106
+    },
+    {
+      "id": "ch-48",
+      "title": "XLVIII",
+      "wordCount": 2269
+    },
+    {
+      "id": "ch-49",
+      "title": "XLIX",
+      "wordCount": 2257
+    },
+    {
+      "id": "ch-50",
+      "title": "L",
+      "wordCount": 2220
+    },
+    {
+      "id": "ch-51",
+      "title": "LI",
+      "wordCount": 2085
+    },
+    {
+      "id": "ch-52",
+      "title": "LII",
+      "wordCount": 3046
+    },
+    {
+      "id": "ch-53",
+      "title": "LIII",
+      "wordCount": 2969
+    },
+    {
+      "id": "ch-54",
+      "title": "LIV",
+      "wordCount": 1610
+    },
+    {
+      "id": "ch-55",
+      "title": "LV",
+      "wordCount": 2345
+    },
+    {
+      "id": "ch-56",
+      "title": "LVI",
+      "wordCount": 2756
+    },
+    {
+      "id": "ch-57",
+      "title": "LVII",
+      "wordCount": 1665
+    },
+    {
+      "id": "ch-58",
+      "title": "LVIII",
+      "wordCount": 2439
+    },
+    {
+      "id": "ch-59",
+      "title": "LIX",
+      "wordCount": 2498
+    },
+    {
+      "id": "ch-60",
+      "title": "LX",
+      "wordCount": 1599
+    },
+    {
+      "id": "ch-61",
+      "title": "LXI",
+      "wordCount": 1247
+    }
+  ]
+}

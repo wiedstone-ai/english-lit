@@ -1,0 +1,83 @@
+{
+  "id": "augustine-confessions",
+  "title": "Confessions",
+  "author": "Augustine of Hippo",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 300,
+  "estimatedTime": "17 - 23 jam",
+  "coverColor": "slate",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Filsafat & Etika",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Otobiografi filosofis klasik pertama di Barat; kaya kosakata introspeksi.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 8054
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 4349
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 6230
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 7903
+    },
+    {
+      "id": "ch-5",
+      "title": "Book V",
+      "wordCount": 7471
+    },
+    {
+      "id": "ch-6",
+      "title": "Book VI",
+      "wordCount": 8898
+    },
+    {
+      "id": "ch-7",
+      "title": "Book VII",
+      "wordCount": 9177
+    },
+    {
+      "id": "ch-8",
+      "title": "Book VIII",
+      "wordCount": 8979
+    },
+    {
+      "id": "ch-9",
+      "title": "Book IX",
+      "wordCount": 9690
+    },
+    {
+      "id": "ch-10",
+      "title": "Book X",
+      "wordCount": 18637
+    },
+    {
+      "id": "ch-11",
+      "title": "Book XI",
+      "wordCount": 10848
+    },
+    {
+      "id": "ch-12",
+      "title": "Book XII",
+      "wordCount": 11282
+    },
+    {
+      "id": "ch-13",
+      "title": "Book XIII",
+      "wordCount": 14236
+    }
+  ]
+}

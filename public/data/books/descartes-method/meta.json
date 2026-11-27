@@ -1,0 +1,38 @@
+{
+  "id": "descartes-method",
+  "title": "Discourse on Method & Meditations",
+  "author": "René Descartes",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 130,
+  "estimatedTime": "8 - 11 jam",
+  "coverColor": "indigo",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Filsafat & Etika",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Dasar rasionalisme modern dan argumen deduktif.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Appendix",
+      "wordCount": 2959
+    },
+    {
+      "id": "ch-2",
+      "title": "Discourse on the Method of Rightly Conducting One’s Reason and of Seeking Truth in the Sciences",
+      "wordCount": 22990
+    },
+    {
+      "id": "ch-3",
+      "title": "Meditations on the First Philosophy",
+      "wordCount": 30051
+    },
+    {
+      "id": "ch-4",
+      "title": "Selections from the Principles of Philosophy",
+      "wordCount": 30532
+    }
+  ]
+}

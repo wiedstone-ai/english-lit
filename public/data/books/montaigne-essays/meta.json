@@ -1,0 +1,308 @@
+{
+  "id": "montaigne-essays",
+  "title": "Essays (Book I)",
+  "author": "Michel de Montaigne",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 220,
+  "estimatedTime": "13 - 17 jam",
+  "coverColor": "amber",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Esai & Pemikiran",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Pelopor genre esai modern dengan gaya reflektif, skeptis, dan humanis.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Chapter I",
+      "wordCount": 1813
+    },
+    {
+      "id": "ch-2",
+      "title": "Chapter II",
+      "wordCount": 1276
+    },
+    {
+      "id": "ch-3",
+      "title": "Chapter III",
+      "wordCount": 3164
+    },
+    {
+      "id": "ch-4",
+      "title": "Chapter IV",
+      "wordCount": 939
+    },
+    {
+      "id": "ch-5",
+      "title": "Chapter IX",
+      "wordCount": 2367
+    },
+    {
+      "id": "ch-6",
+      "title": "Chapter L",
+      "wordCount": 1443
+    },
+    {
+      "id": "ch-7",
+      "title": "Chapter LI",
+      "wordCount": 1378
+    },
+    {
+      "id": "ch-8",
+      "title": "Chapter LII",
+      "wordCount": 295
+    },
+    {
+      "id": "ch-9",
+      "title": "Chapter LIII",
+      "wordCount": 507
+    },
+    {
+      "id": "ch-10",
+      "title": "Chapter LIV",
+      "wordCount": 1399
+    },
+    {
+      "id": "ch-11",
+      "title": "Chapter LV",
+      "wordCount": 793
+    },
+    {
+      "id": "ch-12",
+      "title": "Chapter LVI",
+      "wordCount": 3918
+    },
+    {
+      "id": "ch-13",
+      "title": "Chapter LVII",
+      "wordCount": 1206
+    },
+    {
+      "id": "ch-14",
+      "title": "Chapter V",
+      "wordCount": 1109
+    },
+    {
+      "id": "ch-15",
+      "title": "Chapter VI",
+      "wordCount": 1012
+    },
+    {
+      "id": "ch-16",
+      "title": "Chapter VII",
+      "wordCount": 587
+    },
+    {
+      "id": "ch-17",
+      "title": "Chapter VIII",
+      "wordCount": 445
+    },
+    {
+      "id": "ch-18",
+      "title": "Chapter X",
+      "wordCount": 987
+    },
+    {
+      "id": "ch-19",
+      "title": "Chapter XI",
+      "wordCount": 1830
+    },
+    {
+      "id": "ch-20",
+      "title": "Chapter XII",
+      "wordCount": 1049
+    },
+    {
+      "id": "ch-21",
+      "title": "Chapter XIII",
+      "wordCount": 623
+    },
+    {
+      "id": "ch-22",
+      "title": "Chapter XIV",
+      "wordCount": 523
+    },
+    {
+      "id": "ch-23",
+      "title": "Chapter XIX",
+      "wordCount": 7217
+    },
+    {
+      "id": "ch-24",
+      "title": "Chapter XL",
+      "wordCount": 8887
+    },
+    {
+      "id": "ch-25",
+      "title": "Chapter XLI",
+      "wordCount": 1060
+    },
+    {
+      "id": "ch-26",
+      "title": "Chapter XLII",
+      "wordCount": 4112
+    },
+    {
+      "id": "ch-27",
+      "title": "Chapter XLIII",
+      "wordCount": 849
+    },
+    {
+      "id": "ch-28",
+      "title": "Chapter XLIV",
+      "wordCount": 971
+    },
+    {
+      "id": "ch-29",
+      "title": "Chapter XLIX",
+      "wordCount": 1806
+    },
+    {
+      "id": "ch-30",
+      "title": "Chapter XLV",
+      "wordCount": 561
+    },
+    {
+      "id": "ch-31",
+      "title": "Chapter XLVI",
+      "wordCount": 2161
+    },
+    {
+      "id": "ch-32",
+      "title": "Chapter XLVII",
+      "wordCount": 2716
+    },
+    {
+      "id": "ch-33",
+      "title": "Chapter XLVIII",
+      "wordCount": 3695
+    },
+    {
+      "id": "ch-34",
+      "title": "Chapter XV",
+      "wordCount": 590
+    },
+    {
+      "id": "ch-35",
+      "title": "Chapter XVI",
+      "wordCount": 1449
+    },
+    {
+      "id": "ch-36",
+      "title": "Chapter XVII",
+      "wordCount": 1135
+    },
+    {
+      "id": "ch-37",
+      "title": "Chapter XVIII",
+      "wordCount": 1147
+    },
+    {
+      "id": "ch-38",
+      "title": "Chapter XX",
+      "wordCount": 5144
+    },
+    {
+      "id": "ch-39",
+      "title": "Chapter XXI",
+      "wordCount": 284
+    },
+    {
+      "id": "ch-40",
+      "title": "Chapter XXII",
+      "wordCount": 7682
+    },
+    {
+      "id": "ch-41",
+      "title": "Chapter XXIII",
+      "wordCount": 4480
+    },
+    {
+      "id": "ch-42",
+      "title": "Chapter XXIV",
+      "wordCount": 5660
+    },
+    {
+      "id": "ch-43",
+      "title": "Chapter XXIX",
+      "wordCount": 2728
+    },
+    {
+      "id": "ch-44",
+      "title": "Chapter XXV",
+      "wordCount": 16718
+    },
+    {
+      "id": "ch-45",
+      "title": "Chapter XXVI",
+      "wordCount": 1673
+    },
+    {
+      "id": "ch-46",
+      "title": "Chapter XXVII",
+      "wordCount": 5970
+    },
+    {
+      "id": "ch-47",
+      "title": "Chapter XXVIII",
+      "wordCount": 126
+    },
+    {
+      "id": "ch-48",
+      "title": "Chapter XXX",
+      "wordCount": 6019
+    },
+    {
+      "id": "ch-49",
+      "title": "Chapter XXXI",
+      "wordCount": 899
+    },
+    {
+      "id": "ch-50",
+      "title": "Chapter XXXII",
+      "wordCount": 672
+    },
+    {
+      "id": "ch-51",
+      "title": "Chapter XXXIII",
+      "wordCount": 1316
+    },
+    {
+      "id": "ch-52",
+      "title": "Chapter XXXIV",
+      "wordCount": 519
+    },
+    {
+      "id": "ch-53",
+      "title": "Chapter XXXIX",
+      "wordCount": 2342
+    },
+    {
+      "id": "ch-54",
+      "title": "Chapter XXXV",
+      "wordCount": 1442
+    },
+    {
+      "id": "ch-55",
+      "title": "Chapter XXXVI",
+      "wordCount": 1660
+    },
+    {
+      "id": "ch-56",
+      "title": "Chapter XXXVII",
+      "wordCount": 1318
+    },
+    {
+      "id": "ch-57",
+      "title": "Chapter XXXVIII",
+      "wordCount": 4893
+    },
+    {
+      "id": "ch-58",
+      "title": "The Author to the Reader",
+      "wordCount": 261
+    }
+  ]
+}

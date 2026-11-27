@@ -1,0 +1,128 @@
+{
+  "id": "darwin-beagle",
+  "title": "The Voyage of the Beagle",
+  "author": "Charles Darwin",
+  "cefr": "B2 - C1",
+  "toeflIbt": "85 - 105",
+  "toeflItp": "580 - 635",
+  "estimatedPages": 420,
+  "estimatedTime": "22 - 28 jam",
+  "coverColor": "emerald",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Sains & Alam",
+  "canonSource": "Harvard Classics; Lubbock's 100",
+  "description": "Catatan perjalanan ilmiah yang naratif dan ramah pembaca sebelum Origin of Species.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 6580
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 7708
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 9414
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 7257
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 9293
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 6479
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 7489
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 14186
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 10768
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 10932
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 7632
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 8174
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 7291
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 8945
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 9565
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 14333
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 11376
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 11953
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 8139
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 11540
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 9164
+    },
+    {
+      "id": "ch-22",
+      "title": "List of Illustrations",
+      "wordCount": 402
+    }
+  ]
+}

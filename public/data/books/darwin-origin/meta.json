@@ -1,0 +1,108 @@
+{
+  "id": "darwin-origin",
+  "title": "On the Origin of Species",
+  "author": "Charles Darwin",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 400,
+  "estimatedTime": "22 - 30 jam",
+  "coverColor": "emerald",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Sains & Alam",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Argumen ilmiah paling berpengaruh abad ke-19; melatih kosakata biologi & penalaran bukti.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 12403
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 6470
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 6202
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 19787
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 12152
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 15652
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 16830
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 13980
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 12910
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 11514
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 11317
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 12177
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 8642
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 18476
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 11458
+    },
+    {
+      "id": "ch-16",
+      "title": "Glossary of the Principal Scientific Terms Used in the Present Volume",
+      "wordCount": 4749
+    },
+    {
+      "id": "ch-17",
+      "title": "List of Illustrations",
+      "wordCount": 10
+    },
+    {
+      "id": "ch-18",
+      "title": "An Historical Sketch of the Progress of Opinion on the Origin of Species, Previously to the Publication of the First Edition of This Work",
+      "wordCount": 3381
+    }
+  ]
+}

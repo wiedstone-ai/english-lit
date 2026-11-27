@@ -1,0 +1,78 @@
+{
+  "id": "hume-enquiry",
+  "title": "An Enquiry Concerning Human Understanding",
+  "author": "David Hume",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 120",
+  "toeflItp": "645 - 677",
+  "estimatedPages": 150,
+  "estimatedTime": "9 - 13 jam",
+  "coverColor": "indigo",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Filsafat & Etika",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Empirisme Inggris dengan prosa abad ke-18 yang presisi dan elegan.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 3579
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 1757
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 466
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 4928
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 4649
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 952
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 5798
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 7450
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 1140
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 6980
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 5360
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 4881
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "id": "bacon-essays",
+  "title": "Essays (Civil and Moral)",
+  "author": "Francis Bacon",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 140,
+  "estimatedTime": "8 - 11 jam",
+  "coverColor": "amber",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Esai & Pemikiran",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Aforisme padat tentang kebijaksanaan, ilmu pengetahuan, dan kepemimpinan.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Notes to Essays",
+      "wordCount": 5381
+    },
+    {
+      "id": "ch-2",
+      "title": "Of Adversity",
+      "wordCount": 416
+    },
+    {
+      "id": "ch-3",
+      "title": "Of Ambition",
+      "wordCount": 770
+    },
+    {
+      "id": "ch-4",
+      "title": "Of Anger",
+      "wordCount": 663
+    },
+    {
+      "id": "ch-5",
+      "title": "Of Atheism",
+      "wordCount": 954
+    },
+    {
+      "id": "ch-6",
+      "title": "Of Beauty",
+      "wordCount": 417
+    },
+    {
+      "id": "ch-7",
+      "title": "Of Boldness",
+      "wordCount": 631
+    },
+    {
+      "id": "ch-8",
+      "title": "Of Building",
+      "wordCount": 1551
+    },
+    {
+      "id": "ch-9",
+      "title": "Of Ceremonies and Respects",
+      "wordCount": 558
+    },
+    {
+      "id": "ch-10",
+      "title": "Of Counsel",
+      "wordCount": 1541
+    },
+    {
+      "id": "ch-11",
+      "title": "Of Cunning",
+      "wordCount": 1305
+    },
+    {
+      "id": "ch-12",
+      "title": "Of Custom and Education",
+      "wordCount": 616
+    },
+    {
+      "id": "ch-13",
+      "title": "Of Death",
+      "wordCount": 598
+    },
+    {
+      "id": "ch-14",
+      "title": "Of Deformity",
+      "wordCount": 422
+    },
+    {
+      "id": "ch-15",
+      "title": "Of Delays",
+      "wordCount": 349
+    },
+    {
+      "id": "ch-16",
+      "title": "Of Discourse",
+      "wordCount": 680
+    },
+    {
+      "id": "ch-17",
+      "title": "Of Dispatch",
+      "wordCount": 483
+    },
+    {
+      "id": "ch-18",
+      "title": "Of Empire",
+      "wordCount": 1593
+    },
+    {
+      "id": "ch-19",
+      "title": "Of Envy",
+      "wordCount": 1719
+    },
+    {
+      "id": "ch-20",
+      "title": "Of Expense",
+      "wordCount": 431
+    },
+    {
+      "id": "ch-21",
+      "title": "Of Faction",
+      "wordCount": 593
+    },
+    {
+      "id": "ch-22",
+      "title": "Of Fame",
+      "wordCount": 586
+    },
+    {
+      "id": "ch-23",
+      "title": "Of Followers and Friends",
+      "wordCount": 554
+    },
+    {
+      "id": "ch-24",
+      "title": "Of Fortune",
+      "wordCount": 602
+    },
+    {
+      "id": "ch-25",
+      "title": "Of Friendship",
+      "wordCount": 2615
+    },
+    {
+      "id": "ch-26",
+      "title": "Of Gardens",
+      "wordCount": 2332
+    },
+    {
+      "id": "ch-27",
+      "title": "Of Goodness and Goodness of Nature",
+      "wordCount": 882
+    },
+    {
+      "id": "ch-28",
+      "title": "Of Great Place",
+      "wordCount": 1176
+    },
+    {
+      "id": "ch-29",
+      "title": "Of Honor and Reputation",
+      "wordCount": 592
+    },
+    {
+      "id": "ch-30",
+      "title": "Of Innovations",
+      "wordCount": 429
+    },
+    {
+      "id": "ch-31",
+      "title": "Of Judicature",
+      "wordCount": 1443
+    },
+    {
+      "id": "ch-32",
+      "title": "Of Love",
+      "wordCount": 649
+    },
+    {
+      "id": "ch-33",
+      "title": "Of Marriage and Single Life",
+      "wordCount": 608
+    },
+    {
+      "id": "ch-34",
+      "title": "Of Masques and Triumphs",
+      "wordCount": 582
+    },
+    {
+      "id": "ch-35",
+      "title": "Of Nature in Men",
+      "wordCount": 539
+    },
+    {
+      "id": "ch-36",
+      "title": "Of Negotiating",
+      "wordCount": 535
+    },
+    {
+      "id": "ch-37",
+      "title": "Of Nobility",
+      "wordCount": 515
+    },
+    {
+      "id": "ch-38",
+      "title": "Of Parents and Children",
+      "wordCount": 506
+    },
+    {
+      "id": "ch-39",
+      "title": "Of Plantations",
+      "wordCount": 1060
+    },
+    {
+      "id": "ch-40",
+      "title": "Of Praise",
+      "wordCount": 558
+    },
+    {
+      "id": "ch-41",
+      "title": "Of Prophecies",
+      "wordCount": 863
+    },
+    {
+      "id": "ch-42",
+      "title": "Of Regiment of Health",
+      "wordCount": 622
+    },
+    {
+      "id": "ch-43",
+      "title": "Of Revenge",
+      "wordCount": 501
+    },
+    {
+      "id": "ch-44",
+      "title": "Of Riches",
+      "wordCount": 1168
+    },
+    {
+      "id": "ch-45",
+      "title": "Of Seditions and Troubles",
+      "wordCount": 2082
+    },
+    {
+      "id": "ch-46",
+      "title": "Of Seeming Wise",
+      "wordCount": 476
+    },
+    {
+      "id": "ch-47",
+      "title": "Of Simulation and Dissimulation",
+      "wordCount": 1131
+    },
+    {
+      "id": "ch-48",
+      "title": "Of Studies",
+      "wordCount": 530
+    },
+    {
+      "id": "ch-49",
+      "title": "Of Suitors",
+      "wordCount": 27
+    },
+    {
+      "id": "ch-50",
+      "title": "Of Superstition",
+      "wordCount": 524
+    },
+    {
+      "id": "ch-51",
+      "title": "Of Suspicion",
+      "wordCount": 415
+    },
+    {
+      "id": "ch-52",
+      "title": "Of Travel",
+      "wordCount": 801
+    },
+    {
+      "id": "ch-53",
+      "title": "Of Truth",
+      "wordCount": 875
+    },
+    {
+      "id": "ch-54",
+      "title": "Of Unity in Religion",
+      "wordCount": 1195
+    },
+    {
+      "id": "ch-55",
+      "title": "Of Usury",
+      "wordCount": 1298
+    },
+    {
+      "id": "ch-56",
+      "title": "Of Vain-glory",
+      "wordCount": 601
+    },
+    {
+      "id": "ch-57",
+      "title": "Of Vicissitude of Things",
+      "wordCount": 1891
+    },
+    {
+      "id": "ch-58",
+      "title": "Of Wisdom for a Man's Self",
+      "wordCount": 422
+    },
+    {
+      "id": "ch-59",
+      "title": "Of Youth and Age",
+      "wordCount": 664
+    },
+    {
+      "id": "ch-60",
+      "title": "Of a King",
+      "wordCount": 795
+    },
+    {
+      "id": "ch-61",
+      "title": "Of the True Greatness of Kingdoms and Estates",
+      "wordCount": 3224
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "smith-wealth-of-nations",
+  "title": "The Wealth of Nations",
+  "author": "Adam Smith",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 120",
+  "toeflItp": "645 - 677",
+  "estimatedPages": 450,
+  "estimatedTime": "25 - 35 jam",
+  "coverColor": "slate",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Politik & Ekonomi",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Fondasi ilmu ekonomi modern, pembagian kerja, dan mekanisme pasar.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Appendix1646",
+      "wordCount": 87
+    },
+    {
+      "id": "ch-2",
+      "title": "Book I",
+      "wordCount": 30
+    },
+    {
+      "id": "ch-3",
+      "title": "Introduction",
+      "wordCount": 869
+    },
+    {
+      "id": "ch-4",
+      "title": "Book II",
+      "wordCount": 8
+    },
+    {
+      "id": "ch-5",
+      "title": "Book III",
+      "wordCount": 9
+    },
+    {
+      "id": "ch-6",
+      "title": "Introduction",
+      "wordCount": 149
+    },
+    {
+      "id": "ch-7",
+      "title": "Book IV",
+      "wordCount": 5
+    },
+    {
+      "id": "ch-8",
+      "title": "Book V",
+      "wordCount": 8
+    },
+    {
+      "id": "ch-9",
+      "title": "I",
+      "wordCount": 3491
+    },
+    {
+      "id": "ch-10",
+      "title": "II",
+      "wordCount": 1583
+    },
+    {
+      "id": "ch-11",
+      "title": "III",
+      "wordCount": 1870
+    },
+    {
+      "id": "ch-12",
+      "title": "IV",
+      "wordCount": 2652
+    },
+    {
+      "id": "ch-13",
+      "title": "V",
+      "wordCount": 7180
+    },
+    {
+      "id": "ch-14",
+      "title": "VI",
+      "wordCount": 2993
+    },
+    {
+      "id": "ch-15",
+      "title": "VII",
+      "wordCount": 3692
+    },
+    {
+      "id": "ch-16",
+      "title": "VIII",
+      "wordCount": 9414
+    },
+    {
+      "id": "ch-17",
+      "title": "IX",
+      "wordCount": 4506
+    },
+    {
+      "id": "ch-18",
+      "title": "X",
+      "wordCount": 18387
+    },
+    {
+      "id": "ch-19",
+      "title": "XI",
+      "wordCount": 45623
+    },
+    {
+      "id": "ch-20",
+      "title": "I",
+      "wordCount": 3144
+    },
+    {
+      "id": "ch-21",
+      "title": "II",
+      "wordCount": 19371
+    },
+    {
+      "id": "ch-22",
+      "title": "III",
+      "wordCount": 7979
+    },
+    {
+      "id": "ch-23",
+      "title": "IV",
+      "wordCount": 3624
+    },
+    {
+      "id": "ch-24",
+      "title": "V",
+      "wordCount": 6614
+    },
+    {
+      "id": "ch-25",
+      "title": "I",
+      "wordCount": 1975
+    },
+    {
+      "id": "ch-26",
+      "title": "II",
+      "wordCount": 4727
+    },
+    {
+      "id": "ch-27",
+      "title": "III",
+      "wordCount": 4384
+    },
+    {
+      "id": "ch-28",
+      "title": "IV",
+      "wordCount": 5288
+    },
+    {
+      "id": "ch-29",
+      "title": "I",
+      "wordCount": 9393
+    },
+    {
+      "id": "ch-30",
+      "title": "II",
+      "wordCount": 8359
+    },
+    {
+      "id": "ch-31",
+      "title": "III",
+      "wordCount": 11071
+    },
+    {
+      "id": "ch-32",
+      "title": "IV",
+      "wordCount": 2104
+    },
+    {
+      "id": "ch-33",
+      "title": "V",
+      "wordCount": 16390
+    },
+    {
+      "id": "ch-34",
+      "title": "VI",
+      "wordCount": 5209
+    },
+    {
+      "id": "ch-35",
+      "title": "VII",
+      "wordCount": 36572
+    },
+    {
+      "id": "ch-36",
+      "title": "VIII",
+      "wordCount": 8415
+    },
+    {
+      "id": "ch-37",
+      "title": "IX",
+      "wordCount": 10839
+    },
+    {
+      "id": "ch-38",
+      "title": "I",
+      "wordCount": 50879
+    },
+    {
+      "id": "ch-39",
+      "title": "II",
+      "wordCount": 39445
+    },
+    {
+      "id": "ch-40",
+      "title": "III",
+      "wordCount": 18080
+    },
+    {
+      "id": "ch-41",
+      "title": "Editor’s Introduction",
+      "wordCount": 13235
+    }
+  ]
+}

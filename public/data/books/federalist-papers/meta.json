@@ -1,0 +1,443 @@
+{
+  "id": "federalist-papers",
+  "title": "The Federalist Papers",
+  "author": "Hamilton, Madison & Jay",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 120",
+  "toeflItp": "645 - 677",
+  "estimatedPages": 420,
+  "estimatedTime": "24 - 32 jam",
+  "coverColor": "slate",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Politik & Ekonomi",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Esai argumen politik dan hukum tata negara tingkat tinggi.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 1607
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 1689
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 1468
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 1662
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 1364
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 1967
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2281
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 2011
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 2002
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 3028
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 2522
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 2172
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 987
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 2153
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 3103
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 2068
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1595
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 2121
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 2054
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 1551
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 2017
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 3505
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 1830
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 1843
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 2013
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 2406
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 1454
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 1624
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX32",
+      "wordCount": 2261
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 1987
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 1757
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 1509
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 1710
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 2236
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 2279
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 2756
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 2738
+    },
+    {
+      "id": "ch-38",
+      "title": "XXXVIII",
+      "wordCount": 3350
+    },
+    {
+      "id": "ch-39",
+      "title": "XXXIX",
+      "wordCount": 2630
+    },
+    {
+      "id": "ch-40",
+      "title": "XL",
+      "wordCount": 3046
+    },
+    {
+      "id": "ch-41",
+      "title": "XLI",
+      "wordCount": 3568
+    },
+    {
+      "id": "ch-42",
+      "title": "XLII",
+      "wordCount": 2800
+    },
+    {
+      "id": "ch-43",
+      "title": "XLIII",
+      "wordCount": 3455
+    },
+    {
+      "id": "ch-44",
+      "title": "XLIV",
+      "wordCount": 2918
+    },
+    {
+      "id": "ch-45",
+      "title": "XLV",
+      "wordCount": 2147
+    },
+    {
+      "id": "ch-46",
+      "title": "XLVI",
+      "wordCount": 2638
+    },
+    {
+      "id": "ch-47",
+      "title": "XLVII",
+      "wordCount": 2771
+    },
+    {
+      "id": "ch-48",
+      "title": "XLVIII",
+      "wordCount": 1894
+    },
+    {
+      "id": "ch-49",
+      "title": "XLIX",
+      "wordCount": 1678
+    },
+    {
+      "id": "ch-50",
+      "title": "L",
+      "wordCount": 1124
+    },
+    {
+      "id": "ch-51",
+      "title": "LI",
+      "wordCount": 1947
+    },
+    {
+      "id": "ch-52",
+      "title": "LII",
+      "wordCount": 1866
+    },
+    {
+      "id": "ch-53",
+      "title": "LIII",
+      "wordCount": 2187
+    },
+    {
+      "id": "ch-54",
+      "title": "LIV",
+      "wordCount": 2020
+    },
+    {
+      "id": "ch-55",
+      "title": "LV",
+      "wordCount": 2069
+    },
+    {
+      "id": "ch-56",
+      "title": "LVI",
+      "wordCount": 1593
+    },
+    {
+      "id": "ch-57",
+      "title": "LVII",
+      "wordCount": 2242
+    },
+    {
+      "id": "ch-58",
+      "title": "LVIII",
+      "wordCount": 2114
+    },
+    {
+      "id": "ch-59",
+      "title": "LIX",
+      "wordCount": 1927
+    },
+    {
+      "id": "ch-60",
+      "title": "LX",
+      "wordCount": 2266
+    },
+    {
+      "id": "ch-61",
+      "title": "LXI",
+      "wordCount": 1549
+    },
+    {
+      "id": "ch-62",
+      "title": "LXII",
+      "wordCount": 2399
+    },
+    {
+      "id": "ch-63",
+      "title": "LXIII",
+      "wordCount": 3058
+    },
+    {
+      "id": "ch-64",
+      "title": "LXIV",
+      "wordCount": 2327
+    },
+    {
+      "id": "ch-65",
+      "title": "LXV",
+      "wordCount": 2039
+    },
+    {
+      "id": "ch-66",
+      "title": "LXVI",
+      "wordCount": 2254
+    },
+    {
+      "id": "ch-67",
+      "title": "LXVII",
+      "wordCount": 1659
+    },
+    {
+      "id": "ch-68",
+      "title": "LXVIII",
+      "wordCount": 1525
+    },
+    {
+      "id": "ch-69",
+      "title": "LXIX",
+      "wordCount": 2772
+    },
+    {
+      "id": "ch-70",
+      "title": "LXX",
+      "wordCount": 3081
+    },
+    {
+      "id": "ch-71",
+      "title": "LXXI",
+      "wordCount": 1729
+    },
+    {
+      "id": "ch-72",
+      "title": "LXXII",
+      "wordCount": 2066
+    },
+    {
+      "id": "ch-73",
+      "title": "LXXIII",
+      "wordCount": 2376
+    },
+    {
+      "id": "ch-74",
+      "title": "LXXIV",
+      "wordCount": 1033
+    },
+    {
+      "id": "ch-75",
+      "title": "LXXV",
+      "wordCount": 1962
+    },
+    {
+      "id": "ch-76",
+      "title": "LXXVI",
+      "wordCount": 1953
+    },
+    {
+      "id": "ch-77",
+      "title": "LXXVII",
+      "wordCount": 1997
+    },
+    {
+      "id": "ch-78",
+      "title": "LXXVIII",
+      "wordCount": 3033
+    },
+    {
+      "id": "ch-79",
+      "title": "LXXIX",
+      "wordCount": 1042
+    },
+    {
+      "id": "ch-80",
+      "title": "LXXX",
+      "wordCount": 2476
+    },
+    {
+      "id": "ch-81",
+      "title": "LXXXI",
+      "wordCount": 3811
+    },
+    {
+      "id": "ch-82",
+      "title": "LXXXII",
+      "wordCount": 1553
+    },
+    {
+      "id": "ch-83",
+      "title": "LXXXIII",
+      "wordCount": 5743
+    },
+    {
+      "id": "ch-84",
+      "title": "LXXXIV",
+      "wordCount": 3947
+    },
+    {
+      "id": "ch-85",
+      "title": "LXXXV",
+      "wordCount": 2678
+    }
+  ]
+}

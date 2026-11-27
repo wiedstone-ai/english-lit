@@ -23,7 +23,7 @@ export interface ChapterData {
   wordCount: number;
   illustration?: ChapterIllustration;
   uniqueLemmas: string[];
-  paragraphs: ParagraphData[];
+  paragraphs: Array<string | ParagraphData>;
 }
 
 export interface ChapterSummary {
@@ -44,6 +44,8 @@ export interface BookMeta {
   coverColor: string;
   coverImage?: string;
   isUnabridged?: boolean;
+  category?: string;
+  canonSource?: string;
   description: string;
   chapterCount: number;
   totalWords: number;

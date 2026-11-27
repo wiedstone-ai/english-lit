@@ -1,0 +1,43 @@
+{
+  "id": "shakespeare-hamlet",
+  "title": "Hamlet",
+  "author": "William Shakespeare",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 120",
+  "toeflItp": "645 - 677",
+  "estimatedPages": 120,
+  "estimatedTime": "7 - 10 jam",
+  "coverColor": "rose",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Sastra & Drama",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Tragedi puncak bahasa Inggris klasik; sangat kaya idiom, metafora, & psikologi karakter.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Act I",
+      "wordCount": 5970
+    },
+    {
+      "id": "ch-2",
+      "title": "Act II",
+      "wordCount": 3292
+    },
+    {
+      "id": "ch-3",
+      "title": "Act III",
+      "wordCount": 4790
+    },
+    {
+      "id": "ch-4",
+      "title": "Act IV",
+      "wordCount": 4321
+    },
+    {
+      "id": "ch-5",
+      "title": "Act V",
+      "wordCount": 2780
+    }
+  ]
+}

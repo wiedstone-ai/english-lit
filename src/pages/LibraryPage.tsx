@@ -7,7 +7,9 @@ const BADGE_STYLES: Record<string, string> = {
   A2: 'bg-emerald-100 text-emerald-800 border-emerald-200',
   B1: 'bg-sky-100 text-sky-800 border-sky-200',
   B2: 'bg-amber-100 text-amber-800 border-amber-200',
+  'B2 - C1': 'bg-orange-100 text-orange-800 border-orange-200',
   C1: 'bg-rose-100 text-rose-800 border-rose-200',
+  'C1 - C2': 'bg-purple-100 text-purple-800 border-purple-200',
 };
 
 const COVER_ACCENTS: Record<string, string> = {
@@ -15,6 +17,8 @@ const COVER_ACCENTS: Record<string, string> = {
   sky: 'from-sky-600 to-indigo-700',
   amber: 'from-amber-600 to-orange-700',
   rose: 'from-rose-700 to-red-900',
+  slate: 'from-slate-700 to-slate-900',
+  indigo: 'from-indigo-700 to-violet-900',
 };
 
 const LEVEL_DESCRIPTIONS: Record<string, { title: string; subtitle: string; toefl: string }> = {
@@ -125,6 +129,21 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
 
             <div className="flex flex-1 flex-col justify-between p-5">
               <div>
+                {(book.category || book.canonSource) && (
+                  <div className="mb-3 flex flex-wrap gap-1.5">
+                    {book.category && (
+                      <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-700">
+                        Kategori: {book.category}
+                      </span>
+                    )}
+                    {book.canonSource && (
+                      <span className="rounded-md bg-amber-50 border border-amber-200/70 px-2 py-0.5 text-[11px] font-medium text-amber-800">
+                        {book.canonSource}
+                      </span>
+                    )}
+                  </div>
+                )}
+
                 <p className="text-sm text-slate-600 leading-relaxed">{book.description}</p>
 
                 <div className="mt-4 flex flex-wrap gap-3 text-xs text-slate-500">

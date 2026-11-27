@@ -1,0 +1,138 @@
+{
+  "id": "homer-odyssey",
+  "title": "The Odyssey",
+  "author": "Homer",
+  "cefr": "B2 - C1",
+  "toeflIbt": "80 - 105",
+  "toeflItp": "550 - 635",
+  "estimatedPages": 300,
+  "estimatedTime": "16 - 22 jam",
+  "coverColor": "sky",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Sastra & Epik",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Epik petualangan klasik kepulangan Odysseus menuju Ithaca.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 4357
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 4304
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 5077
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 8532
+    },
+    {
+      "id": "ch-5",
+      "title": "Book V",
+      "wordCount": 4790
+    },
+    {
+      "id": "ch-6",
+      "title": "Book VI",
+      "wordCount": 3384
+    },
+    {
+      "id": "ch-7",
+      "title": "Book VII",
+      "wordCount": 3300
+    },
+    {
+      "id": "ch-8",
+      "title": "Book VIII",
+      "wordCount": 5689
+    },
+    {
+      "id": "ch-9",
+      "title": "Book IX",
+      "wordCount": 5519
+    },
+    {
+      "id": "ch-10",
+      "title": "Book X",
+      "wordCount": 5655
+    },
+    {
+      "id": "ch-11",
+      "title": "Book XI",
+      "wordCount": 6378
+    },
+    {
+      "id": "ch-12",
+      "title": "Book XII",
+      "wordCount": 4614
+    },
+    {
+      "id": "ch-13",
+      "title": "Book XIII",
+      "wordCount": 4478
+    },
+    {
+      "id": "ch-14",
+      "title": "Book XIV",
+      "wordCount": 5330
+    },
+    {
+      "id": "ch-15",
+      "title": "Book XV",
+      "wordCount": 5518
+    },
+    {
+      "id": "ch-16",
+      "title": "Book XVI",
+      "wordCount": 4599
+    },
+    {
+      "id": "ch-17",
+      "title": "Book XVII",
+      "wordCount": 5902
+    },
+    {
+      "id": "ch-18",
+      "title": "Book XVIII",
+      "wordCount": 4261
+    },
+    {
+      "id": "ch-19",
+      "title": "Book XIX",
+      "wordCount": 5899
+    },
+    {
+      "id": "ch-20",
+      "title": "Book XX",
+      "wordCount": 3871
+    },
+    {
+      "id": "ch-21",
+      "title": "Book XXI",
+      "wordCount": 4381
+    },
+    {
+      "id": "ch-22",
+      "title": "Book XXII",
+      "wordCount": 4897
+    },
+    {
+      "id": "ch-23",
+      "title": "Book XXIII",
+      "wordCount": 3684
+    },
+    {
+      "id": "ch-24",
+      "title": "Book XXIV",
+      "wordCount": 5346
+    }
+  ]
+}

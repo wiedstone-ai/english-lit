@@ -10,7 +10,9 @@
   "coverColor": "rose",
   "coverImage": "images/frankenstein/cover.jpg",
   "isUnabridged": true,
-  "description": "Versi lengkap (unabridged: 4 Surat + 24 Bab). Karya sastra klasik tingkat lanjut yang kaya kosakata emosional mendalam, filsafat, dan sains awal.",
+  "category": "Sastra & Novel Gotik",
+  "canonSource": "Kanon Sastra Klasik Inggris",
+  "description": "Versi lengkap (unabridged: 4 Surat + 24 Bab). Kaya kosakata emosional mendalam, filsafat moral, dan sains awal.",
   "chapters": [
     {
       "id": "letter-1",

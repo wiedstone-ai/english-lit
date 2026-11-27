@@ -1,0 +1,33 @@
+{
+  "id": "galileo-two-new-sciences",
+  "title": "Dialogues Concerning Two New Sciences",
+  "author": "Galileo Galilei",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 180,
+  "estimatedTime": "11 - 15 jam",
+  "coverColor": "emerald",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Sains & Alam",
+  "canonSource": "Great Books",
+  "description": "Dasar metode eksperimen fisika dan mekanika modern dalam bentuk dialog.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "First Day",
+      "wordCount": 1014
+    },
+    {
+      "id": "ch-2",
+      "title": "Second Day",
+      "wordCount": 13797
+    },
+    {
+      "id": "ch-3",
+      "title": "Third Day",
+      "wordCount": 41953
+    }
+  ]
+}

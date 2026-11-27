@@ -1,0 +1,178 @@
+{
+  "id": "locke-government",
+  "title": "Two Treatises of Government",
+  "author": "John Locke",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 140,
+  "estimatedTime": "8 - 11 jam",
+  "coverColor": "slate",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Politik & Ekonomi",
+  "canonSource": "Great Books",
+  "description": "Konsep hak asasi alamiah, kontrak sosial, dan pemerintahan konstitusional.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 2
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 3
+    },
+    {
+      "id": "ch-3",
+      "title": "I",
+      "wordCount": 948
+    },
+    {
+      "id": "ch-4",
+      "title": "II",
+      "wordCount": 2703
+    },
+    {
+      "id": "ch-5",
+      "title": "III",
+      "wordCount": 2031
+    },
+    {
+      "id": "ch-6",
+      "title": "IV",
+      "wordCount": 6309
+    },
+    {
+      "id": "ch-7",
+      "title": "V",
+      "wordCount": 1957
+    },
+    {
+      "id": "ch-8",
+      "title": "VI",
+      "wordCount": 6884
+    },
+    {
+      "id": "ch-9",
+      "title": "VII",
+      "wordCount": 1916
+    },
+    {
+      "id": "ch-10",
+      "title": "VIII",
+      "wordCount": 891
+    },
+    {
+      "id": "ch-11",
+      "title": "IX",
+      "wordCount": 5655
+    },
+    {
+      "id": "ch-12",
+      "title": "X",
+      "wordCount": 833
+    },
+    {
+      "id": "ch-13",
+      "title": "XI",
+      "wordCount": 17454
+    },
+    {
+      "id": "ch-14",
+      "title": "I",
+      "wordCount": 474
+    },
+    {
+      "id": "ch-15",
+      "title": "II",
+      "wordCount": 2803
+    },
+    {
+      "id": "ch-16",
+      "title": "III",
+      "wordCount": 1451
+    },
+    {
+      "id": "ch-17",
+      "title": "IV",
+      "wordCount": 583
+    },
+    {
+      "id": "ch-18",
+      "title": "V",
+      "wordCount": 5828
+    },
+    {
+      "id": "ch-19",
+      "title": "VI",
+      "wordCount": 5674
+    },
+    {
+      "id": "ch-20",
+      "title": "VII",
+      "wordCount": 3952
+    },
+    {
+      "id": "ch-21",
+      "title": "VIII",
+      "wordCount": 6322
+    },
+    {
+      "id": "ch-22",
+      "title": "IX",
+      "wordCount": 1210
+    },
+    {
+      "id": "ch-23",
+      "title": "X",
+      "wordCount": 402
+    },
+    {
+      "id": "ch-24",
+      "title": "XI",
+      "wordCount": 2545
+    },
+    {
+      "id": "ch-25",
+      "title": "XII",
+      "wordCount": 833
+    },
+    {
+      "id": "ch-26",
+      "title": "XIII",
+      "wordCount": 2717
+    },
+    {
+      "id": "ch-27",
+      "title": "XIV",
+      "wordCount": 2156
+    },
+    {
+      "id": "ch-28",
+      "title": "XV",
+      "wordCount": 1169
+    },
+    {
+      "id": "ch-29",
+      "title": "XVI",
+      "wordCount": 4733
+    },
+    {
+      "id": "ch-30",
+      "title": "XVII",
+      "wordCount": 351
+    },
+    {
+      "id": "ch-31",
+      "title": "XVIII",
+      "wordCount": 2586
+    },
+    {
+      "id": "ch-32",
+      "title": "XIX",
+      "wordCount": 7826
+    }
+  ]
+}

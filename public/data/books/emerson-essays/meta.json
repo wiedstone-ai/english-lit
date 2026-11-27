@@ -1,0 +1,123 @@
+{
+  "id": "emerson-essays",
+  "title": "Essays & Self-Reliance",
+  "author": "Ralph Waldo Emerson",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 160,
+  "estimatedTime": "9 - 12 jam",
+  "coverColor": "amber",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Esai & Pemikiran",
+  "canonSource": "Harvard Classics",
+  "description": "Pemikiran kemandirian intelektual Amerika dengan retorika yang kuat.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Art",
+      "wordCount": 4268
+    },
+    {
+      "id": "ch-2",
+      "title": "Character",
+      "wordCount": 6053
+    },
+    {
+      "id": "ch-3",
+      "title": "Circles",
+      "wordCount": 4804
+    },
+    {
+      "id": "ch-4",
+      "title": "Compensation",
+      "wordCount": 7780
+    },
+    {
+      "id": "ch-5",
+      "title": "Experience",
+      "wordCount": 9334
+    },
+    {
+      "id": "ch-6",
+      "title": "Friendship",
+      "wordCount": 6039
+    },
+    {
+      "id": "ch-7",
+      "title": "Gifts",
+      "wordCount": 1533
+    },
+    {
+      "id": "ch-8",
+      "title": "Heroism",
+      "wordCount": 4714
+    },
+    {
+      "id": "ch-9",
+      "title": "History",
+      "wordCount": 8312
+    },
+    {
+      "id": "ch-10",
+      "title": "Intellect",
+      "wordCount": 4954
+    },
+    {
+      "id": "ch-11",
+      "title": "Love",
+      "wordCount": 4399
+    },
+    {
+      "id": "ch-12",
+      "title": "Manners",
+      "wordCount": 8183
+    },
+    {
+      "id": "ch-13",
+      "title": "Nature",
+      "wordCount": 6270
+    },
+    {
+      "id": "ch-14",
+      "title": "New England Reformers",
+      "wordCount": 7824
+    },
+    {
+      "id": "ch-15",
+      "title": "Nominalist and Realist",
+      "wordCount": 5460
+    },
+    {
+      "id": "ch-16",
+      "title": "Politics",
+      "wordCount": 5186
+    },
+    {
+      "id": "ch-17",
+      "title": "Prudence",
+      "wordCount": 4557
+    },
+    {
+      "id": "ch-18",
+      "title": "Self-Reliance",
+      "wordCount": 10197
+    },
+    {
+      "id": "ch-19",
+      "title": "Spiritual Laws",
+      "wordCount": 8052
+    },
+    {
+      "id": "ch-20",
+      "title": "The Over-Soul",
+      "wordCount": 6916
+    },
+    {
+      "id": "ch-21",
+      "title": "The Poet",
+      "wordCount": 9049
+    }
+  ]
+}

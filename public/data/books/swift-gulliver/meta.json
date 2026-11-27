@@ -1,0 +1,238 @@
+{
+  "id": "swift-gulliver",
+  "title": "Gulliver's Travels",
+  "author": "Jonathan Swift",
+  "cefr": "B2 - C1",
+  "toeflIbt": "85 - 105",
+  "toeflItp": "580 - 635",
+  "estimatedPages": 260,
+  "estimatedTime": "14 - 19 jam",
+  "coverColor": "amber",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Sastra & Novel",
+  "canonSource": "Great Books; Lubbock's 100",
+  "description": "Satir sosial & politik yang tajam dengan gaya bahasa narasi petualangan.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 4025
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 3721
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 2831
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 1882
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 2467
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 3711
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2866
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 2383
+    },
+    {
+      "id": "ch-9",
+      "title": "I",
+      "wordCount": 4971
+    },
+    {
+      "id": "ch-10",
+      "title": "II",
+      "wordCount": 2242
+    },
+    {
+      "id": "ch-11",
+      "title": "III",
+      "wordCount": 3915
+    },
+    {
+      "id": "ch-12",
+      "title": "IV",
+      "wordCount": 1814
+    },
+    {
+      "id": "ch-13",
+      "title": "V",
+      "wordCount": 3831
+    },
+    {
+      "id": "ch-14",
+      "title": "VI",
+      "wordCount": 3187
+    },
+    {
+      "id": "ch-15",
+      "title": "VII",
+      "wordCount": 2422
+    },
+    {
+      "id": "ch-16",
+      "title": "VIII",
+      "wordCount": 4708
+    },
+    {
+      "id": "ch-17",
+      "title": "I",
+      "wordCount": 2060
+    },
+    {
+      "id": "ch-18",
+      "title": "II",
+      "wordCount": 3059
+    },
+    {
+      "id": "ch-19",
+      "title": "III",
+      "wordCount": 1888
+    },
+    {
+      "id": "ch-20",
+      "title": "IV",
+      "wordCount": 2138
+    },
+    {
+      "id": "ch-21",
+      "title": "V",
+      "wordCount": 2589
+    },
+    {
+      "id": "ch-22",
+      "title": "VI",
+      "wordCount": 1956
+    },
+    {
+      "id": "ch-23",
+      "title": "VII",
+      "wordCount": 1471
+    },
+    {
+      "id": "ch-24",
+      "title": "VIII",
+      "wordCount": 2051
+    },
+    {
+      "id": "ch-25",
+      "title": "IX",
+      "wordCount": 1346
+    },
+    {
+      "id": "ch-26",
+      "title": "X",
+      "wordCount": 3030
+    },
+    {
+      "id": "ch-27",
+      "title": "XI",
+      "wordCount": 1265
+    },
+    {
+      "id": "ch-28",
+      "title": "I",
+      "wordCount": 2636
+    },
+    {
+      "id": "ch-29",
+      "title": "II",
+      "wordCount": 2247
+    },
+    {
+      "id": "ch-30",
+      "title": "III",
+      "wordCount": 2142
+    },
+    {
+      "id": "ch-31",
+      "title": "IV",
+      "wordCount": 1957
+    },
+    {
+      "id": "ch-32",
+      "title": "V",
+      "wordCount": 2338
+    },
+    {
+      "id": "ch-33",
+      "title": "VI",
+      "wordCount": 2421
+    },
+    {
+      "id": "ch-34",
+      "title": "VII",
+      "wordCount": 2735
+    },
+    {
+      "id": "ch-35",
+      "title": "VIII",
+      "wordCount": 2169
+    },
+    {
+      "id": "ch-36",
+      "title": "IX",
+      "wordCount": 1920
+    },
+    {
+      "id": "ch-37",
+      "title": "X",
+      "wordCount": 2755
+    },
+    {
+      "id": "ch-38",
+      "title": "XI",
+      "wordCount": 3061
+    },
+    {
+      "id": "ch-39",
+      "title": "XII",
+      "wordCount": 2274
+    },
+    {
+      "id": "ch-40",
+      "title": "List of Illustrations",
+      "wordCount": 36
+    },
+    {
+      "id": "ch-41",
+      "title": "Part I",
+      "wordCount": 4
+    },
+    {
+      "id": "ch-42",
+      "title": "Part II",
+      "wordCount": 4
+    },
+    {
+      "id": "ch-43",
+      "title": "Part III",
+      "wordCount": 9
+    },
+    {
+      "id": "ch-44",
+      "title": "Part IV",
+      "wordCount": 8
+    }
+  ]
+}

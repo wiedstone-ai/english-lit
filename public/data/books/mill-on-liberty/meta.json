@@ -1,0 +1,43 @@
+{
+  "id": "mill-on-liberty",
+  "title": "On Liberty",
+  "author": "John Stuart Mill",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 130,
+  "estimatedTime": "8 - 11 jam",
+  "coverColor": "amber",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Esai & Pemikiran",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Argumen klasik tentang kebebasan berpikir & berpendapat; sangat relevan untuk esai akademik.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 5625
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 16060
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 7864
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 7927
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 9372
+    }
+  ]
+}

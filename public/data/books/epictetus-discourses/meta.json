@@ -1,0 +1,38 @@
+{
+  "id": "epictetus-discourses",
+  "title": "Discourses",
+  "author": "Epictetus",
+  "cefr": "B2 - C1",
+  "toeflIbt": "80 - 105",
+  "toeflItp": "550 - 635",
+  "estimatedPages": 180,
+  "estimatedTime": "10 - 14 jam",
+  "coverColor": "slate",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Filsafat & Etika",
+  "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
+  "description": "Filsafat Stoik praktis tentang kendali diri dan logika kehidupan sehari-hari.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 27606
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 30515
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 32415
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 27891
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "machiavelli-prince",
+  "title": "The Prince",
+  "author": "Niccolò Machiavelli",
+  "cefr": "B2 - C1",
+  "toeflIbt": "85 - 105",
+  "toeflItp": "580 - 635",
+  "estimatedPages": 100,
+  "estimatedTime": "5 - 7 jam",
+  "coverColor": "rose",
+  "coverImage": null,
+  "isUnabridged": true,
+  "category": "Politik & Ekonomi",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Analisis realpolitik klasik; ringkas, lugas, dan kaya kosakata kenegaraan.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 132
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 252
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 2993
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 961
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 455
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 1201
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2566
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 1518
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 1275
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 716
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 872
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 1680
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 1243
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 876
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 517
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 805
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1040
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 978
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 3536
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 1502
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 1272
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 456
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 696
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 533
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 1155
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 1374
+    },
+    {
+      "id": "ch-27",
+      "title": "The Man and His Works",
+      "wordCount": 1215
+    }
+  ]
+}

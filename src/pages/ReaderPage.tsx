@@ -15,6 +15,7 @@ import {
 import { BookManifest, ChapterData, DictEntry, ReaderTheme, WordStatus } from '../types';
 import { useVocab } from '../store/vocabStore';
 import { speakText } from '../utils/tts';
+import { tokenizeParagraph } from '../utils/tokenizer';
 
 interface ActiveWord {
   surface: string;
@@ -318,9 +319,12 @@ export const ReaderPage: React.FC = () => {
               className="font-serif-reader space-y-6"
               style={{ fontSize: `${settings.fontSize}px`, lineHeight: settings.lineHeight }}
             >
-              {chapter.paragraphs.map((para, pIdx) => (
+              {chapter.paragraphs.map((para, pIdx) => {
+                const raw = typeof para === 'string' ? para : para.raw;
+                const tokens = typeof para === 'string' ? tokenizeParagraph(para) : para.tokens;
+                return (
                 <p key={pIdx}>
-                  {para.tokens.map((tok, tIdx) => {
+                  {tokens.map((tok, tIdx) => {
                     if (!tok.w || !tok.l) {
                       return <React.Fragment key={tIdx}>{tok.t}</React.Fragment>;
                     }
@@ -348,11 +352,11 @@ export const ReaderPage: React.FC = () => {
                         key={tIdx}
                         role="button"
                         tabIndex={0}
-                        onClick={() => handleWordClick(tok.t, tok.l!, para.raw, Boolean(tok.c))}
+                        onClick={() => handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c))}
                         onKeyDown={(e) => {
                           if (e.key === 'Enter' || e.key === ' ') {
                             e.preventDefault();
-                            handleWordClick(tok.t, tok.l!, para.raw, Boolean(tok.c));
+                            handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c));
                           }
                         }}
                         className={`cursor-pointer ${highlightClass}`}
@@ -362,7 +366,8 @@ export const ReaderPage: React.FC = () => {
                     );
                   })}
                 </p>
-              ))}
+                );
+              })}
             </article>
           </>
         )}
