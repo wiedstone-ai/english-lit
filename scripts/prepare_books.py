@@ -397,9 +397,26 @@ CANON_SPECS = [
     ("austen-pride-prejudice", "Pride and Prejudice", "Jane Austen", "C1", "95 - 120", "627 - 677", 340, "18 - 24 jam", "rose", "Sastra & Novel", "Lubbock's 100", "Ironi halus, struktur kalimat kompleks, dan kosakata tata krama sosial abad ke-19."),
 ]
 
+ILLUST_MANIFEST_PATH = ROOT / "scripts" / "illustrations_manifest.json"
+ILLUST_MANIFEST = (
+    json.loads(ILLUST_MANIFEST_PATH.read_text(encoding="utf-8"))
+    if ILLUST_MANIFEST_PATH.exists()
+    else {}
+)
+
 for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc in CANON_SPECS:
     chapters = load_raw_book_chapters(bid)
     if chapters:
+        art = ILLUST_MANIFEST.get(bid, {})
+        if art.get("cover") and len(chapters) >= 1:
+            chapters[0]["illustration"] = art["cover"]
+        if art.get("interior"):
+            target_idx = 1 if len(chapters) > 1 else 0
+            if target_idx == 0 and chapters[0].get("illustration"):
+                pass
+            else:
+                chapters[target_idx]["illustration"] = art["interior"]
+
         BOOKS_DATA.append({
             "id": bid,
             "title": title,
@@ -410,6 +427,7 @@ for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc
             "estimatedPages": pages,
             "estimatedTime": est_time,
             "coverColor": color,
+            "coverImage": art["cover"]["src"] if art.get("cover") else None,
             "isUnabridged": True,
             "category": cat,
             "canonSource": canon,

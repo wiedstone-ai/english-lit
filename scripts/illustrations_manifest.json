@@ -1,0 +1,262 @@
+{
+  "plato-apology": {
+    "cover": {
+      "src": "images/plato-apology/cover.jpg",
+      "caption": "The Death of Socrates (Jacques-Louis David, 1787)"
+    },
+    "interior": {
+      "src": "images/plato-apology/interior.jpg",
+      "caption": "Patung Dada Sokrates (Museum Louvre, Public Domain)"
+    }
+  },
+  "plato-republic": {
+    "cover": {
+      "src": "images/plato-republic/cover.jpg",
+      "caption": "The School of Athens (Raphael, 1511)"
+    },
+    "interior": {
+      "src": "images/plato-republic/interior.jpg",
+      "caption": "Patung Dada Plato (Public Domain)"
+    }
+  },
+  "aristotle-ethics": {
+    "cover": {
+      "src": "images/aristotle-ethics/cover.jpg",
+      "caption": "Aristotle with a Bust of Homer (Rembrandt, 1653)"
+    },
+    "interior": {
+      "src": "images/aristotle-ethics/interior.jpg",
+      "caption": "Patung Dada Aristoteles (Public Domain)"
+    }
+  },
+  "marcus-aurelius-meditations": {
+    "cover": {
+      "src": "images/marcus-aurelius-meditations/cover.jpg",
+      "caption": "Patung Dada Marcus Aurelius (Public Domain)"
+    },
+    "interior": {
+      "src": "images/marcus-aurelius-meditations/interior.jpg",
+      "caption": "Patung Berkuda Marcus Aurelius di Roma (Public Domain)"
+    }
+  },
+  "epictetus-discourses": {
+    "cover": {
+      "src": "images/epictetus-discourses/cover.jpg",
+      "caption": "Ilustrasi Klasik Epictetus (Public Domain)"
+    },
+    "interior": {
+      "src": "images/epictetus-discourses/interior.jpg",
+      "caption": "Halaman Judul Edisi Klasik Epictetus (Public Domain)"
+    }
+  },
+  "augustine-confessions": {
+    "cover": {
+      "src": "images/augustine-confessions/cover.jpg",
+      "caption": "Saint Augustine in His Study (Sandro Botticelli, c. 1480)"
+    },
+    "interior": {
+      "src": "images/augustine-confessions/interior.jpg",
+      "caption": "Saint Augustine (Philippe de Champaigne, c. 1645)"
+    }
+  },
+  "descartes-method": {
+    "cover": {
+      "src": "images/descartes-method/cover.jpg",
+      "caption": "Portrait of René Descartes (Frans Hals, c. 1649)"
+    },
+    "interior": {
+      "src": "images/descartes-method/interior.jpg",
+      "caption": "Halaman Judul Edisi Pertama Discours de la Méthode (1637)"
+    }
+  },
+  "hume-enquiry": {
+    "cover": {
+      "src": "images/hume-enquiry/cover.jpg",
+      "caption": "Portrait of David Hume (Allan Ramsay, 1766)"
+    },
+    "interior": {
+      "src": "images/hume-enquiry/interior.jpg",
+      "caption": "Edisi Klasik Enquiry Concerning Human Understanding (Public Domain)"
+    }
+  },
+  "bacon-essays": {
+    "cover": {
+      "src": "images/bacon-essays/cover.jpg",
+      "caption": "Portrait of Francis Bacon (Paul van Somer, 1617)"
+    },
+    "interior": {
+      "src": "images/bacon-essays/interior.jpg",
+      "caption": "Frontispiece Instauratio Magna (1620, Public Domain)"
+    }
+  },
+  "montaigne-essays": {
+    "cover": {
+      "src": "images/montaigne-essays/cover.jpg",
+      "caption": "Potret Klasik Michel de Montaigne (Public Domain)"
+    },
+    "interior": {
+      "src": "images/montaigne-essays/interior.jpg",
+      "caption": "Halaman Judul Edisi Klasik Essais de Montaigne (Public Domain)"
+    }
+  },
+  "mill-on-liberty": {
+    "cover": {
+      "src": "images/mill-on-liberty/cover.jpg",
+      "caption": "Portrait of John Stuart Mill (G. F. Watts, 1873)"
+    },
+    "interior": {
+      "src": "images/mill-on-liberty/interior.jpg",
+      "caption": "Halaman Judul Edisi Pertama On Liberty (1859)"
+    }
+  },
+  "machiavelli-prince": {
+    "cover": {
+      "src": "images/machiavelli-prince/cover.jpg",
+      "caption": "Portrait of Niccolò Machiavelli (Santi di Tito)"
+    },
+    "interior": {
+      "src": "images/machiavelli-prince/interior.jpg",
+      "caption": "Edisi Klasik Il Principe (The Prince, Public Domain)"
+    }
+  },
+  "locke-government": {
+    "cover": {
+      "src": "images/locke-government/cover.jpg",
+      "caption": "Portrait of John Locke (Godfrey Kneller, 1697)"
+    },
+    "interior": {
+      "src": "images/locke-government/interior.jpg",
+      "caption": "Halaman Judul Two Treatises of Government (1690)"
+    }
+  },
+  "smith-wealth-of-nations": {
+    "cover": {
+      "src": "images/smith-wealth-of-nations/cover.jpg",
+      "caption": "Potret Adam Smith (Public Domain)"
+    },
+    "interior": {
+      "src": "images/smith-wealth-of-nations/interior.jpg",
+      "caption": "Halaman Judul Edisi Pertama The Wealth of Nations (1776)"
+    }
+  },
+  "federalist-papers": {
+    "cover": {
+      "src": "images/federalist-papers/cover.jpg",
+      "caption": "Halaman Judul Edisi Pertama The Federalist (1788)"
+    },
+    "interior": {
+      "src": "images/federalist-papers/interior.jpg",
+      "caption": "Portrait of Alexander Hamilton (John Trumbull, 1806)"
+    }
+  },
+  "darwin-beagle": {
+    "cover": {
+      "src": "images/darwin-beagle/cover.jpg",
+      "caption": "HMS Beagle in the Straits of Magellan (Conrad Martens)"
+    },
+    "interior": {
+      "src": "images/darwin-beagle/interior.jpg",
+      "caption": "Portrait of Charles Darwin (George Richmond, c. 1840)"
+    }
+  },
+  "darwin-origin": {
+    "cover": {
+      "src": "images/darwin-origin/cover.jpg",
+      "caption": "Halaman Judul Edisi Pertama On the Origin of Species (1859)"
+    },
+    "interior": {
+      "src": "images/darwin-origin/interior.jpg",
+      "caption": "Sketsa 'Tree of Life' oleh Charles Darwin (1837)"
+    }
+  },
+  "homer-odyssey": {
+    "cover": {
+      "src": "images/homer-odyssey/cover.jpg",
+      "caption": "Ulysses and the Sirens (J. W. Waterhouse, 1891)"
+    },
+    "interior": {
+      "src": "images/homer-odyssey/interior.jpg",
+      "caption": "Ilustrasi Klasik The Odyssey oleh John Flaxman (Public Domain)"
+    }
+  },
+  "galileo-two-new-sciences": {
+    "cover": {
+      "src": "images/galileo-two-new-sciences/cover.jpg",
+      "caption": "Portrait of Galileo Galilei (Justus Sustermans, 1636)"
+    },
+    "interior": {
+      "src": "images/galileo-two-new-sciences/interior.jpg",
+      "caption": "Halaman Judul Discorsi (Two New Sciences, 1638)"
+    }
+  },
+  "homer-iliad": {
+    "cover": {
+      "src": "images/homer-iliad/cover.jpg",
+      "caption": "The Triumph of Achilles (Franz Matsch, 1892)"
+    },
+    "interior": {
+      "src": "images/homer-iliad/interior.jpg",
+      "caption": "Ilustrasi Klasik The Iliad oleh John Flaxman (Public Domain)"
+    }
+  },
+  "dante-divine-comedy": {
+    "cover": {
+      "src": "images/dante-divine-comedy/cover.jpg",
+      "caption": "Ilustrasi Dante's Inferno oleh Gustave Doré (Public Domain)"
+    },
+    "interior": {
+      "src": "images/dante-divine-comedy/interior.jpg",
+      "caption": "Ilustrasi Dante's Paradiso oleh Gustave Doré (Public Domain)"
+    }
+  },
+  "shakespeare-hamlet": {
+    "cover": {
+      "src": "images/shakespeare-hamlet/cover.jpg",
+      "caption": "Hamlet and Horatio in the Graveyard (Eugène Delacroix, 1839)"
+    },
+    "interior": {
+      "src": "images/shakespeare-hamlet/interior.jpg",
+      "caption": "Ophelia (John Everett Millais, 1851–1852)"
+    }
+  },
+  "shakespeare-macbeth": {
+    "cover": {
+      "src": "images/shakespeare-macbeth/cover.jpg",
+      "caption": "Ellen Terry as Lady Macbeth (John Singer Sargent, 1889)"
+    },
+    "interior": {
+      "src": "images/shakespeare-macbeth/interior.jpg",
+      "caption": "The Three Witches (Henry Fuseli, 1783)"
+    }
+  },
+  "austen-pride-prejudice": {
+    "cover": {
+      "src": "images/austen-pride-prejudice/cover.jpg",
+      "caption": "Sampul Edisi Klasik 1894 oleh Hugh Thomson (Public Domain)"
+    },
+    "interior": {
+      "src": "images/austen-pride-prejudice/interior.jpg",
+      "caption": "Ilustrasi Pride and Prejudice oleh Hugh Thomson (1894)"
+    }
+  },
+  "swift-gulliver": {
+    "cover": {
+      "src": "images/swift-gulliver/cover.jpg",
+      "caption": "Portrait of Jonathan Swift (Charles Jervas, c. 1718)"
+    },
+    "interior": {
+      "src": "images/swift-gulliver/interior.jpg",
+      "caption": "Ilustrasi Klasik Gulliver's Travels oleh J. J. Grandville (Public Domain)"
+    }
+  },
+  "emerson-essays": {
+    "cover": {
+      "src": "images/emerson-essays/cover.jpg",
+      "caption": "Potret Ralph Waldo Emerson (Public Domain)"
+    },
+    "interior": {
+      "src": "images/emerson-essays/interior.jpg",
+      "caption": "Ruang Kerja Ralph Waldo Emerson di Concord (Public Domain)"
+    }
+  }
+}
