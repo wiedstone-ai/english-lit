@@ -12,10 +12,16 @@ export interface ParagraphData {
   tokens: WordToken[];
 }
 
+export interface ChapterIllustration {
+  src: string;
+  caption: string;
+}
+
 export interface ChapterData {
   id: string;
   title: string;
   wordCount: number;
+  illustration?: ChapterIllustration;
   uniqueLemmas: string[];
   paragraphs: ParagraphData[];
 }
@@ -36,6 +42,7 @@ export interface BookMeta {
   estimatedPages: number;
   estimatedTime: string;
   coverColor: string;
+  coverImage?: string;
   isUnabridged?: boolean;
   description: string;
   chapterCount: number;

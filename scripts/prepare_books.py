@@ -135,20 +135,34 @@ def parse_standard_ebooks_xhtml(path: Path) -> list[str]:
 
 def load_frankenstein_chapters():
     chapters = []
+    illustrations = {
+        "letter-1": {
+            "src": "images/frankenstein/cover.jpg",
+            "caption": "Frontispiece Edisi 1831 oleh Theodor von Holst (Public Domain)"
+        },
+        "chapter-5": {
+            "src": "images/frankenstein/creature-1831.jpg",
+            "caption": "Ilustrasi Edisi 1831: Penciptaan Sang Makhluk (Public Domain)"
+        },
+    }
     for i in range(1, 5):
         p = RAW_FRANKENSTEIN / f"letter-{i}.xhtml"
         if p.exists():
+            ch_id = f"letter-{i}"
             chapters.append({
-                "id": f"letter-{i}",
+                "id": ch_id,
                 "title": f"Letter {i}",
+                "illustration": illustrations.get(ch_id),
                 "paragraphs": parse_standard_ebooks_xhtml(p),
             })
     for i in range(1, 25):
         p = RAW_FRANKENSTEIN / f"chapter-{i}.xhtml"
         if p.exists():
+            ch_id = f"chapter-{i}"
             chapters.append({
-                "id": f"chapter-{i}",
+                "id": ch_id,
                 "title": f"Chapter {i}",
+                "illustration": illustrations.get(ch_id),
                 "paragraphs": parse_standard_ebooks_xhtml(p),
             })
     return chapters
@@ -161,6 +175,10 @@ def load_telltale_heart():
     return [{
         "id": "story-1",
         "title": "The Tell-Tale Heart (Unabridged)",
+        "illustration": {
+            "src": "images/telltale-heart/redon-1883.jpg",
+            "caption": "Ilustrasi oleh Odilon Redon, 1883 — 'The Tell-Tale Heart' (Public Domain)"
+        },
         "paragraphs": parse_standard_ebooks_xhtml(p),
     }]
 
@@ -311,6 +329,7 @@ BOOKS_DATA = [
         "estimatedPages": 10,
         "estimatedTime": "30 - 45 menit",
         "coverColor": "amber",
+        "coverImage": "images/telltale-heart/cover.jpg",
         "isUnabridged": True,
         "description": "Cerpen horor psikologis lengkap (unabridged). Singkat namun intens, kaya kosakata emosi, persepsi, dan diksi sastrawi menuju C1.",
         "chapters": load_telltale_heart(),
@@ -325,6 +344,7 @@ BOOKS_DATA = [
         "estimatedPages": 240,
         "estimatedTime": "13 - 17 jam",
         "coverColor": "rose",
+        "coverImage": "images/frankenstein/cover.jpg",
         "isUnabridged": True,
         "description": "Versi lengkap (unabridged: 4 Surat + 24 Bab). Karya sastra klasik tingkat lanjut yang kaya kosakata emosional mendalam, filsafat, dan sains awal.",
         "chapters": load_frankenstein_chapters(),
@@ -370,6 +390,8 @@ def main():
                 "uniqueLemmas": sorted(ch_lemmas),
                 "paragraphs": paragraphs,
             }
+            if ch.get("illustration"):
+                chapter_payload["illustration"] = ch["illustration"]
             with open(book_out_dir / f"{ch['id']}.json", "w", encoding="utf-8") as f:
                 json.dump(chapter_payload, f, ensure_ascii=False)
 
@@ -389,6 +411,7 @@ def main():
             "estimatedPages": book["estimatedPages"],
             "estimatedTime": book["estimatedTime"],
             "coverColor": book["coverColor"],
+            "coverImage": book.get("coverImage"),
             "isUnabridged": book.get("isUnabridged", False),
             "description": book["description"],
             "chapters": chapter_summaries,
@@ -406,6 +429,7 @@ def main():
             "estimatedPages": book["estimatedPages"],
             "estimatedTime": book["estimatedTime"],
             "coverColor": book["coverColor"],
+            "coverImage": book.get("coverImage"),
             "isUnabridged": book.get("isUnabridged", False),
             "description": book["description"],
             "chapterCount": len(chapter_summaries),

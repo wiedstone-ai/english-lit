@@ -127,28 +127,39 @@ export const LibraryPage: React.FC = () => {
                 key={book.id}
                 className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition-shadow hover:shadow-md"
               >
-                <div className={`bg-gradient-to-r ${accent} p-5 text-white`}>
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <div className="flex items-center gap-1.5">
-                      <span
-                        className={`rounded-full border px-2.5 py-0.5 text-xs font-bold ${badgeStyle}`}
-                      >
-                        CEFR {book.cefr}
-                      </span>
-                      {book.isUnabridged && (
-                        <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-semibold text-white">
-                          Unabridged
+                <div className={`relative bg-gradient-to-r ${accent} p-5 text-white`}>
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="flex-1 min-w-0">
+                      <div className="flex flex-wrap items-center gap-1.5 mb-3">
+                        <span
+                          className={`rounded-full border px-2.5 py-0.5 text-xs font-bold ${badgeStyle}`}
+                        >
+                          CEFR {book.cefr}
                         </span>
-                      )}
+                        {book.isUnabridged && (
+                          <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-semibold text-white">
+                            Unabridged
+                          </span>
+                        )}
+                      </div>
+                      <h2 className="font-serif-reader text-xl font-bold leading-snug">
+                        {book.title}
+                      </h2>
+                      <p className="mt-1 text-xs text-white/80">oleh {book.author}</p>
+                      <p className="mt-2 text-[11px] font-medium text-white/85">
+                        TOEFL iBT {book.toeflIbt}
+                      </p>
                     </div>
-                    <span className="text-xs font-medium text-white/90">
-                      TOEFL iBT {book.toeflIbt}
-                    </span>
+
+                    {book.coverImage && (
+                      <img
+                        src={`${import.meta.env.BASE_URL}${book.coverImage}`}
+                        alt={`Sampul ${book.title}`}
+                        className="h-24 w-17 shrink-0 rounded-lg object-cover shadow-md ring-1 ring-white/30"
+                        loading="lazy"
+                      />
+                    )}
                   </div>
-                  <h2 className="font-serif-reader text-xl font-bold leading-snug">
-                    {book.title}
-                  </h2>
-                  <p className="mt-1 text-xs text-white/80">oleh {book.author}</p>
                 </div>
 
                 <div className="flex flex-1 flex-col justify-between p-5">

@@ -290,10 +290,24 @@ export const ReaderPage: React.FC = () => {
         {loadingChapter || !chapter ? (
           <div className={`py-12 text-center text-sm ${theme.muted}`}>Memuat isi bab...</div>
         ) : (
-          <article
-            className="font-serif-reader space-y-6"
-            style={{ fontSize: `${settings.fontSize}px`, lineHeight: settings.lineHeight }}
-          >
+          <>
+            {chapter.illustration && (
+              <figure className={`mb-8 overflow-hidden rounded-2xl border p-3 sm:p-4 ${theme.card}`}>
+                <img
+                  src={`${import.meta.env.BASE_URL}${chapter.illustration.src}`}
+                  alt={chapter.illustration.caption}
+                  className="mx-auto max-h-96 w-auto rounded-lg object-contain"
+                />
+                <figcaption className={`mt-2.5 text-center text-xs italic ${theme.muted}`}>
+                  {chapter.illustration.caption}
+                </figcaption>
+              </figure>
+            )}
+
+            <article
+              className="font-serif-reader space-y-6"
+              style={{ fontSize: `${settings.fontSize}px`, lineHeight: settings.lineHeight }}
+            >
             {chapter.paragraphs.map((para, pIdx) => (
               <p key={pIdx}>
                 {para.tokens.map((tok, tIdx) => {
@@ -339,7 +353,8 @@ export const ReaderPage: React.FC = () => {
                 })}
               </p>
             ))}
-          </article>
+            </article>
+          </>
         )}
 
         {/* Prev / Next Chapter Navigation */}
