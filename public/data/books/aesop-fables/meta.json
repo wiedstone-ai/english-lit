@@ -1,0 +1,35 @@
+{
+  "id": "aesop-fables",
+  "title": "Aesop's Fables (Pilihan)",
+  "author": "Aesop",
+  "cefr": "A2",
+  "toeflIbt": "32 - 41",
+  "toeflItp": "380 - 459",
+  "estimatedPages": 45,
+  "estimatedTime": "2 - 3 jam",
+  "coverColor": "emerald",
+  "isUnabridged": false,
+  "description": "Fabel klasik pendek dengan struktur kalimat sederhana dan pesan moral yang jelas. Ideal untuk membangun kepercayaan diri membaca.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "The Tortoise and the Hare",
+      "wordCount": 195
+    },
+    {
+      "id": "ch-2",
+      "title": "The Fox and the Grapes",
+      "wordCount": 156
+    },
+    {
+      "id": "ch-3",
+      "title": "The Boy Who Cried Wolf",
+      "wordCount": 192
+    },
+    {
+      "id": "ch-4",
+      "title": "The Lion and the Mouse",
+      "wordCount": 188
+    }
+  ]
+}

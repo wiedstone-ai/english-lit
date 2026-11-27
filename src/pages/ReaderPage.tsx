@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
+  ArrowRight,
   BookOpen,
   Check,
   ChevronDown,
@@ -12,7 +13,7 @@ import {
   Volume2,
   X,
 } from 'lucide-react';
-import { BookDetail, DictEntry, ReaderTheme, WordStatus } from '../types';
+import { BookManifest, ChapterData, DictEntry, ReaderTheme, WordStatus } from '../types';
 import { useVocab } from '../store/vocabStore';
 import { speakText } from '../utils/tts';
 
@@ -47,8 +48,10 @@ const THEME_CLASSES: Record<ReaderTheme, { page: string; card: string; text: str
 export const ReaderPage: React.FC = () => {
   const { bookId } = useParams<{ bookId: string }>();
   const [searchParams, setSearchParams] = useSearchParams();
-  const [book, setBook] = useState<BookDetail | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [book, setBook] = useState<BookManifest | null>(null);
+  const [chapter, setChapter] = useState<ChapterData | null>(null);
+  const [loadingBook, setLoadingBook] = useState(true);
+  const [loadingChapter, setLoadingChapter] = useState(false);
   const [showPreview, setShowPreview] = useState(false);
   const [activeWord, setActiveWord] = useState<ActiveWord | null>(null);
   const [dictResult, setDictResult] = useState<DictEntry | null>(null);
@@ -66,40 +69,48 @@ export const ReaderPage: React.FC = () => {
 
   useEffect(() => {
     if (!bookId) return;
-    setLoading(true);
-    fetch(`${import.meta.env.BASE_URL}data/books/${bookId}.json`)
-      .then((r) => r.json())
-      .then((data: BookDetail) => {
+    setLoadingBook(true);
+    setBook(null);
+    setChapter(null);
+    fetch(`${import.meta.env.BASE_URL}data/books/${bookId}/meta.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data: BookManifest | null) => {
         setBook(data);
-        setLoading(false);
+        setLoadingBook(false);
       })
-      .catch(() => setLoading(false));
+      .catch(() => setLoadingBook(false));
   }, [bookId]);
 
   const currentChapterId = searchParams.get('ch') || book?.chapters[0]?.id;
-  const currentChapter = useMemo(
-    () => book?.chapters.find((c) => c.id === currentChapterId) || book?.chapters[0],
-    [book, currentChapterId]
-  );
+  const currentChapterIdx = book?.chapters.findIndex((c) => c.id === currentChapterId) ?? -1;
 
   useEffect(() => {
-    if (book && currentChapter) {
-      saveProgress(book.id, currentChapter.id);
-    }
-  }, [book?.id, currentChapter?.id]);
+    if (!book || !currentChapterId) return;
+    setLoadingChapter(true);
+    setActiveWord(null);
+    fetch(`${import.meta.env.BASE_URL}data/books/${book.id}/${currentChapterId}.json`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data: ChapterData | null) => {
+        setChapter(data);
+        setLoadingChapter(false);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      })
+      .catch(() => setLoadingChapter(false));
 
-  // Pre-reading vocabulary preview: pick up to 8 non-known lemmas in this chapter that exist in localDict
+    saveProgress(book.id, currentChapterId);
+  }, [book?.id, currentChapterId]);
+
   const previewWords = useMemo(() => {
-    if (!currentChapter) return [];
+    if (!chapter) return [];
     const list: Array<{ lemma: string; entry: DictEntry }> = [];
-    for (const lemma of currentChapter.uniqueLemmas) {
+    for (const lemma of chapter.uniqueLemmas) {
       if (getWordStatus(lemma, false) !== 'known' && localDict[lemma]) {
         list.push({ lemma, entry: localDict[lemma] });
       }
       if (list.length >= 8) break;
     }
     return list;
-  }, [currentChapter, localDict]);
+  }, [chapter, localDict]);
 
   const handleWordClick = async (
     surface: string,
@@ -128,13 +139,17 @@ export const ReaderPage: React.FC = () => {
     });
   };
 
+  const goToChapter = (chId: string) => {
+    setSearchParams({ ch: chId });
+  };
+
   const theme = THEME_CLASSES[settings.theme];
 
-  if (loading) {
-    return <div className="py-20 text-center text-slate-500">Memuat bacaan...</div>;
+  if (loadingBook) {
+    return <div className="py-20 text-center text-slate-500">Memuat buku...</div>;
   }
 
-  if (!book || !currentChapter) {
+  if (!book) {
     return (
       <div className="py-20 text-center">
         <p className="text-slate-600 mb-4">Buku tidak ditemukan.</p>
@@ -148,6 +163,12 @@ export const ReaderPage: React.FC = () => {
   const activeStatus = activeWord
     ? getWordStatus(activeWord.lemma, activeWord.isCommonA1)
     : 'new';
+
+  const prevChapter = currentChapterIdx > 0 ? book.chapters[currentChapterIdx - 1] : null;
+  const nextChapter =
+    currentChapterIdx >= 0 && currentChapterIdx < book.chapters.length - 1
+      ? book.chapters[currentChapterIdx + 1]
+      : null;
 
   return (
     <div className={`min-h-[calc(100vh-61px)] transition-colors ${theme.page}`}>
@@ -163,23 +184,19 @@ export const ReaderPage: React.FC = () => {
               Katalog
             </Link>
             <select
-              value={currentChapter.id}
-              onChange={(e) => {
-                setSearchParams({ ch: e.target.value });
-                setActiveWord(null);
-              }}
+              value={currentChapterId || ''}
+              onChange={(e) => goToChapter(e.target.value)}
               className="max-w-[200px] sm:max-w-xs truncate rounded-lg border border-slate-300/60 bg-transparent px-2.5 py-1 text-xs font-semibold outline-none"
             >
               {book.chapters.map((ch) => (
                 <option key={ch.id} value={ch.id} className="text-slate-900">
-                  {ch.title}
+                  {ch.title} ({ch.wordCount.toLocaleString()} kata)
                 </option>
               ))}
             </select>
           </div>
 
           <div className="flex items-center gap-2">
-            {/* Theme pills */}
             <div className="flex items-center rounded-lg border border-slate-300/50 p-0.5 text-xs">
               {(['light', 'sepia', 'dark'] as ReaderTheme[]).map((t) => (
                 <button
@@ -194,7 +211,6 @@ export const ReaderPage: React.FC = () => {
               ))}
             </div>
 
-            {/* Font size */}
             <div className="flex items-center gap-1 rounded-lg border border-slate-300/50 px-1.5 py-0.5">
               <button
                 onClick={() => updateSettings({ fontSize: Math.max(15, settings.fontSize - 1) })}
@@ -231,10 +247,16 @@ export const ReaderPage: React.FC = () => {
         <div className="mb-6">
           <div className={`text-xs font-semibold uppercase tracking-wider ${theme.muted}`}>
             {book.title} • CEFR {book.cefr}
+            {book.isUnabridged ? ' • Unabridged' : ''}
           </div>
           <h1 className="mt-1 font-serif-reader text-2xl sm:text-3xl font-bold">
-            {currentChapter.title}
+            {chapter?.title || 'Memuat bab...'}
           </h1>
+          {chapter && (
+            <p className={`mt-1 text-xs ${theme.muted}`}>
+              {chapter.wordCount.toLocaleString()} kata • {chapter.uniqueLemmas.length.toLocaleString()} kosakata unik
+            </p>
+          )}
         </div>
 
         {/* Pre-reading Vocabulary Preview */}
@@ -265,55 +287,85 @@ export const ReaderPage: React.FC = () => {
         )}
 
         {/* Paragraphs */}
-        <article
-          className="font-serif-reader space-y-6"
-          style={{ fontSize: `${settings.fontSize}px`, lineHeight: settings.lineHeight }}
-        >
-          {currentChapter.paragraphs.map((para, pIdx) => (
-            <p key={pIdx}>
-              {para.tokens.map((tok, tIdx) => {
-                if (!tok.w || !tok.l) {
-                  return <React.Fragment key={tIdx}>{tok.t}</React.Fragment>;
-                }
-                const status = getWordStatus(tok.l, tok.c);
-                const isSelected =
-                  activeWord?.lemma === tok.l && activeWord?.surface === tok.t;
-
-                let highlightClass = 'hover:bg-slate-400/20 rounded px-0.5 -mx-0.5 transition-colors';
-                if (settings.highlightLearning) {
-                  if (status === 'learning') {
-                    highlightClass +=
-                      ' underline decoration-amber-500/80 decoration-2 underline-offset-4 bg-amber-500/10';
-                  } else if (status === 'new' && !tok.c) {
-                    highlightClass +=
-                      ' underline decoration-sky-400/50 decoration-dotted underline-offset-4';
+        {loadingChapter || !chapter ? (
+          <div className={`py-12 text-center text-sm ${theme.muted}`}>Memuat isi bab...</div>
+        ) : (
+          <article
+            className="font-serif-reader space-y-6"
+            style={{ fontSize: `${settings.fontSize}px`, lineHeight: settings.lineHeight }}
+          >
+            {chapter.paragraphs.map((para, pIdx) => (
+              <p key={pIdx}>
+                {para.tokens.map((tok, tIdx) => {
+                  if (!tok.w || !tok.l) {
+                    return <React.Fragment key={tIdx}>{tok.t}</React.Fragment>;
                   }
-                }
-                if (isSelected) {
-                  highlightClass += ' ring-2 ring-slate-500 bg-slate-500/15';
-                }
+                  const status = getWordStatus(tok.l, tok.c);
+                  const isSelected =
+                    activeWord?.lemma === tok.l && activeWord?.surface === tok.t;
 
-                return (
-                  <span
-                    key={tIdx}
-                    role="button"
-                    tabIndex={0}
-                    onClick={() => handleWordClick(tok.t, tok.l!, para.raw, Boolean(tok.c))}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        handleWordClick(tok.t, tok.l!, para.raw, Boolean(tok.c));
-                      }
-                    }}
-                    className={`cursor-pointer ${highlightClass}`}
-                  >
-                    {tok.t}
-                  </span>
-                );
-              })}
-            </p>
-          ))}
-        </article>
+                  let highlightClass =
+                    'hover:bg-slate-400/20 rounded px-0.5 -mx-0.5 transition-colors';
+                  if (settings.highlightLearning) {
+                    if (status === 'learning') {
+                      highlightClass +=
+                        ' underline decoration-amber-500/80 decoration-2 underline-offset-4 bg-amber-500/10';
+                    } else if (status === 'new' && !tok.c) {
+                      highlightClass +=
+                        ' underline decoration-sky-400/50 decoration-dotted underline-offset-4';
+                    }
+                  }
+                  if (isSelected) {
+                    highlightClass += ' ring-2 ring-slate-500 bg-slate-500/15';
+                  }
+
+                  return (
+                    <span
+                      key={tIdx}
+                      role="button"
+                      tabIndex={0}
+                      onClick={() => handleWordClick(tok.t, tok.l!, para.raw, Boolean(tok.c))}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          handleWordClick(tok.t, tok.l!, para.raw, Boolean(tok.c));
+                        }
+                      }}
+                      className={`cursor-pointer ${highlightClass}`}
+                    >
+                      {tok.t}
+                    </span>
+                  );
+                })}
+              </p>
+            ))}
+          </article>
+        )}
+
+        {/* Prev / Next Chapter Navigation */}
+        <div className="mt-12 pt-6 border-t border-slate-300/40 flex items-center justify-between gap-4">
+          {prevChapter ? (
+            <button
+              onClick={() => goToChapter(prevChapter.id)}
+              className={`inline-flex items-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold cursor-pointer ${theme.card}`}
+            >
+              <ArrowLeft className="h-4 w-4" />
+              <span>{prevChapter.title}</span>
+            </button>
+          ) : (
+            <div />
+          )}
+
+          {nextChapter && (
+            <button
+              onClick={() => goToChapter(nextChapter.id)}
+              className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 cursor-pointer"
+            >
+              <span>Lanjut: {nextChapter.title}</span>
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          )}
+        </div>
       </div>
 
       {/* Floating Word Definition Drawer */}

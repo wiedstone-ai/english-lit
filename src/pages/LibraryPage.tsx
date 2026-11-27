@@ -4,7 +4,7 @@ import { ArrowRight, Clock, FileText, Sparkles } from 'lucide-react';
 import { BookMeta } from '../types';
 import { useVocab } from '../store/vocabStore';
 
-const CEFR_FILTERS = ['Semua', 'A2', 'B1', 'B2'];
+const CEFR_FILTERS = ['Semua', 'A2', 'B1', 'B2', 'C1'];
 
 const BADGE_STYLES: Record<string, string> = {
   A2: 'bg-emerald-100 text-emerald-800 border-emerald-200',
@@ -17,6 +17,7 @@ const COVER_ACCENTS: Record<string, string> = {
   emerald: 'from-emerald-600 to-teal-700',
   sky: 'from-sky-600 to-indigo-700',
   amber: 'from-amber-600 to-orange-700',
+  rose: 'from-rose-700 to-red-900',
 };
 
 export const LibraryPage: React.FC = () => {
@@ -49,7 +50,6 @@ export const LibraryPage: React.FC = () => {
         knownOrLearning += 1;
       }
     }
-    // Baseline estimate + user's explicitly marked known words
     const explicitPct = Math.round((knownOrLearning / book.uniqueLemmas.length) * 100);
     return Math.min(100, explicitPct);
   };
@@ -90,7 +90,7 @@ export const LibraryPage: React.FC = () => {
 
       {/* Level Filter */}
       <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <span className="text-sm font-medium text-slate-600">Filter Level:</span>
           {CEFR_FILTERS.map((lvl) => (
             <button
@@ -107,7 +107,7 @@ export const LibraryPage: React.FC = () => {
           ))}
         </div>
         <div className="text-xs text-slate-500">
-          Menampilkan {filteredBooks.length} buku starter
+          Menampilkan {filteredBooks.length} buku
         </div>
       </div>
 
@@ -128,12 +128,19 @@ export const LibraryPage: React.FC = () => {
                 className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs transition-shadow hover:shadow-md"
               >
                 <div className={`bg-gradient-to-r ${accent} p-5 text-white`}>
-                  <div className="flex items-center justify-between gap-2 mb-3">
-                    <span
-                      className={`rounded-full border px-2.5 py-0.5 text-xs font-bold ${badgeStyle}`}
-                    >
-                      CEFR {book.cefr}
-                    </span>
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <div className="flex items-center gap-1.5">
+                      <span
+                        className={`rounded-full border px-2.5 py-0.5 text-xs font-bold ${badgeStyle}`}
+                      >
+                        CEFR {book.cefr}
+                      </span>
+                      {book.isUnabridged && (
+                        <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-semibold text-white">
+                          Unabridged
+                        </span>
+                      )}
+                    </div>
                     <span className="text-xs font-medium text-white/90">
                       TOEFL iBT {book.toeflIbt}
                     </span>

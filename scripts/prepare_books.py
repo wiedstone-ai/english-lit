@@ -1,18 +1,18 @@
 """
-Pre-process public domain texts into tokenized JSON chapters for Litera Vocab.
+Pre-process public domain texts into per-chapter tokenized JSON for Litera Vocab.
 Run: python scripts/prepare_books.py
 """
 import json
 import re
+import shutil
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "public" / "data"
 BOOKS_DIR = OUT_DIR / "books"
-BOOKS_DIR.mkdir(parents=True, exist_ok=True)
+RAW_FRANKENSTEIN = ROOT / "scripts" / "raw" / "frankenstein"
 
-# Lightweight irregular verb / common suffix lemmatizer so offline pipeline
-# requires zero external NLP downloads.
 IRREGULAR_LEMMAS = {
     "ran": "run", "running": "run", "runs": "run",
     "was": "be", "were": "be", "been": "be", "being": "be", "is": "be", "are": "be", "am": "be",
@@ -98,7 +98,6 @@ def lemmatize(word: str) -> str:
 
 
 def tokenize_paragraph(text: str):
-    # Split into words, whitespace, and punctuation while preserving exact text
     parts = re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?|\d+|[^\w\s]+|\s+", text)
     tokens = []
     for part in parts:
@@ -116,6 +115,44 @@ def tokenize_paragraph(text: str):
     return tokens
 
 
+def parse_standard_ebooks_xhtml(path: Path) -> list[str]:
+    tree = ET.parse(path)
+    root = tree.getroot()
+    paragraphs = []
+    for elem in root.iter():
+        tag = elem.tag.split("}")[-1]
+        if tag in ("p", "blockquote"):
+            # Skip nested p inside blockquote to avoid duplication
+            if tag == "blockquote" and any(c.tag.split("}")[-1] == "p" for c in elem):
+                continue
+            text = "".join(elem.itertext())
+            text = re.sub(r"\s+", " ", text).strip()
+            if text:
+                paragraphs.append(text)
+    return paragraphs
+
+
+def load_frankenstein_chapters():
+    chapters = []
+    for i in range(1, 5):
+        p = RAW_FRANKENSTEIN / f"letter-{i}.xhtml"
+        if p.exists():
+            chapters.append({
+                "id": f"letter-{i}",
+                "title": f"Letter {i}",
+                "paragraphs": parse_standard_ebooks_xhtml(p),
+            })
+    for i in range(1, 25):
+        p = RAW_FRANKENSTEIN / f"chapter-{i}.xhtml"
+        if p.exists():
+            chapters.append({
+                "id": f"chapter-{i}",
+                "title": f"Chapter {i}",
+                "paragraphs": parse_standard_ebooks_xhtml(p),
+            })
+    return chapters
+
+
 BOOKS_DATA = [
     {
         "id": "aesop-fables",
@@ -127,6 +164,7 @@ BOOKS_DATA = [
         "estimatedPages": 45,
         "estimatedTime": "2 - 3 jam",
         "coverColor": "emerald",
+        "isUnabridged": False,
         "description": "Fabel klasik pendek dengan struktur kalimat sederhana dan pesan moral yang jelas. Ideal untuk membangun kepercayaan diri membaca.",
         "chapters": [
             {
@@ -188,6 +226,7 @@ BOOKS_DATA = [
         "estimatedPages": 110,
         "estimatedTime": "5 - 7 jam",
         "coverColor": "sky",
+        "isUnabridged": False,
         "description": "Kisah klasik penuh imajinasi dan dialog aktif. Sangat bagus untuk memperkaya kosakata percakapan, ekspresi heran, dan deskripsi.",
         "chapters": [
             {
@@ -224,6 +263,7 @@ BOOKS_DATA = [
         "estimatedPages": 90,
         "estimatedTime": "5 - 6 jam",
         "coverColor": "amber",
+        "isUnabridged": False,
         "description": "Thriller psikologis klasik dengan gaya bahasa analitis dan formal. Cocok untuk meningkatkan penguasaan kosakata tingkat B2 dan persiapan TOEFL.",
         "chapters": [
             {
@@ -248,39 +288,72 @@ BOOKS_DATA = [
                 ]
             }
         ]
-    }
+    },
+    {
+        "id": "frankenstein",
+        "title": "Frankenstein; or, The Modern Prometheus",
+        "author": "Mary Shelley",
+        "cefr": "C1",
+        "toeflIbt": "95 - 120",
+        "toeflItp": "627 - 677",
+        "estimatedPages": 240,
+        "estimatedTime": "13 - 17 jam",
+        "coverColor": "rose",
+        "isUnabridged": True,
+        "description": "Versi lengkap (unabridged: 4 Surat + 24 Bab). Karya sastra klasik tingkat lanjut yang kaya kosakata emosional mendalam, filsafat, dan sains awal.",
+        "chapters": load_frankenstein_chapters(),
+    },
 ]
 
 
 def main():
+    if BOOKS_DIR.exists():
+        shutil.rmtree(BOOKS_DIR)
+    BOOKS_DIR.mkdir(parents=True, exist_ok=True)
+
     catalog = []
     for book in BOOKS_DATA:
-        processed_chapters = []
+        book_out_dir = BOOKS_DIR / book["id"]
+        book_out_dir.mkdir(parents=True, exist_ok=True)
+
+        chapter_summaries = []
         unique_lemmas = set()
         total_words = 0
 
         for ch in book["chapters"]:
             paragraphs = []
             ch_lemmas = set()
+            ch_words = 0
             for p_text in ch["paragraphs"]:
                 tokens = tokenize_paragraph(p_text)
                 for tok in tokens:
                     if tok.get("w"):
                         total_words += 1
+                        ch_words += 1
                         unique_lemmas.add(tok["l"])
                         ch_lemmas.add(tok["l"])
                 paragraphs.append({
                     "raw": p_text,
                     "tokens": tokens
                 })
-            processed_chapters.append({
+
+            chapter_payload = {
                 "id": ch["id"],
                 "title": ch["title"],
+                "wordCount": ch_words,
                 "uniqueLemmas": sorted(ch_lemmas),
-                "paragraphs": paragraphs
+                "paragraphs": paragraphs,
+            }
+            with open(book_out_dir / f"{ch['id']}.json", "w", encoding="utf-8") as f:
+                json.dump(chapter_payload, f, ensure_ascii=False)
+
+            chapter_summaries.append({
+                "id": ch["id"],
+                "title": ch["title"],
+                "wordCount": ch_words,
             })
 
-        book_payload = {
+        meta_payload = {
             "id": book["id"],
             "title": book["title"],
             "author": book["author"],
@@ -290,12 +363,12 @@ def main():
             "estimatedPages": book["estimatedPages"],
             "estimatedTime": book["estimatedTime"],
             "coverColor": book["coverColor"],
+            "isUnabridged": book.get("isUnabridged", False),
             "description": book["description"],
-            "chapters": processed_chapters
+            "chapters": chapter_summaries,
         }
-
-        with open(BOOKS_DIR / f"{book['id']}.json", "w", encoding="utf-8") as f:
-            json.dump(book_payload, f, ensure_ascii=False, indent=2)
+        with open(book_out_dir / "meta.json", "w", encoding="utf-8") as f:
+            json.dump(meta_payload, f, ensure_ascii=False, indent=2)
 
         catalog.append({
             "id": book["id"],
@@ -307,10 +380,11 @@ def main():
             "estimatedPages": book["estimatedPages"],
             "estimatedTime": book["estimatedTime"],
             "coverColor": book["coverColor"],
+            "isUnabridged": book.get("isUnabridged", False),
             "description": book["description"],
-            "chapterCount": len(processed_chapters),
+            "chapterCount": len(chapter_summaries),
             "totalWords": total_words,
-            "uniqueLemmas": sorted(unique_lemmas)
+            "uniqueLemmas": sorted(unique_lemmas),
         })
 
     with open(OUT_DIR / "books.json", "w", encoding="utf-8") as f:

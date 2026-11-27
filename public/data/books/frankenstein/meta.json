@@ -1,0 +1,155 @@
+{
+  "id": "frankenstein",
+  "title": "Frankenstein; or, The Modern Prometheus",
+  "author": "Mary Shelley",
+  "cefr": "C1",
+  "toeflIbt": "95 - 120",
+  "toeflItp": "627 - 677",
+  "estimatedPages": 240,
+  "estimatedTime": "13 - 17 jam",
+  "coverColor": "rose",
+  "isUnabridged": true,
+  "description": "Versi lengkap (unabridged: 4 Surat + 24 Bab). Karya sastra klasik tingkat lanjut yang kaya kosakata emosional mendalam, filsafat, dan sains awal.",
+  "chapters": [
+    {
+      "id": "letter-1",
+      "title": "Letter 1",
+      "wordCount": 1206
+    },
+    {
+      "id": "letter-2",
+      "title": "Letter 2",
+      "wordCount": 1318
+    },
+    {
+      "id": "letter-3",
+      "title": "Letter 3",
+      "wordCount": 302
+    },
+    {
+      "id": "letter-4",
+      "title": "Letter 4",
+      "wordCount": 2739
+    },
+    {
+      "id": "chapter-1",
+      "title": "Chapter 1",
+      "wordCount": 1785
+    },
+    {
+      "id": "chapter-2",
+      "title": "Chapter 2",
+      "wordCount": 2213
+    },
+    {
+      "id": "chapter-3",
+      "title": "Chapter 3",
+      "wordCount": 2689
+    },
+    {
+      "id": "chapter-4",
+      "title": "Chapter 4",
+      "wordCount": 2540
+    },
+    {
+      "id": "chapter-5",
+      "title": "Chapter 5",
+      "wordCount": 2357
+    },
+    {
+      "id": "chapter-6",
+      "title": "Chapter 6",
+      "wordCount": 2728
+    },
+    {
+      "id": "chapter-7",
+      "title": "Chapter 7",
+      "wordCount": 3575
+    },
+    {
+      "id": "chapter-8",
+      "title": "Chapter 8",
+      "wordCount": 3109
+    },
+    {
+      "id": "chapter-9",
+      "title": "Chapter 9",
+      "wordCount": 2224
+    },
+    {
+      "id": "chapter-10",
+      "title": "Chapter 10",
+      "wordCount": 2363
+    },
+    {
+      "id": "chapter-11",
+      "title": "Chapter 11",
+      "wordCount": 2906
+    },
+    {
+      "id": "chapter-12",
+      "title": "Chapter 12",
+      "wordCount": 2072
+    },
+    {
+      "id": "chapter-13",
+      "title": "Chapter 13",
+      "wordCount": 2040
+    },
+    {
+      "id": "chapter-14",
+      "title": "Chapter 14",
+      "wordCount": 1855
+    },
+    {
+      "id": "chapter-15",
+      "title": "Chapter 15",
+      "wordCount": 3013
+    },
+    {
+      "id": "chapter-16",
+      "title": "Chapter 16",
+      "wordCount": 3206
+    },
+    {
+      "id": "chapter-17",
+      "title": "Chapter 17",
+      "wordCount": 1922
+    },
+    {
+      "id": "chapter-18",
+      "title": "Chapter 18",
+      "wordCount": 2848
+    },
+    {
+      "id": "chapter-19",
+      "title": "Chapter 19",
+      "wordCount": 2615
+    },
+    {
+      "id": "chapter-20",
+      "title": "Chapter 20",
+      "wordCount": 3527
+    },
+    {
+      "id": "chapter-21",
+      "title": "Chapter 21",
+      "wordCount": 3746
+    },
+    {
+      "id": "chapter-22",
+      "title": "Chapter 22",
+      "wordCount": 3426
+    },
+    {
+      "id": "chapter-23",
+      "title": "Chapter 23",
+      "wordCount": 2598
+    },
+    {
+      "id": "chapter-24",
+      "title": "Chapter 24",
+      "wordCount": 8255
+    }
+  ]
+}

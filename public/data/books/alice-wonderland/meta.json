@@ -1,0 +1,25 @@
+{
+  "id": "alice-wonderland",
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 110,
+  "estimatedTime": "5 - 7 jam",
+  "coverColor": "sky",
+  "isUnabridged": false,
+  "description": "Kisah klasik penuh imajinasi dan dialog aktif. Sangat bagus untuk memperkaya kosakata percakapan, ekspresi heran, dan deskripsi.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Chapter I: Down the Rabbit-Hole (Excerpt)",
+      "wordCount": 318
+    },
+    {
+      "id": "ch-2",
+      "title": "Chapter II: Drink Me",
+      "wordCount": 302
+    }
+  ]
+}

@@ -15,8 +15,15 @@ export interface ParagraphData {
 export interface ChapterData {
   id: string;
   title: string;
+  wordCount: number;
   uniqueLemmas: string[];
   paragraphs: ParagraphData[];
+}
+
+export interface ChapterSummary {
+  id: string;
+  title: string;
+  wordCount: number;
 }
 
 export interface BookMeta {
@@ -29,14 +36,15 @@ export interface BookMeta {
   estimatedPages: number;
   estimatedTime: string;
   coverColor: string;
+  isUnabridged?: boolean;
   description: string;
   chapterCount: number;
   totalWords: number;
   uniqueLemmas: string[];
 }
 
-export interface BookDetail extends Omit<BookMeta, 'chapterCount' | 'totalWords' | 'uniqueLemmas'> {
-  chapters: ChapterData[];
+export interface BookManifest extends Omit<BookMeta, 'chapterCount' | 'totalWords' | 'uniqueLemmas'> {
+  chapters: ChapterSummary[];
 }
 
 export interface DictEntry {
