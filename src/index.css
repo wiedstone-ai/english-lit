@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+IN:wght@100..400&display=swap');
 @import "tailwindcss";
 
 @layer base {
@@ -9,7 +9,6 @@
     font-family: 'Literata', Georgia, Cambria, 'Times New Roman', serif;
   }
   .font-classic-brand {
-    font-family: 'Copperplate', 'Copperplate Gothic Bold', 'Copperplate Gothic Light', 'Cinzel', Georgia, serif;
-    letter-spacing: 0.03em;
+    font-family: 'Playwrite IN', cursive;
   }
 }

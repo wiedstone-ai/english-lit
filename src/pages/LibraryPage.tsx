@@ -283,28 +283,14 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                 dedicated <strong>Unabridged</strong> collections for full-text classics.
               </p>
             </div>
-            <div className="flex flex-wrap items-center gap-4 shrink-0">
-              <div className="hidden sm:flex flex-col items-center">
-                <div className="h-28 w-24 overflow-hidden rounded-xl border-2 border-amber-300/60 bg-slate-900 shadow-xl ring-4 ring-amber-400/10">
-                  <img
-                    src={`${base}images/hero-owl.jpg`}
-                    alt="Owl of Wisdom"
-                    className="h-full w-full object-cover object-top"
-                  />
-                </div>
-                <span className="mt-1.5 text-[10px] font-semibold uppercase tracking-wider text-amber-200/90">
-                  Wisdom &amp; Citadel
-                </span>
+            <div className="flex gap-3 sm:flex-col sm:text-right shrink-0">
+              <div className="rounded-xl bg-slate-900/80 backdrop-blur-sm border border-white/15 px-4 py-2.5">
+                <div className="text-xs text-slate-300">Words Known</div>
+                <div className="text-xl font-bold text-emerald-300">{knownTotal}</div>
               </div>
-              <div className="flex gap-3 sm:flex-col sm:text-right">
-                <div className="rounded-xl bg-slate-900/80 backdrop-blur-sm border border-white/15 px-4 py-2.5">
-                  <div className="text-xs text-slate-300">Words Known</div>
-                  <div className="text-xl font-bold text-emerald-300">{knownTotal}</div>
-                </div>
-                <div className="rounded-xl bg-slate-900/80 backdrop-blur-sm border border-white/15 px-4 py-2.5">
-                  <div className="text-xs text-slate-300">Currently Learning</div>
-                  <div className="text-xl font-bold text-amber-300">{learningTotal}</div>
-                </div>
+              <div className="rounded-xl bg-slate-900/80 backdrop-blur-sm border border-white/15 px-4 py-2.5">
+                <div className="text-xs text-slate-300">Currently Learning</div>
+                <div className="text-xl font-bold text-amber-300">{learningTotal}</div>
               </div>
             </div>
           </div>
