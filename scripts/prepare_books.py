@@ -262,6 +262,8 @@ def load_telltale_heart():
         ("story-10", "the-oval-portrait.xhtml", "The Oval Portrait", None, None),
         ("story-11", "ligeia.xhtml", "Ligeia", "images/telltale-heart/ligeia.jpg", "Ilustrasi Ligeia oleh Harry Clarke (Public Domain)"),
         ("story-12", "a-descent-into-the-maelstrom.xhtml", "A Descent into the Maelström", "images/telltale-heart/maelstrom.jpg", "Ilustrasi A Descent into the Maelström oleh Harry Clarke (Public Domain)"),
+        ("story-13", "ms-found-in-a-bottle.xhtml", "MS. Found in a Bottle", "images/telltale-heart/ms-bottle.jpg", "Ilustrasi MS. Found in a Bottle oleh Harry Clarke (Public Domain)"),
+        ("story-14", "the-mystery-of-marie-roget.xhtml", "The Mystery of Marie Rogêt", "images/telltale-heart/marie-roget.jpg", "Ilustrasi The Mystery of Marie Rogêt (Public Domain)"),
     ]
     chapters = []
     for ch_id, fname, title, img_src, img_cap in specs:
@@ -434,7 +436,7 @@ BOOKS_DATA = [
         "unabridgedType": "fiction",
         "category": "Sastra & Horor Psikologis",
         "canonSource": "Kanon Sastra Klasik Amerika",
-        "description": "Kumpulan 12 cerpen klasik lengkap (unabridged) karya Edgar Allan Poe: The Tell-Tale Heart, The Black Cat, The Fall of the House of Usher, The Pit and the Pendulum, dan lainnya.",
+        "description": "Kumpulan 14 cerpen klasik lengkap (unabridged) karya Edgar Allan Poe: The Tell-Tale Heart, The Black Cat, MS. Found in a Bottle, The Mystery of Marie Rogêt, The Fall of the House of Usher, dan lainnya.",
         "chapters": load_telltale_heart(),
     },
     {

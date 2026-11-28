@@ -13,7 +13,7 @@
   "unabridgedType": "fiction",
   "category": "Sastra & Horor Psikologis",
   "canonSource": "Kanon Sastra Klasik Amerika",
-  "description": "Kumpulan 12 cerpen klasik lengkap (unabridged) karya Edgar Allan Poe: The Tell-Tale Heart, The Black Cat, The Fall of the House of Usher, The Pit and the Pendulum, dan lainnya.",
+  "description": "Kumpulan 14 cerpen klasik lengkap (unabridged) karya Edgar Allan Poe: The Tell-Tale Heart, The Black Cat, MS. Found in a Bottle, The Mystery of Marie Rogêt, The Fall of the House of Usher, dan lainnya.",
   "chapters": [
     {
       "id": "story-1",
@@ -74,6 +74,16 @@
       "id": "story-12",
       "title": "A Descent into the Maelström",
       "wordCount": 7081
+    },
+    {
+      "id": "story-13",
+      "title": "MS. Found in a Bottle",
+      "wordCount": 4150
+    },
+    {
+      "id": "story-14",
+      "title": "The Mystery of Marie Rogêt",
+      "wordCount": 19848
     }
   ]
 }
