@@ -1,24 +1,79 @@
 {
   "id": "telltale-heart",
-  "title": "The Tell-Tale Heart",
+  "title": "The Tell-Tale Heart and Other Stories",
   "author": "Edgar Allan Poe",
   "cefr": "B2",
   "toeflIbt": "72 - 94",
   "toeflItp": "543 - 626",
-  "estimatedPages": 10,
-  "estimatedTime": "30 - 45 menit",
+  "estimatedPages": 180,
+  "estimatedTime": "9 - 12 jam",
   "coverColor": "amber",
   "coverImage": "images/telltale-heart/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "fiction",
   "category": "Sastra & Horor Psikologis",
   "canonSource": "Kanon Sastra Klasik Amerika",
-  "description": "Cerpen horor psikologis lengkap (unabridged). Singkat namun intens, kaya kosakata emosi, persepsi, dan diksi sastrawi menuju C1.",
+  "description": "Kumpulan 12 cerpen klasik lengkap (unabridged) karya Edgar Allan Poe: The Tell-Tale Heart, The Black Cat, The Fall of the House of Usher, The Pit and the Pendulum, dan lainnya.",
   "chapters": [
     {
       "id": "story-1",
-      "title": "The Tell-Tale Heart (Unabridged)",
+      "title": "The Tell-Tale Heart",
       "wordCount": 2155
+    },
+    {
+      "id": "story-2",
+      "title": "The Black Cat",
+      "wordCount": 3926
+    },
+    {
+      "id": "story-3",
+      "title": "The Cask of Amontillado",
+      "wordCount": 2338
+    },
+    {
+      "id": "story-4",
+      "title": "The Fall of the House of Usher",
+      "wordCount": 7460
+    },
+    {
+      "id": "story-5",
+      "title": "The Masque of the Red Death",
+      "wordCount": 2431
+    },
+    {
+      "id": "story-6",
+      "title": "The Pit and the Pendulum",
+      "wordCount": 6135
+    },
+    {
+      "id": "story-7",
+      "title": "The Murders in the Rue Morgue",
+      "wordCount": 13869
+    },
+    {
+      "id": "story-8",
+      "title": "The Purloined Letter",
+      "wordCount": 7086
+    },
+    {
+      "id": "story-9",
+      "title": "The Gold-Bug",
+      "wordCount": 13688
+    },
+    {
+      "id": "story-10",
+      "title": "The Oval Portrait",
+      "wordCount": 1293
+    },
+    {
+      "id": "story-11",
+      "title": "Ligeia",
+      "wordCount": 6199
+    },
+    {
+      "id": "story-12",
+      "title": "A Descent into the Maelström",
+      "wordCount": 7081
     }
   ]
 }

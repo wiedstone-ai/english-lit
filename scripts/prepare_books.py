@@ -249,19 +249,35 @@ def load_frankenstein_chapters():
 
 
 def load_telltale_heart():
-    p = RAW_DIR / "poe" / "the-telltale-heart.xhtml"
-    if not p.exists():
-        return []
-    _, paras, _ = parse_standard_ebooks_xhtml(p)
-    return [{
-        "id": "story-1",
-        "title": "The Tell-Tale Heart (Unabridged)",
-        "illustration": {
-            "src": "images/telltale-heart/redon-1883.jpg",
-            "caption": "Ilustrasi oleh Odilon Redon, 1883 — 'The Tell-Tale Heart' (Public Domain)",
-        },
-        "paragraphs": paras,
-    }]
+    specs = [
+        ("story-1", "the-telltale-heart.xhtml", "The Tell-Tale Heart", "images/telltale-heart/redon-1883.jpg", "Ilustrasi oleh Odilon Redon, 1883 — 'The Tell-Tale Heart' (Public Domain)"),
+        ("story-2", "the-black-cat.xhtml", "The Black Cat", "images/telltale-heart/black-cat.jpg", "Ilustrasi The Black Cat oleh Aubrey Beardsley (Public Domain)"),
+        ("story-3", "the-cask-of-amontillado.xhtml", "The Cask of Amontillado", "images/telltale-heart/amontillado.jpg", "Ilustrasi The Cask of Amontillado oleh Harry Clarke (Public Domain)"),
+        ("story-4", "the-fall-of-the-house-of-usher.xhtml", "The Fall of the House of Usher", "images/telltale-heart/usher.jpg", "Ilustrasi The Fall of the House of Usher oleh Harry Clarke (Public Domain)"),
+        ("story-5", "the-masque-of-the-red-death.xhtml", "The Masque of the Red Death", "images/telltale-heart/masque.jpg", "Ilustrasi The Masque of the Red Death oleh Harry Clarke (Public Domain)"),
+        ("story-6", "the-pit-and-the-pendulum.xhtml", "The Pit and the Pendulum", "images/telltale-heart/pit.jpg", "Ilustrasi The Pit and the Pendulum oleh Harry Clarke (Public Domain)"),
+        ("story-7", "the-murders-in-the-rue-morgue.xhtml", "The Murders in the Rue Morgue", "images/telltale-heart/morgue.jpg", "Ilustrasi The Murders in the Rue Morgue oleh Harry Clarke (Public Domain)"),
+        ("story-8", "the-purloined-letter.xhtml", "The Purloined Letter", None, None),
+        ("story-9", "the-gold-bug.xhtml", "The Gold-Bug", "images/telltale-heart/gold-bug.jpg", "Ilustrasi The Gold-Bug oleh Harry Clarke (Public Domain)"),
+        ("story-10", "the-oval-portrait.xhtml", "The Oval Portrait", None, None),
+        ("story-11", "ligeia.xhtml", "Ligeia", "images/telltale-heart/ligeia.jpg", "Ilustrasi Ligeia oleh Harry Clarke (Public Domain)"),
+        ("story-12", "a-descent-into-the-maelstrom.xhtml", "A Descent into the Maelström", "images/telltale-heart/maelstrom.jpg", "Ilustrasi A Descent into the Maelström oleh Harry Clarke (Public Domain)"),
+    ]
+    chapters = []
+    for ch_id, fname, title, img_src, img_cap in specs:
+        p = RAW_DIR / "poe" / fname
+        if not p.exists():
+            continue
+        _, paras, _ = parse_standard_ebooks_xhtml(p)
+        ch = {
+            "id": ch_id,
+            "title": title,
+            "paragraphs": paras,
+        }
+        if img_src and (ROOT / "public" / img_src).exists():
+            ch["illustration"] = {"src": img_src, "caption": img_cap}
+        chapters.append(ch)
+    return chapters
 
 
 BOOKS_DATA = [
@@ -405,20 +421,20 @@ BOOKS_DATA = [
     # --- Unabridged Classics & Liberal Arts Canon ---
     {
         "id": "telltale-heart",
-        "title": "The Tell-Tale Heart",
+        "title": "The Tell-Tale Heart and Other Stories",
         "author": "Edgar Allan Poe",
         "cefr": "B2",
         "toeflIbt": "72 - 94",
         "toeflItp": "543 - 626",
-        "estimatedPages": 10,
-        "estimatedTime": "30 - 45 menit",
+        "estimatedPages": 180,
+        "estimatedTime": "9 - 12 jam",
         "coverColor": "amber",
         "coverImage": "images/telltale-heart/cover.jpg",
         "isUnabridged": True,
         "unabridgedType": "fiction",
         "category": "Sastra & Horor Psikologis",
         "canonSource": "Kanon Sastra Klasik Amerika",
-        "description": "Cerpen horor psikologis lengkap (unabridged). Singkat namun intens, kaya kosakata emosi, persepsi, dan diksi sastrawi menuju C1.",
+        "description": "Kumpulan 12 cerpen klasik lengkap (unabridged) karya Edgar Allan Poe: The Tell-Tale Heart, The Black Cat, The Fall of the House of Usher, The Pit and the Pendulum, dan lainnya.",
         "chapters": load_telltale_heart(),
     },
     {
