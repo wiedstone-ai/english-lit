@@ -77,12 +77,12 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
     mode === 'unabridged-fiction'
       ? books.filter((b) => Boolean(b.isUnabridged) && b.unabridgedType === 'fiction')
       : mode === 'unabridged-nonfiction'
-      ? books.filter((b) => Boolean(b.isUnabridged) && b.unabridgedType === 'nonfiction')
-      : mode === 'unabridged'
-      ? books.filter((b) => Boolean(b.isUnabridged))
-      : mode === 'level' && level
-      ? books.filter((b) => !b.isUnabridged && b.cefr === level)
-      : [];
+        ? books.filter((b) => Boolean(b.isUnabridged) && b.unabridgedType === 'nonfiction')
+        : mode === 'unabridged'
+          ? books.filter((b) => Boolean(b.isUnabridged))
+          : mode === 'level' && level
+            ? books.filter((b) => !b.isUnabridged && b.cefr === level)
+            : [];
 
   const renderBookGrid = (list: BookMeta[]) => (
     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -92,9 +92,8 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
         const accent = COVER_ACCENTS[book.coverColor] || COVER_ACCENTS.emerald;
         const badgeStyle = BADGE_STYLES[book.cefr] || BADGE_STYLES.B1;
         const bookDetailUrl = `${base}book.html?book=${book.id}`;
-        const readerUrl = `${base}reader.html?book=${book.id}${
-          lastRead ? `&ch=${lastRead.chapterId}` : ''
-        }`;
+        const readerUrl = `${base}reader.html?book=${book.id}${lastRead ? `&ch=${lastRead.chapterId}` : ''
+          }`;
 
         const isA2 = book.cefr === 'A2' && !book.isUnabridged;
         return (
@@ -201,10 +200,10 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                       ? 'Lanjutkan Baca'
                       : 'Mulai Baca'
                     : lastRead
-                    ? 'Continue Reading'
-                    : book.isUnabridged
-                    ? 'Select Chapter'
-                    : 'Start Reading'}
+                      ? 'Continue Reading'
+                      : book.isUnabridged
+                        ? 'Select Chapter'
+                        : 'Start Reading'}
                   <ArrowRight className="h-3.5 w-3.5" />
                 </a>
               </div>
@@ -253,30 +252,30 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
             <div className="max-w-xl">
               <div className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-amber-300 mb-3">
                 <Sparkles className="h-3.5 w-3.5" />
-                Bacaan Klasik Bertingkat (Public Domain)
+                Graded Classic Readings (Public Domain)
               </div>
               <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
-                Tingkatkan Vocabulary Lewat Karya Sastra Klasik
+                Master Vocabulary Through Classic English Literature
               </h1>
               <p className="mt-2 text-sm sm:text-base text-slate-300 leading-relaxed">
-                Setiap level memiliki halaman tersendiri agar mudah dipilih sesuai kemampuan,
-                ditambah halaman khusus koleksi <strong>Unabridged</strong> (teks utuh).
+                Each reading level has its own dedicated page for easy selection, alongside
+                dedicated <strong>Unabridged</strong> collections for full-text classics.
               </p>
             </div>
             <div className="flex gap-3 sm:flex-col sm:text-right shrink-0">
               <div className="rounded-xl bg-white/10 px-4 py-2.5">
-                <div className="text-xs text-slate-300">Kata Dikuasai</div>
+                <div className="text-xs text-slate-300">Words Known</div>
                 <div className="text-xl font-bold text-emerald-300">{knownTotal}</div>
               </div>
               <div className="rounded-xl bg-white/10 px-4 py-2.5">
-                <div className="text-xs text-slate-300">Sedang Dipelajari</div>
+                <div className="text-xs text-slate-300">Currently Learning</div>
                 <div className="text-xl font-bold text-amber-300">{learningTotal}</div>
               </div>
             </div>
           </div>
         </section>
 
-        <h2 className="text-lg font-bold text-slate-900 mb-4">Pilih Halaman Level Bacaan</h2>
+        <h2 className="text-lg font-bold text-slate-900 mb-4">Choose a Reading Level</h2>
         <div className="grid gap-4 sm:grid-cols-3 mb-8">
           {levelCards.map((card) => (
             <a
@@ -289,19 +288,19 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                   Level {card.code}
                 </span>
                 <span className="text-xs font-medium text-slate-500">
-                  {loading ? '...' : `${card.count} buku`}
+                  {loading ? '...' : `${card.count} ${card.count === 1 ? 'book' : 'books'}`}
                 </span>
               </div>
               <p className="text-xs font-semibold text-slate-700 mb-1.5">{card.toefl}</p>
               <p className="text-sm text-slate-600 leading-relaxed mb-4">{card.desc}</p>
               <span className="inline-flex items-center gap-1 text-xs font-bold text-slate-900 group-hover:underline">
-                Buka Halaman {card.code} <ArrowRight className="h-3.5 w-3.5" />
+                Open Level {card.code} <ArrowRight className="h-3.5 w-3.5" />
               </span>
             </a>
           ))}
         </div>
 
-        <h2 className="text-lg font-bold text-slate-900 mb-4">Koleksi Teks Utuh (Unabridged)</h2>
+        <h2 className="text-lg font-bold text-slate-900 mb-4">Unabridged Collection (Full Texts)</h2>
         <div className="grid gap-4 sm:grid-cols-2">
           <a
             href={`${base}unabridged-fiction.html`}
@@ -316,18 +315,18 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                 <span className="text-xs font-semibold text-slate-500">
                   {loading
                     ? '...'
-                    : `${books.filter((b) => b.isUnabridged && b.unabridgedType === 'fiction').length} karya`}
+                    : `${books.filter((b) => b.isUnabridged && b.unabridgedType === 'fiction').length} works`}
                 </span>
               </div>
               <h3 className="text-lg font-bold text-slate-900">
-                Novel, Cerpen, Epik &amp; Drama Klasik
+                Classic Novels, Short Stories, Epics &amp; Plays
               </h3>
               <p className="mt-1 text-sm text-slate-600">
-                Karya fiksi klasik utuh lengkap dengan ilustrasi dan penanda level CEFR &amp; TOEFL.
+                Full, unadapted classic fiction with illustrations and CEFR &amp; TOEFL indicators.
               </p>
             </div>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold text-rose-700 group-hover:underline">
-              Buka Unabridged Fiction
+              Open Unabridged Fiction
               <ArrowRight className="h-4 w-4" />
             </span>
           </a>
@@ -345,18 +344,18 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                 <span className="text-xs font-semibold text-slate-500">
                   {loading
                     ? '...'
-                    : `${books.filter((b) => b.isUnabridged && b.unabridgedType === 'nonfiction').length} karya`}
+                    : `${books.filter((b) => b.isUnabridged && b.unabridgedType === 'nonfiction').length} works`}
                 </span>
               </div>
               <h3 className="text-lg font-bold text-slate-900">
-                Filsafat, Esai, Politik, Ekonomi &amp; Sains
+                Philosophy, Essays, Politics, Economics &amp; Science
               </h3>
               <p className="mt-1 text-sm text-slate-600">
-                Karya pemikiran klasik dari daftar Great Books, Harvard Classics, dan Lubbock&apos;s 100.
+                Classic liberal arts works from Great Books, Harvard Classics, and Lubbock&apos;s 100.
               </p>
             </div>
             <span className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-700 group-hover:underline">
-              Buka Unabridged Non-Fiction
+              Open Unabridged Non-Fiction
               <ArrowRight className="h-4 w-4" />
             </span>
           </a>
@@ -368,34 +367,34 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
   const pageHeader =
     mode === 'unabridged-fiction'
       ? {
-          badge: 'Unabridged Fiction',
-          badgeClass: 'bg-rose-700 text-white',
-          title: 'Unabridged Collection — Classic Fiction',
-          subtitle:
-            'Complete, unadapted novels, short stories, epics, and plays with classic illustrations and CEFR/TOEFL level indicators.',
-        }
+        badge: 'Unabridged Fiction',
+        badgeClass: 'bg-rose-700 text-white',
+        title: 'Unabridged Collection — Classic Fiction',
+        subtitle:
+          'Complete, unadapted novels, short stories, epics, and plays with classic illustrations and CEFR/TOEFL level indicators.',
+      }
       : mode === 'unabridged-nonfiction'
-      ? {
+        ? {
           badge: 'Unabridged Non-Fiction',
           badgeClass: 'bg-indigo-700 text-white',
           title: 'Unabridged Collection — Non-Fiction (Liberal Arts)',
           subtitle:
             'Complete works in philosophy, essays, politics, economics, and science from Great Books, Harvard Classics, and Lubbock\'s 100.',
         }
-      : mode === 'unabridged'
-      ? {
-          badge: 'Unabridged Collection',
-          badgeClass: 'bg-rose-700 text-white',
-          title: 'Unabridged Classics Collection',
-          subtitle:
-            'Presented separately from graded levels, with each title clearly labeled with its CEFR level and TOEFL range.',
-        }
-      : {
-          badge: `CEFR ${level}`,
-          badgeClass: 'bg-slate-900 text-white',
-          title: LEVEL_DESCRIPTIONS[level || 'A2'].title,
-          subtitle: `${LEVEL_DESCRIPTIONS[level || 'A2'].subtitle} (${LEVEL_DESCRIPTIONS[level || 'A2'].toefl})`,
-        };
+        : mode === 'unabridged'
+          ? {
+            badge: 'Unabridged Collection',
+            badgeClass: 'bg-rose-700 text-white',
+            title: 'Unabridged Classics Collection',
+            subtitle:
+              'Presented separately from graded levels, with each title clearly labeled with its CEFR level and TOEFL range.',
+          }
+          : {
+            badge: `CEFR ${level}`,
+            badgeClass: 'bg-slate-900 text-white',
+            title: LEVEL_DESCRIPTIONS[level || 'A2'].title,
+            subtitle: `${LEVEL_DESCRIPTIONS[level || 'A2'].subtitle} (${LEVEL_DESCRIPTIONS[level || 'A2'].toefl})`,
+          };
 
   const isA2Page = mode === 'level' && level === 'A2';
 

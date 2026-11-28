@@ -14,7 +14,7 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
   const savedCount = Object.keys(words).length;
 
   const levelLinks: Array<{ page: PageKind; href: string; label: string; isUnabridged?: boolean }> = [
-    { page: 'home', href: `${base}index.html`, label: 'Beranda' },
+    { page: 'home', href: `${base}index.html`, label: 'Home' },
     { page: 'level-a2', href: `${base}level-a2.html`, label: 'A2' },
     { page: 'level-b1', href: `${base}level-b1.html`, label: 'B1' },
     { page: 'level-b2', href: `${base}level-b2.html`, label: 'B2' },
@@ -71,7 +71,7 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
             }`}
           >
             <BookOpen className="h-3.5 w-3.5" />
-            <span>Kosakata ({savedCount})</span>
+            <span>Vocabulary ({savedCount})</span>
           </a>
 
           <a
@@ -83,7 +83,7 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
             }`}
           >
             <Layers className="h-3.5 w-3.5" />
-            <span>Flashcard</span>
+            <span>Flashcards</span>
             {dueCount > 0 && (
               <span className="ml-0.5 rounded-full bg-amber-500 px-1.5 text-[11px] font-bold text-white">
                 {dueCount}

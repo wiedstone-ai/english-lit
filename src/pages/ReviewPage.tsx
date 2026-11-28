@@ -29,45 +29,44 @@ export const ReviewPage: React.FC = () => {
         <div>
           <h1 className="text-2xl font-bold text-slate-900">Flashcard Review (SRS)</h1>
           <p className="text-sm text-slate-500">
-            Ulangi kosakata dari bacaan dengan konteks kalimat aslinya.
+            Review vocabulary from your reading with original sentence context.
           </p>
         </div>
         <span className="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-800">
-          {dueCards.length} kartu tersisa
+          {dueCards.length} cards due
         </span>
       </div>
 
       {!current ? (
         <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center shadow-xs">
           <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-500 mb-3" />
-          <h2 className="text-lg font-bold text-slate-900">Semua Review Selesai!</h2>
+          <h2 className="text-lg font-bold text-slate-900">All Reviews Complete!</h2>
           <p className="mt-1 text-sm text-slate-500 mb-6">
-            Tidak ada kartu yang jatuh tempo saat ini. Lanjutkan membaca untuk menambah kosakata baru.
+            No cards are due right now. Keep reading to add more vocabulary.
           </p>
           <a
             href={`${import.meta.env.BASE_URL}index.html`}
             className="inline-flex items-center rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800"
           >
-            Kembali ke Beranda
+            Back to Home
           </a>
         </div>
       ) : (
         <div className="rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
-          {/* Front */}
           <div className="text-center py-4">
             <div className="inline-flex items-center gap-2">
               <span className="text-3xl font-bold text-slate-900">{current.lemma}</span>
               <button
                 onClick={() => speakText(current.lemma)}
                 className="rounded-full bg-slate-100 p-2 text-slate-700 hover:bg-slate-200 cursor-pointer"
-                title="Dengarkan"
+                title="Listen"
               >
                 <Volume2 className="h-4 w-4" />
               </button>
             </div>
             {current.ipa && <p className="mt-1 text-sm font-mono text-slate-400">{current.ipa}</p>}
             {current.bookTitle && (
-              <p className="mt-2 text-xs text-slate-400">Dari: {current.bookTitle}</p>
+              <p className="mt-2 text-xs text-slate-400">From: {current.bookTitle}</p>
             )}
           </div>
 
@@ -78,7 +77,7 @@ export const ReviewPage: React.FC = () => {
                 className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-800 cursor-pointer"
               >
                 <RotateCw className="h-4 w-4" />
-                Tampilkan Arti &amp; Konteks
+                Show Meaning &amp; Context
               </button>
             </div>
           ) : (
@@ -103,25 +102,25 @@ export const ReviewPage: React.FC = () => {
                   onClick={() => handleRate('again')}
                   className="rounded-xl border border-rose-200 bg-rose-50 py-2.5 text-xs font-bold text-rose-700 hover:bg-rose-100 cursor-pointer"
                 >
-                  Ulangi
+                  Again
                 </button>
                 <button
                   onClick={() => handleRate('hard')}
                   className="rounded-xl border border-amber-200 bg-amber-50 py-2.5 text-xs font-bold text-amber-700 hover:bg-amber-100 cursor-pointer"
                 >
-                  Sulit
+                  Hard
                 </button>
                 <button
                   onClick={() => handleRate('good')}
                   className="rounded-xl border border-sky-200 bg-sky-50 py-2.5 text-xs font-bold text-sky-700 hover:bg-sky-100 cursor-pointer"
                 >
-                  Bagus
+                  Good
                 </button>
                 <button
                   onClick={() => handleRate('easy')}
                   className="rounded-xl border border-emerald-200 bg-emerald-50 py-2.5 text-xs font-bold text-emerald-700 hover:bg-emerald-100 cursor-pointer"
                 >
-                  Mudah
+                  Easy
                 </button>
               </div>
             </div>

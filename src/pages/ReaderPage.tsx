@@ -161,15 +161,15 @@ export const ReaderPage: React.FC = () => {
   const theme = THEME_CLASSES[settings.theme];
 
   if (loadingBook) {
-    return <div className="py-20 text-center text-slate-500">Memuat buku...</div>;
+    return <div className="py-20 text-center text-slate-500">Loading book...</div>;
   }
 
   if (!book) {
     return (
       <div className="py-20 text-center">
-        <p className="text-slate-600 mb-4">Buku tidak ditemukan.</p>
+        <p className="text-slate-600 mb-4">Book not found.</p>
         <a href={`${base}index.html`} className="text-sm font-semibold text-slate-900 underline">
-          Kembali ke Beranda
+          Back to Home
         </a>
       </div>
     );
@@ -349,7 +349,9 @@ export const ReaderPage: React.FC = () => {
         )}
 
         {loadingChapter || !chapter ? (
-          <div className={`py-12 text-center text-sm ${theme.muted}`}>Memuat isi bab...</div>
+          <div className={`py-12 text-center text-sm ${theme.muted}`}>
+            {isA2 ? 'Memuat isi bab...' : 'Loading chapter...'}
+          </div>
         ) : (
           <>
             {chapter.illustration && (
@@ -489,7 +491,7 @@ export const ReaderPage: React.FC = () => {
                   <span className="text-xl font-bold">{activeWord.surface}</span>
                   {activeWord.lemma !== activeWord.surface.toLowerCase() && (
                     <span className={`text-xs ${theme.muted}`}>
-                      (dasar: <strong>{activeWord.lemma}</strong>)
+                      ({isA2 ? 'dasar' : 'lemma'}: <strong>{activeWord.lemma}</strong>)
                     </span>
                   )}
                   {dictResult?.ipa && (
@@ -503,16 +505,16 @@ export const ReaderPage: React.FC = () => {
                   <button
                     onClick={() => speakText(activeWord.surface)}
                     className="inline-flex items-center gap-1 rounded-full bg-slate-900 px-2.5 py-1 text-xs font-medium text-white hover:bg-slate-800 cursor-pointer"
-                    title="Dengarkan pelafalan"
+                    title="Listen to pronunciation"
                   >
                     <Volume2 className="h-3.5 w-3.5" />
-                    Dengar
+                    Listen
                   </button>
                 </div>
 
                 <div className="mt-2 text-sm leading-relaxed">
                   {dictLoading ? (
-                    <span className={theme.muted}>Mencari definisi...</span>
+                    <span className={theme.muted}>Looking up definition...</span>
                   ) : dictResult ? (
                     <div>
                       {dictResult.id && (
@@ -524,7 +526,7 @@ export const ReaderPage: React.FC = () => {
                     </div>
                   ) : (
                     <p className={theme.muted}>
-                      Definisi offline belum tersedia untuk kata ini. Anda tetap bisa menandai statusnya.
+                      Offline definition not available for this word. You can still mark its status.
                     </p>
                   )}
                 </div>
@@ -539,13 +541,13 @@ export const ReaderPage: React.FC = () => {
             </div>
 
             <div className="mt-4 flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-300/40">
-              <span className={`text-xs ${theme.muted}`}>Tandai status kata:</span>
+              <span className={`text-xs ${theme.muted}`}>Mark word status:</span>
               <div className="flex items-center gap-2">
                 {(['new', 'learning', 'known'] as WordStatus[]).map((st) => {
                   const labels: Record<WordStatus, string> = {
-                    new: 'Baru',
-                    learning: 'Pelajari (SRS)',
-                    known: 'Dikuasai',
+                    new: 'New',
+                    learning: 'Learning (SRS)',
+                    known: 'Known',
                   };
                   const active = activeStatus === st;
                   return (

@@ -26,7 +26,7 @@ export const VocabBankPage: React.FC = () => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `litera-vocab-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `english-lit-vocab-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -37,7 +37,7 @@ export const VocabBankPage: React.FC = () => {
     const reader = new FileReader();
     reader.onload = () => {
       const ok = importData(String(reader.result || ''));
-      setImportMsg(ok ? 'Data berhasil dipulihkan!' : 'Format file tidak valid.');
+      setImportMsg(ok ? 'Data restored successfully!' : 'Invalid JSON file format.');
       setTimeout(() => setImportMsg(''), 3000);
     };
     reader.readAsText(file);
@@ -47,9 +47,9 @@ export const VocabBankPage: React.FC = () => {
     <main className="mx-auto max-w-4xl px-4 py-8">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-6">
         <div>
-          <h1 className="text-2xl font-bold text-slate-900">Bank Kosakata</h1>
+          <h1 className="text-2xl font-bold text-slate-900">Vocabulary Bank</h1>
           <p className="text-sm text-slate-500">
-            Semua kata yang Anda tandai tersimpan lokal di browser ini.
+            All words you mark are saved locally in this browser.
           </p>
         </div>
 
@@ -84,7 +84,6 @@ export const VocabBankPage: React.FC = () => {
         </div>
       )}
 
-      {/* Search & Filter */}
       <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="relative flex-1 max-w-sm">
           <Search className="absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
@@ -92,7 +91,7 @@ export const VocabBankPage: React.FC = () => {
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Cari kata atau arti..."
+            placeholder="Search word or meaning..."
             className="w-full rounded-xl border border-slate-200 bg-white pl-9 pr-3 py-2 text-sm outline-none focus:border-slate-400"
           />
         </div>
@@ -108,7 +107,7 @@ export const VocabBankPage: React.FC = () => {
                   : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50'
               }`}
             >
-              {f === 'all' ? 'Semua' : f === 'learning' ? 'Dipelajari' : 'Dikuasai'}
+              {f === 'all' ? 'All' : f === 'learning' ? 'Learning' : 'Known'}
             </button>
           ))}
         </div>
@@ -116,7 +115,7 @@ export const VocabBankPage: React.FC = () => {
 
       {wordList.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center text-slate-500">
-          Belum ada kata yang disimpan. Klik kata saat membaca buku untuk menambahkannya ke sini.
+          No saved words yet. Click any word while reading a book to add it here.
         </div>
       ) : (
         <div className="space-y-3">
@@ -136,7 +135,7 @@ export const VocabBankPage: React.FC = () => {
                   <button
                     onClick={() => speakText(w.lemma)}
                     className="p-1 text-slate-400 hover:text-slate-700 cursor-pointer"
-                    title="Dengarkan"
+                    title="Listen"
                   >
                     <Volume2 className="h-4 w-4" />
                   </button>
@@ -147,7 +146,7 @@ export const VocabBankPage: React.FC = () => {
                         : 'bg-amber-100 text-amber-700'
                     }`}
                   >
-                    {w.status === 'known' ? 'Dikuasai' : 'Dipelajari'}
+                    {w.status === 'known' ? 'Known' : 'Learning'}
                   </span>
                 </div>
                 {(w.meaningId || w.meaningEn) && (
@@ -170,12 +169,12 @@ export const VocabBankPage: React.FC = () => {
                   }
                   className="rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-50 cursor-pointer"
                 >
-                  {w.status === 'known' ? 'Pindah ke Pelajari' : 'Tandai Dikuasai'}
+                  {w.status === 'known' ? 'Move to Learning' : 'Mark Known'}
                 </button>
                 <button
                   onClick={() => removeWord(w.lemma)}
                   className="rounded-lg p-1.5 text-slate-400 hover:bg-rose-50 hover:text-rose-600 cursor-pointer"
-                  title="Hapus"
+                  title="Delete"
                 >
                   <Trash2 className="h-4 w-4" />
                 </button>
