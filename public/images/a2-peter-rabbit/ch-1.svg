@@ -1,18 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#BAE6FD"/>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC"/>
       <stop offset="100%" stop-color="#E0F2FE"/>
     </linearGradient>
-    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="70%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#86EFAC"/>
-      <stop offset="100%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#22C55E"/>
     </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22C55E"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.18"/>
+    </filter>
   </defs>
-  <rect width="640" height="360" rx="18" fill="url(#sky)"/>
-  <circle cx="550" cy="70" r="34" fill="#FDE047" stroke="#FACC15" stroke-width="4"/><ellipse cx="130" cy="65" rx="45" ry="18" fill="#FFFFFF" opacity="0.85"/><ellipse cx="160" cy="60" rx="32" ry="15" fill="#FFFFFF" opacity="0.85"/><ellipse cx="360" cy="52" rx="40" ry="15" fill="#FFFFFF" opacity="0.8"/>
-  <path d="M0 245 Q160 220 320 242 T640 235 L640 360 L0 360 Z" fill="url(#ground)"/>
-  <rect x="75" y="175" width="490" height="12" fill="#92400E"/><rect x="140" y="150" width="12" height="100" fill="#92400E"/><rect x="490" y="150" width="12" height="100" fill="#92400E"/><g transform="translate(300,232) scale(1.35)"><ellipse cx="-7" cy="-32" rx="6" ry="18" fill="#F1F5F9" stroke="#334155" stroke-width="2.5"/><ellipse cx="7" cy="-32" rx="6" ry="18" fill="#F1F5F9" stroke="#334155" stroke-width="2.5"/><ellipse cx="0" cy="18" rx="16" ry="18" fill="#2563EB" stroke="#1E293B" stroke-width="2.5"/><circle cx="0" cy="-8" r="16" fill="#F8FAFC" stroke="#334155" stroke-width="2.5"/><circle cx="-5" cy="-11" r="2.5" fill="#1E293B"/><circle cx="5" cy="-11" r="2.5" fill="#1E293B"/><ellipse cx="0" cy="-5" rx="3" ry="2" fill="#F472B6"/></g><polygon points="410,245 430,245 420,275" fill="#F97316"/><polygon points="455,245 475,245 465,275" fill="#F97316"/>
-  <rect x="16" y="314" width="608" height="32" rx="10" fill="#0F172A" opacity="0.72"/>
-  <text x="320" y="335" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">1. The Tale of Peter Rabbit</text>
+  <rect width="640" height="360" rx="18" fill="url(#skyGrad)"/>
+  <circle cx="545" cy="66" r="32" fill="url(#sunGrad)"/><g fill="#FFFFFF" opacity="0.88"><path d="M80,72 C70,72 64,63 72,56 C74,45 92,43 99,51 C109,46 123,53 121,64 C128,69 122,76 112,76 Z"/><path d="M310,56 C302,56 297,49 304,43 C306,34 321,33 327,39 C335,35 347,41 345,50 C351,54 346,60 338,60 Z"/></g>
+  <path d="M0,225 C140,190 280,245 440,210 C530,190 595,215 640,225 L640,360 L0,360 Z" fill="url(#hillBack)" opacity="0.75"/>
+  <path d="M0,255 C180,235 340,275 510,245 C570,235 615,248 640,255 L640,360 L0,360 Z" fill="url(#hillFront)"/>
+  <g filter="url(#softShadow)">
+    <rect x="75" y="175" width="490" height="12" fill="#92400E"/><rect x="140" y="150" width="12" height="105" fill="#92400E"/><rect x="490" y="150" width="12" height="105" fill="#92400E"/><g transform="translate(300,224) scale(1.3)"><path d="M-10,-18 C-16,-44 -4,-52 0,-22" fill="#F8FAFC" stroke="#475569" stroke-width="2.2"/><path d="M6,-18 C12,-48 22,-44 12,-18" fill="#F8FAFC" stroke="#475569" stroke-width="2.2"/><path d="M-7,-24 C-10,-38 -4,-42 -2,-24" fill="#FBCFE8"/><path d="M8,-24 C11,-40 16,-38 11,-24" fill="#FBCFE8"/><path d="M-14,12 C-20,28 -16,46 2,46 C18,46 22,28 14,12 Z" fill="#2563EB" stroke="#1E3A8A" stroke-width="2.2"/><path d="M-16,-8 C-18,-22 18,-22 16,-8 C18,6 10,14 0,14 C-12,14 -18,6 -16,-8 Z" fill="#FFFFFF" stroke="#475569" stroke-width="2.2"/><ellipse cx="-6" cy="-6" rx="4.5" ry="5.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.2"/><circle cx="-5.5" cy="-5.7" r="2.4" fill="#1E293B"/><circle cx="-6.6" cy="-7.0" r="1.2" fill="#FFFFFF"/><ellipse cx="7" cy="-6" rx="4.5" ry="5.2" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.2"/><circle cx="7.5" cy="-5.7" r="2.4" fill="#1E293B"/><circle cx="6.4" cy="-7.0" r="1.2" fill="#FFFFFF"/><ellipse cx="0.5" cy="1" rx="3" ry="2" fill="#F472B6"/><path d="M-12,2 L-22,0 M-12,5 L-22,6 M13,2 L23,0 M13,5 L23,6" stroke="#94A3B8" stroke-width="1.4"/></g><polygon points="410,245 430,245 420,275" fill="#F97316"/><polygon points="455,245 475,245 465,275" fill="#F97316"/>
+  </g>
+  <rect x="20" y="315" width="600" height="30" rx="10" fill="#0F172A" fill-opacity="0.76"/>
+  <text x="320" y="335" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">1. The Tale of Peter Rabbit</text>
 </svg>
