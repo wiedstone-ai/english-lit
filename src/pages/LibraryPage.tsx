@@ -25,22 +25,22 @@ const COVER_ACCENTS: Record<string, string> = {
 const LEVEL_DESCRIPTIONS: Record<string, { title: string; subtitle: string; toefl: string }> = {
   A1: {
     title: 'Level A1 — Beginner',
-    subtitle: 'Very short sentences (5–8 words), core daily vocabulary, with Indonesian translation.',
+    subtitle: 'Present Simple, simple sentences (5–9 words), no direct speech, basic can/can’t, with Indonesian translation.',
     toefl: 'Pre-TOEFL (< 20 iBT • < 337 ITP)',
   },
   A2: {
     title: 'Level A2 — Elementary',
-    subtitle: 'Short sentences, everyday vocabulary, and Indonesian translation per paragraph.',
+    subtitle: 'Simple Past & Future (will), direct speech ("..."), because/so/when, First Conditional, with Indonesian translation.',
     toefl: 'TOEFL iBT 32–41 • TOEFL ITP 380–459',
   },
   B1: {
     title: 'Level B1 — Intermediate',
-    subtitle: 'Lively dialogue and clear storytelling to expand conversational and narrative vocabulary.',
+    subtitle: 'Full dialogue & reported speech, Past Continuous & Perfect, relative clauses, Second Conditional & Passive Voice.',
     toefl: 'TOEFL iBT 42–71 • TOEFL ITP 460–542',
   },
   B2: {
     title: 'Level B2 — Upper-Intermediate',
-    subtitle: 'Varied sentence structures, idioms, emotional nuance, and analytical prose.',
+    subtitle: 'Layered reported speech & interior monologue, participial clauses, past deduction (must have), Third/Mixed Conditionals & literary style.',
     toefl: 'TOEFL iBT 72–94 • TOEFL ITP 543–626',
   },
 };

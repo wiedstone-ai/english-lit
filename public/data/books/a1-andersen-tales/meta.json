@@ -13,7 +13,7 @@
   "unabridgedType": null,
   "category": null,
   "canonSource": null,
-  "description": "Five complete Hans Christian Andersen fairy tales in clear A1 English with Indonesian translation.",
+  "description": "Five complete Hans Christian Andersen fairy tales in clear A1 English (Present Simple, no direct speech) with Indonesian translation.",
   "chapters": [
     {
       "id": "ch-1",
@@ -23,7 +23,7 @@
     {
       "id": "ch-2",
       "title": "2. The Princess and the Pea",
-      "wordCount": 81
+      "wordCount": 85
     },
     {
       "id": "ch-3",

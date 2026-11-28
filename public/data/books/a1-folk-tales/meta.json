@@ -13,7 +13,7 @@
   "unabridgedType": null,
   "category": null,
   "canonSource": null,
-  "description": "Six complete classic folk tales rewritten in very simple A1 English (5–8 words per sentence) with Indonesian translation.",
+  "description": "Six complete classic folk tales in simple A1 English (Present Simple, no direct speech) with Indonesian translation.",
   "chapters": [
     {
       "id": "ch-1",
@@ -23,22 +23,22 @@
     {
       "id": "ch-2",
       "title": "2. Little Red Riding Hood",
-      "wordCount": 75
+      "wordCount": 83
     },
     {
       "id": "ch-3",
       "title": "3. Goldilocks and the Three Bears",
-      "wordCount": 67
+      "wordCount": 68
     },
     {
       "id": "ch-4",
       "title": "4. The Gingerbread Man",
-      "wordCount": 74
+      "wordCount": 77
     },
     {
       "id": "ch-5",
       "title": "5. The Little Red Hen",
-      "wordCount": 83
+      "wordCount": 77
     },
     {
       "id": "ch-6",

@@ -1,1 +1,54 @@
-{"id": "call-of-the-wild", "title": "The Call of the Wild (Complete 7 Chapters)", "author": "Jack London", "cefr": "B2", "toeflIbt": "72 - 94", "toeflItp": "543 - 626", "estimatedPages": 115, "estimatedTime": "6 - 8 hours", "coverColor": "amber", "coverImage": "images/call-of-the-wild/cover.jpg", "isUnabridged": false, "unabridgedType": null, "category": null, "canonSource": null, "description": "All 7 chapters complete, adapted for B2 learners with vivid action and nature vocabulary.", "chapters": [{"id": "ch-1", "title": "I", "wordCount": 3797}, {"id": "ch-2", "title": "II", "wordCount": 3363}, {"id": "ch-3", "title": "III", "wordCount": 5251}, {"id": "ch-4", "title": "IV", "wordCount": 3291}, {"id": "ch-5", "title": "V", "wordCount": 5462}, {"id": "ch-6", "title": "VI", "wordCount": 4837}, {"id": "ch-7", "title": "VII", "wordCount": 6293}]}
+{
+  "id": "call-of-the-wild",
+  "title": "The Call of the Wild (Complete 7 Chapters)",
+  "author": "Jack London",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 115,
+  "estimatedTime": "6 - 8 hours",
+  "coverColor": "amber",
+  "coverImage": "images/call-of-the-wild/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "All 7 chapters complete, adapted for B2 learners with vivid action and nature vocabulary.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 3797
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 3363
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 5251
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 3291
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 5462
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 4837
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 6293
+    }
+  ]
+}

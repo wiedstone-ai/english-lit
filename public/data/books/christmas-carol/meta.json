@@ -1,1 +1,44 @@
-{"id": "christmas-carol", "title": "A Christmas Carol (Complete 5 Staves)", "author": "Charles Dickens", "cefr": "B1", "toeflIbt": "42 - 71", "toeflItp": "460 - 542", "estimatedPages": 100, "estimatedTime": "5 - 7 hours", "coverColor": "sky", "coverImage": "images/christmas-carol/cover.jpg", "isUnabridged": false, "unabridgedType": null, "category": null, "canonSource": null, "description": "All 5 staves complete, simplified from Victorian prose into smooth, accessible B1 English.", "chapters": [{"id": "ch-1", "title": "Stave I", "wordCount": 6582}, {"id": "ch-2", "title": "Stave II", "wordCount": 6238}, {"id": "ch-3", "title": "Stave III", "wordCount": 8411}, {"id": "ch-4", "title": "Stave IV", "wordCount": 5465}, {"id": "ch-5", "title": "Stave V", "wordCount": 2368}]}
+{
+  "id": "christmas-carol",
+  "title": "A Christmas Carol (Complete 5 Staves)",
+  "author": "Charles Dickens",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 100,
+  "estimatedTime": "5 - 7 hours",
+  "coverColor": "sky",
+  "coverImage": "images/christmas-carol/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "All 5 staves complete, simplified from Victorian prose into smooth, accessible B1 English.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Stave I",
+      "wordCount": 6582
+    },
+    {
+      "id": "ch-2",
+      "title": "Stave II",
+      "wordCount": 6238
+    },
+    {
+      "id": "ch-3",
+      "title": "Stave III",
+      "wordCount": 8411
+    },
+    {
+      "id": "ch-4",
+      "title": "Stave IV",
+      "wordCount": 5465
+    },
+    {
+      "id": "ch-5",
+      "title": "Stave V",
+      "wordCount": 2368
+    }
+  ]
+}

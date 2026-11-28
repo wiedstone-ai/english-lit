@@ -70,7 +70,7 @@ export function generateChapterQuiz(
       .map((s) => s.trim())
       .filter((s) => {
         const wc = s.split(/\s+/).length;
-        return wc >= 10 && wc <= 30;
+        return wc >= 5 && wc <= 35;
       });
     candidateSentences.push(...sents);
   }

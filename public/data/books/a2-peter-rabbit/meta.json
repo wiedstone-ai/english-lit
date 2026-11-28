@@ -5,35 +5,35 @@
   "cefr": "A2",
   "toeflIbt": "32 - 41",
   "toeflItp": "380 - 459",
-  "estimatedPages": 40,
-  "estimatedTime": "1.5 - 2 hours",
+  "estimatedPages": 50,
+  "estimatedTime": "2 - 2.5 hours",
   "coverColor": "emerald",
   "coverImage": "images/a2-peter-rabbit/cover.jpg",
   "isUnabridged": false,
   "unabridgedType": null,
   "category": null,
   "canonSource": null,
-  "description": "Four complete classic stories by Beatrix Potter in clear A2 English with Indonesian translation per paragraph.",
+  "description": "Four complete classic stories by Beatrix Potter in lively A2 English with direct speech and Indonesian translation per paragraph.",
   "chapters": [
     {
       "id": "ch-1",
       "title": "1. The Tale of Peter Rabbit",
-      "wordCount": 107
+      "wordCount": 227
     },
     {
       "id": "ch-2",
       "title": "2. The Tale of Benjamin Bunny",
-      "wordCount": 89
+      "wordCount": 207
     },
     {
       "id": "ch-3",
       "title": "3. The Tale of Jemima Puddle-Duck",
-      "wordCount": 96
+      "wordCount": 215
     },
     {
       "id": "ch-4",
       "title": "4. The Tale of Mrs. Tiggy-Winkle",
-      "wordCount": 96
+      "wordCount": 197
     }
   ]
 }
