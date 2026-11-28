@@ -561,21 +561,27 @@ def main():
         book_out_dir = BOOKS_DIR / book["id"]
         book_out_dir.mkdir(parents=True, exist_ok=True)
 
-        # Attach A1/A2 cartoon covers and per-chapter cartoon SVG illustrations automatically
+        # Attach A1/A2 covers and per-chapter classic storybook illustrations automatically
         if book["id"] in ("a1-folk-tales", "a1-andersen-tales", "aesop-fables", "a2-peter-rabbit"):
             jpg_cover = ROOT / "public" / "images" / book["id"] / "cover.jpg"
-            svg_cover = ROOT / "public" / "images" / book["id"] / "ch-1.svg"
             if jpg_cover.exists():
                 book["coverImage"] = f"images/{book['id']}/cover.jpg"
-            elif svg_cover.exists():
-                book["coverImage"] = f"images/{book['id']}/ch-1.svg"
+            else:
+                for ext in ("jpg", "png", "svg"):
+                    ch1_img = ROOT / "public" / "images" / book["id"] / f"ch-1.{ext}"
+                    if ch1_img.exists():
+                        book["coverImage"] = f"images/{book['id']}/ch-1.{ext}"
+                        break
             for ch in book["chapters"]:
-                ch_svg = ROOT / "public" / "images" / book["id"] / f"{ch['id']}.svg"
-                if ch_svg.exists() and not ch.get("illustration"):
-                    ch["illustration"] = {
-                        "src": f"images/{book['id']}/{ch['id']}.svg",
-                        "caption": f"Cartoon Illustration — {ch['title']}",
-                    }
+                if not ch.get("illustration"):
+                    for ext in ("jpg", "png", "svg"):
+                        ch_img = ROOT / "public" / "images" / book["id"] / f"{ch['id']}.{ext}"
+                        if ch_img.exists():
+                            ch["illustration"] = {
+                                "src": f"images/{book['id']}/{ch['id']}.{ext}",
+                                "caption": f"Classic Storybook Illustration — {ch['title']}",
+                            }
+                            break
 
         chapter_summaries = []
         unique_lemmas = set()
