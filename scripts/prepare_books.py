@@ -561,17 +561,25 @@ def main():
         book_out_dir = BOOKS_DIR / book["id"]
         book_out_dir.mkdir(parents=True, exist_ok=True)
 
-        # Attach A1/A2 covers and per-chapter classic storybook illustrations automatically
-        if book["id"] in ("a1-folk-tales", "a1-andersen-tales", "aesop-fables", "a2-peter-rabbit"):
-            jpg_cover = ROOT / "public" / "images" / book["id"] / "cover.jpg"
-            if jpg_cover.exists():
-                book["coverImage"] = f"images/{book['id']}/cover.jpg"
+        # Attach A1/A2/B1/B2 covers and per-chapter classic illustrations automatically
+        if book["id"] in (
+            "a1-folk-tales", "a1-andersen-tales", "aesop-fables", "a2-peter-rabbit",
+            "alice-wonderland", "christmas-carol", "wizard-of-oz",
+            "jekyll-hyde", "call-of-the-wild", "o-henry-stories", "telltale-heart",
+        ):
+            for ext in ("jpg", "png", "svg"):
+                cov_img = ROOT / "public" / "images" / book["id"] / f"cover.{ext}"
+                if cov_img.exists():
+                    book["coverImage"] = f"images/{book['id']}/cover.{ext}"
+                    break
             else:
                 for ext in ("jpg", "png", "svg"):
                     ch1_img = ROOT / "public" / "images" / book["id"] / f"ch-1.{ext}"
                     if ch1_img.exists():
                         book["coverImage"] = f"images/{book['id']}/ch-1.{ext}"
                         break
+            is_a1_a2 = book["id"] in ("a1-folk-tales", "a1-andersen-tales", "aesop-fables", "a2-peter-rabbit")
+            cap_prefix = "Classic Storybook Illustration" if is_a1_a2 else "Classic Book Illustration"
             for ch in book["chapters"]:
                 if not ch.get("illustration"):
                     for ext in ("jpg", "png", "svg"):
@@ -579,7 +587,7 @@ def main():
                         if ch_img.exists():
                             ch["illustration"] = {
                                 "src": f"images/{book['id']}/{ch['id']}.{ext}",
-                                "caption": f"Classic Storybook Illustration — {ch['title']}",
+                                "caption": f"{cap_prefix} — {ch['title']}",
                             }
                             break
 
