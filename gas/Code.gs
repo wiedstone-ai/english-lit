@@ -21,6 +21,8 @@ var MEMBER_HEADERS = [
   'City',
   'Country',
   'Total XP',
+  'XP A1',
+  'Rank A1',
   'XP A2',
   'Rank A2',
   'XP B1',
@@ -87,21 +89,23 @@ function rowToMember(row) {
     country: row[7],
     totalXp: Number(row[8]) || 0,
     xpByLevel: {
-      A2: Number(row[9]) || 0,
-      B1: Number(row[11]) || 0,
-      B2: Number(row[13]) || 0,
-      Unabridged: Number(row[15]) || 0
+      A1: Number(row[9]) || 0,
+      A2: Number(row[11]) || 0,
+      B1: Number(row[13]) || 0,
+      B2: Number(row[15]) || 0,
+      Unabridged: Number(row[17]) || 0
     },
     ranksByLevel: {
-      A2: row[10] || 'Novice Reader',
-      B1: row[12] || 'Apprentice',
-      B2: row[14] || 'Analyst',
-      Unabridged: row[16] || 'Initiate'
+      A1: row[10] || 'First Steps',
+      A2: row[12] || 'Novice Reader',
+      B1: row[14] || 'Apprentice',
+      B2: row[16] || 'Analyst',
+      Unabridged: row[18] || 'Initiate'
     },
-    completedBooks: safeParseJson(row[17], []),
-    completedChapters: safeParseJson(row[18], []),
-    difficultVocab: safeParseJson(row[19], []),
-    masteredVocab: safeParseJson(row[20], [])
+    completedBooks: safeParseJson(row[19], []),
+    completedChapters: safeParseJson(row[20], []),
+    difficultVocab: safeParseJson(row[21], []),
+    masteredVocab: safeParseJson(row[22], [])
   };
 }
 
@@ -134,10 +138,11 @@ function doGet(e) {
             country: r[7],
             totalXp: Number(r[8]) || 0,
             ranksByLevel: {
-              A2: r[10] || 'Novice Reader',
-              B1: r[12] || 'Apprentice',
-              B2: r[14] || 'Analyst',
-              Unabridged: r[16] || 'Initiate'
+              A1: r[10] || 'First Steps',
+              A2: r[12] || 'Novice Reader',
+              B1: r[14] || 'Apprentice',
+              B2: r[16] || 'Analyst',
+              Unabridged: r[18] || 'Initiate'
             }
           });
         }
@@ -185,6 +190,8 @@ function doPost(e) {
         body.city || '',
         body.country || '',
         0,
+        0,
+        'First Steps',
         0,
         'Novice Reader',
         0,
@@ -266,8 +273,10 @@ function doPost(e) {
       var ranks = body.ranksByLevel || {};
       var now = new Date().toISOString();
 
-      sheet.getRange(rowIdx, 9, 1, 15).setValues([[
+      sheet.getRange(rowIdx, 9, 1, 17).setValues([[
         Number(body.totalXp) || 0,
+        Number(xp.A1) || 0,
+        ranks.A1 || 'First Steps',
         Number(xp.A2) || 0,
         ranks.A2 || 'Novice Reader',
         Number(xp.B1) || 0,
@@ -280,7 +289,7 @@ function doPost(e) {
         JSON.stringify(body.completedChapters || []),
         JSON.stringify(body.difficultVocab || []),
         JSON.stringify(body.masteredVocab || []),
-        sheet.getRange(rowIdx, 22).getValue() || now,
+        sheet.getRange(rowIdx, 24).getValue() || now,
         now
       ]]);
 

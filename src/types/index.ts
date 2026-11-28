@@ -24,6 +24,7 @@ export interface ChapterData {
   illustration?: ChapterIllustration;
   uniqueLemmas: string[];
   paragraphs: Array<string | ParagraphData>;
+  translationsId?: string[];
 }
 
 export interface ChapterSummary {
@@ -98,7 +99,7 @@ export interface ReadingProgress {
   updatedAt: number;
 }
 
-export type LevelTrack = 'A2' | 'B1' | 'B2' | 'Unabridged';
+export type LevelTrack = 'A1' | 'A2' | 'B1' | 'B2' | 'Unabridged';
 
 export interface MemberProfile {
   email: string;

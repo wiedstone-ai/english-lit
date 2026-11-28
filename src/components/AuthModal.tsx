@@ -93,7 +93,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ open, initialMode, onClose
     }
   };
 
-  const tracks: LevelTrack[] = ['A2', 'B1', 'B2', 'Unabridged'];
+  const tracks: LevelTrack[] = ['A1', 'A2', 'B1', 'B2', 'Unabridged'];
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4 backdrop-blur-xs">

@@ -10,6 +10,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, 'index.html'),
+        levelA1: resolve(__dirname, 'level-a1.html'),
         levelA2: resolve(__dirname, 'level-a2.html'),
         levelB1: resolve(__dirname, 'level-b1.html'),
         levelB2: resolve(__dirname, 'level-b2.html'),

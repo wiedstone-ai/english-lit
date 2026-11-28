@@ -1,0 +1,49 @@
+{
+  "id": "a1-folk-tales",
+  "title": "Simple Classic Folk Tales (Complete 6 Tales)",
+  "author": "Traditional / Brothers Grimm",
+  "cefr": "A1",
+  "toeflIbt": "< 20",
+  "toeflItp": "< 337",
+  "estimatedPages": 30,
+  "estimatedTime": "1 - 1.5 hours",
+  "coverColor": "emerald",
+  "coverImage": null,
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Six complete classic folk tales rewritten in very simple A1 English (5–8 words per sentence) with Indonesian translation.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. The Three Little Pigs",
+      "wordCount": 88
+    },
+    {
+      "id": "ch-2",
+      "title": "2. Little Red Riding Hood",
+      "wordCount": 75
+    },
+    {
+      "id": "ch-3",
+      "title": "3. Goldilocks and the Three Bears",
+      "wordCount": 67
+    },
+    {
+      "id": "ch-4",
+      "title": "4. The Gingerbread Man",
+      "wordCount": 74
+    },
+    {
+      "id": "ch-5",
+      "title": "5. The Little Red Hen",
+      "wordCount": 83
+    },
+    {
+      "id": "ch-6",
+      "title": "6. Jack and the Beanstalk",
+      "wordCount": 82
+    }
+  ]
+}

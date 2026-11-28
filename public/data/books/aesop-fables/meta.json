@@ -1,39 +1,119 @@
 {
   "id": "aesop-fables",
-  "title": "Aesop's Fables (Pilihan)",
+  "title": "Aesop's Fables (Complete 20 Fables)",
   "author": "Aesop",
   "cefr": "A2",
   "toeflIbt": "32 - 41",
   "toeflItp": "380 - 459",
   "estimatedPages": 45,
-  "estimatedTime": "2 - 3 jam",
+  "estimatedTime": "2 - 3 hours",
   "coverColor": "emerald",
   "coverImage": null,
   "isUnabridged": false,
   "unabridgedType": null,
   "category": null,
   "canonSource": null,
-  "description": "Fabel klasik pendek dengan struktur kalimat sederhana dan pesan moral yang jelas. Ideal untuk membangun kepercayaan diri membaca.",
+  "description": "Twenty complete Aesop's fables rewritten in clear A2 English with Indonesian translation per paragraph.",
   "chapters": [
     {
       "id": "ch-1",
-      "title": "The Tortoise and the Hare",
-      "wordCount": 195
+      "title": "1. The Tortoise and the Hare",
+      "wordCount": 65
     },
     {
       "id": "ch-2",
-      "title": "The Fox and the Grapes",
-      "wordCount": 156
+      "title": "2. The Fox and the Grapes",
+      "wordCount": 53
     },
     {
       "id": "ch-3",
-      "title": "The Boy Who Cried Wolf",
-      "wordCount": 192
+      "title": "3. The Boy Who Cried Wolf",
+      "wordCount": 62
     },
     {
       "id": "ch-4",
-      "title": "The Lion and the Mouse",
-      "wordCount": 188
+      "title": "4. The Lion and the Mouse",
+      "wordCount": 60
+    },
+    {
+      "id": "ch-5",
+      "title": "5. The Ant and the Grasshopper",
+      "wordCount": 51
+    },
+    {
+      "id": "ch-6",
+      "title": "6. The Crow and the Pitcher",
+      "wordCount": 49
+    },
+    {
+      "id": "ch-7",
+      "title": "7. The Dog and His Shadow",
+      "wordCount": 59
+    },
+    {
+      "id": "ch-8",
+      "title": "8. The Town Mouse and the Country Mouse",
+      "wordCount": 58
+    },
+    {
+      "id": "ch-9",
+      "title": "9. The Goose with the Golden Eggs",
+      "wordCount": 54
+    },
+    {
+      "id": "ch-10",
+      "title": "10. The Wind and the Sun",
+      "wordCount": 59
+    },
+    {
+      "id": "ch-11",
+      "title": "11. Belling the Cat",
+      "wordCount": 54
+    },
+    {
+      "id": "ch-12",
+      "title": "12. The Fox and the Crow",
+      "wordCount": 56
+    },
+    {
+      "id": "ch-13",
+      "title": "13. The Milkmaid and Her Pail",
+      "wordCount": 58
+    },
+    {
+      "id": "ch-14",
+      "title": "14. The Bundle of Sticks",
+      "wordCount": 58
+    },
+    {
+      "id": "ch-15",
+      "title": "15. The Wolf in Sheep's Clothing",
+      "wordCount": 59
+    },
+    {
+      "id": "ch-16",
+      "title": "16. The Fox and the Stork",
+      "wordCount": 64
+    },
+    {
+      "id": "ch-17",
+      "title": "17. The Frogs Who Wanted a King",
+      "wordCount": 57
+    },
+    {
+      "id": "ch-18",
+      "title": "18. The Bear and the Two Travelers",
+      "wordCount": 61
+    },
+    {
+      "id": "ch-19",
+      "title": "19. The Peacock and Juno",
+      "wordCount": 50
+    },
+    {
+      "id": "ch-20",
+      "title": "20. The Donkey in the Lion's Skin",
+      "wordCount": 56
     }
   ]
 }

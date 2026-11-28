@@ -1,6 +1,6 @@
 {
   "id": "jekyll-hyde",
-  "title": "Dr. Jekyll and Mr. Hyde",
+  "title": "Dr. Jekyll and Mr. Hyde (Complete 10 Chapters)",
   "author": "Robert Louis Stevenson",
   "cefr": "B2",
   "toeflIbt": "72 - 94",
@@ -13,17 +13,57 @@
   "unabridgedType": null,
   "category": null,
   "canonSource": null,
-  "description": "A classic psychological thriller with analytical, formal prose—ideal for building B2 vocabulary and TOEFL reading readiness.",
+  "description": "All 10 chapters complete, preserving the psychological mystery in clear B2 analytical prose.",
   "chapters": [
     {
       "id": "ch-1",
-      "title": "Chapter I: Story of the Door (Excerpt)",
-      "wordCount": 228
+      "title": "Story of the Door",
+      "wordCount": 2437
     },
     {
       "id": "ch-2",
-      "title": "Chapter II: Search for Mr. Hyde (Excerpt)",
-      "wordCount": 263
+      "title": "Search for Mr. Hyde",
+      "wordCount": 2974
+    },
+    {
+      "id": "ch-3",
+      "title": "Dr. Jekyll Was Quite at Ease",
+      "wordCount": 810
+    },
+    {
+      "id": "ch-4",
+      "title": "The Carew Murder Case",
+      "wordCount": 1686
+    },
+    {
+      "id": "ch-5",
+      "title": "Incident of the Letter",
+      "wordCount": 1652
+    },
+    {
+      "id": "ch-6",
+      "title": "Remarkable Incident of Dr. Lanyon",
+      "wordCount": 1504
+    },
+    {
+      "id": "ch-7",
+      "title": "Incident at the Window",
+      "wordCount": 555
+    },
+    {
+      "id": "ch-8",
+      "title": "The Last Night",
+      "wordCount": 4448
+    },
+    {
+      "id": "ch-9",
+      "title": "Dr. Lanyon’s Narrative",
+      "wordCount": 2821
+    },
+    {
+      "id": "ch-10",
+      "title": "Henry Jekyll’s Full Statement of the Case",
+      "wordCount": 6962
     }
   ]
 }

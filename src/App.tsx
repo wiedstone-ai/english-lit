@@ -11,6 +11,7 @@ import { AdminPage } from './pages/AdminPage';
 
 export type PageKind =
   | 'home'
+  | 'level-a1'
   | 'level-a2'
   | 'level-b1'
   | 'level-b2'
@@ -30,6 +31,7 @@ export const App: React.FC<{ page: PageKind }> = ({ page }) => {
         <div className="min-h-screen bg-slate-50 text-slate-900">
           <Navbar currentPage={page} />
           {page === 'home' && <LibraryPage mode="home" />}
+          {page === 'level-a1' && <LibraryPage mode="level" level="A1" />}
           {page === 'level-a2' && <LibraryPage mode="level" level="A2" />}
           {page === 'level-b1' && <LibraryPage mode="level" level="B1" />}
           {page === 'level-b2' && <LibraryPage mode="level" level="B2" />}

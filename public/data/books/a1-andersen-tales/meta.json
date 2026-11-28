@@ -1,0 +1,44 @@
+{
+  "id": "a1-andersen-tales",
+  "title": "The Ugly Duckling & Simple Tales (Complete 5 Tales)",
+  "author": "Hans Christian Andersen",
+  "cefr": "A1",
+  "toeflIbt": "< 20",
+  "toeflItp": "< 337",
+  "estimatedPages": 35,
+  "estimatedTime": "1.5 hours",
+  "coverColor": "emerald",
+  "coverImage": null,
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Five complete Hans Christian Andersen fairy tales in clear A1 English with Indonesian translation.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. The Ugly Duckling",
+      "wordCount": 77
+    },
+    {
+      "id": "ch-2",
+      "title": "2. The Princess and the Pea",
+      "wordCount": 81
+    },
+    {
+      "id": "ch-3",
+      "title": "3. The Emperor's New Clothes",
+      "wordCount": 80
+    },
+    {
+      "id": "ch-4",
+      "title": "4. Thumbelina",
+      "wordCount": 72
+    },
+    {
+      "id": "ch-5",
+      "title": "5. The Steadfast Tin Soldier",
+      "wordCount": 84
+    }
+  ]
+}

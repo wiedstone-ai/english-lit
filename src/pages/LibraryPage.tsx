@@ -4,6 +4,7 @@ import { BookMeta } from '../types';
 import { useVocab } from '../store/vocabStore';
 
 const BADGE_STYLES: Record<string, string> = {
+  A1: 'bg-teal-100 text-teal-800 border-teal-200',
   A2: 'bg-emerald-100 text-emerald-800 border-emerald-200',
   B1: 'bg-sky-100 text-sky-800 border-sky-200',
   B2: 'bg-amber-100 text-amber-800 border-amber-200',
@@ -22,9 +23,14 @@ const COVER_ACCENTS: Record<string, string> = {
 };
 
 const LEVEL_DESCRIPTIONS: Record<string, { title: string; subtitle: string; toefl: string }> = {
+  A1: {
+    title: 'Level A1 — Beginner',
+    subtitle: 'Very short sentences (5–8 words), core daily vocabulary, with Indonesian translation.',
+    toefl: 'Pre-TOEFL (< 20 iBT • < 337 ITP)',
+  },
   A2: {
     title: 'Level A2 — Elementary',
-    subtitle: 'Kalimat pendek, kosakata dasar sehari-hari, cocok untuk membangun kebiasaan membaca.',
+    subtitle: 'Short sentences, everyday vocabulary, and Indonesian translation per paragraph.',
     toefl: 'TOEFL iBT 32–41 • TOEFL ITP 380–459',
   },
   B1: {
@@ -41,7 +47,7 @@ const LEVEL_DESCRIPTIONS: Record<string, { title: string; subtitle: string; toef
 
 interface LibraryPageProps {
   mode: 'home' | 'level' | 'unabridged' | 'unabridged-fiction' | 'unabridged-nonfiction';
-  level?: 'A2' | 'B1' | 'B2';
+  level?: 'A1' | 'A2' | 'B1' | 'B2';
 }
 
 export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
@@ -217,6 +223,15 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
   if (mode === 'home') {
     const levelCards = [
       {
+        code: 'A1',
+        href: `${base}level-a1.html`,
+        accent: 'border-teal-200 bg-teal-50/60 hover:border-teal-400',
+        badge: 'bg-teal-600 text-white',
+        count: books.filter((b) => !b.isUnabridged && b.cefr === 'A1').length,
+        desc: LEVEL_DESCRIPTIONS.A1.subtitle,
+        toefl: LEVEL_DESCRIPTIONS.A1.toefl,
+      },
+      {
         code: 'A2',
         href: `${base}level-a2.html`,
         accent: 'border-emerald-200 bg-emerald-50/60 hover:border-emerald-400',
@@ -276,7 +291,7 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
         </section>
 
         <h2 className="text-lg font-bold text-slate-900 mb-4">Choose a Reading Level</h2>
-        <div className="grid gap-4 sm:grid-cols-3 mb-8">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-8">
           {levelCards.map((card) => (
             <a
               key={card.code}

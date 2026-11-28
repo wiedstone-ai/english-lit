@@ -20,6 +20,7 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
 
   const levelLinks: Array<{ page: PageKind; href: string; label: string; isUnabridged?: boolean }> = [
     { page: 'home', href: `${base}index.html`, label: 'Home' },
+    { page: 'level-a1', href: `${base}level-a1.html`, label: 'A1' },
     { page: 'level-a2', href: `${base}level-a2.html`, label: 'A2' },
     { page: 'level-b1', href: `${base}level-b1.html`, label: 'B1' },
     { page: 'level-b2', href: `${base}level-b2.html`, label: 'B2' },

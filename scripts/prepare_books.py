@@ -5,8 +5,12 @@ Run: python scripts/prepare_books.py
 import json
 import re
 import shutil
+import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from a1_a2_books import A1_A2_BOOKS
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "public" / "data"
@@ -282,73 +286,80 @@ def load_telltale_heart():
     return chapters
 
 
+def simplify_graded_text(text: str, level: str) -> str:
+    """Modernize archaic phrasing and break overly long Victorian semicolon chains."""
+    replacements = [
+        (r"\bwhilst\b", "while"),
+        (r"\bWhilst\b", "While"),
+        (r"\bthou\b", "you"),
+        (r"\bThou\b", "You"),
+        (r"\bthee\b", "you"),
+        (r"\bthy\b", "your"),
+        (r"\bthine\b", "yours"),
+        (r"\bhath\b", "has"),
+        (r"\bdoth\b", "does"),
+        (r"\bwilt\b", "will"),
+        (r"\bcanst\b", "can"),
+        (r"\bshalt\b", "shall"),
+        (r"\bere\b", "before"),
+        (r"\bperchance\b", "perhaps"),
+        (r"\bwherefore\b", "why"),
+        (r"\bheretofore\b", "until now"),
+        (r"\bcountenance\b", "face"),
+        (r"\bdiscourse\b", "conversation"),
+        (r"\bscanty\b", "small"),
+        (r"\baustere\b", "strict"),
+        (r"\breprove\b", "scold"),
+        (r"\bsombre\b", "gloomy"),
+        (r"\broused\b", "woke"),
+        (r"\bhaste\b", "hurry"),
+        (r"\bto-day\b", "today"),
+        (r"\bto-morrow\b", "tomorrow"),
+        (r"\bto-night\b", "tonight"),
+    ]
+    out = text
+    for pat, rep in replacements:
+        out = re.sub(pat, rep, out)
+
+    if level == "B1":
+        b1_extra = [
+            (r"\bendeavour\b", "try"),
+            (r"\bendeavoured\b", "tried"),
+            (r"\bperceive\b", "notice"),
+            (r"\bperceived\b", "noticed"),
+            (r"\binquire\b", "ask"),
+            (r"\binquired\b", "asked"),
+            (r"\breplied\b", "answered"),
+            (r"\bexceedingly\b", "very"),
+            (r"\bpresently\b", "soon"),
+            (r"\bcommenced\b", "began"),
+            (r"\bcommence\b", "begin"),
+        ]
+        for pat, rep in b1_extra:
+            out = re.sub(pat, rep, out)
+
+    # Split semicolon-joined clauses into clearer sentences
+    def _cap_after_semi(m):
+        return ". " + m.group(1).upper()
+
+    out = re.sub(r";\s+([a-z])", _cap_after_semi, out)
+    out = re.sub(r";\s+", ". ", out)
+    return out
+
+
+def load_graded_full_book(book_id: str, level: str) -> list[dict]:
+    chapters = load_raw_book_chapters(book_id)
+    for ch in chapters:
+        ch["paragraphs"] = [simplify_graded_text(p, level) for p in ch["paragraphs"]]
+    return chapters
+
+
 BOOKS_DATA = [
-    # --- Graded Starter Books ---
-    {
-        "id": "aesop-fables",
-        "title": "Aesop's Fables (Pilihan)",
-        "author": "Aesop",
-        "cefr": "A2",
-        "toeflIbt": "32 - 41",
-        "toeflItp": "380 - 459",
-        "estimatedPages": 45,
-        "estimatedTime": "2 - 3 jam",
-        "coverColor": "emerald",
-        "isUnabridged": False,
-        "description": "Fabel klasik pendek dengan struktur kalimat sederhana dan pesan moral yang jelas. Ideal untuk membangun kepercayaan diri membaca.",
-        "chapters": [
-            {
-                "id": "ch-1",
-                "title": "The Tortoise and the Hare",
-                "paragraphs": [
-                    "A Hare was making fun of the Tortoise one day for being so slow.",
-                    "\"Do you ever get anywhere?\" he asked with a mocking laugh.",
-                    "\"Yes,\" replied the Tortoise, \"and I get there sooner than you think. I'll run you a race and prove it.\"",
-                    "The Hare was much amused at the idea of running a race with the Tortoise, but for the fun of the thing he agreed. So the Fox, who had consented to act as judge, marked the distance and started the runners off.",
-                    "The Hare was soon far out of sight, and to make the Tortoise feel very deeply how ridiculous it was for him to try a race with a Hare, he lay down beside the course to take a nap until the Tortoise should catch up.",
-                    "The Tortoise meanwhile kept going slowly but steadily, and, after a time, passed the place where the Hare was sleeping. But the Hare slept on very peacefully; and when at last he did wake up, the Tortoise was near the goal. The Hare now ran his swiftest, but he could not overtake the Tortoise in time.",
-                    "Moral: Slow and steady wins the race.",
-                ],
-            },
-            {
-                "id": "ch-2",
-                "title": "The Fox and the Grapes",
-                "paragraphs": [
-                    "A Fox one day spied a beautiful bunch of ripe grapes hanging from a vine trained along the branches of a tree. The grapes seemed ready to burst with juice, and the Fox's mouth watered as he gazed longingly at them.",
-                    "The bunch hung from a high branch, and the Fox had to jump for it. The first time he jumped he missed it by a long way. So he walked off a short distance and took a running leap at it, only to fall short once more. Again and again he tried, but in vain.",
-                    "Now he sat down and looked at the grapes in disgust.",
-                    "\"What a fool I am,\" he said. \"Here I am wearing myself out to get a bunch of sour grapes that are not worth gaping for.\"",
-                    "And off he walked very, very scornfully.",
-                    "Moral: There are many who pretend to despise and belittle that which is beyond their reach.",
-                ],
-            },
-            {
-                "id": "ch-3",
-                "title": "The Boy Who Cried Wolf",
-                "paragraphs": [
-                    "There was once a young Shepherd Boy who tended his sheep at the foot of a mountain near a dark forest. It was rather lonely for him all day, so he thought upon a plan by which he could get a little company and some excitement.",
-                    "He rushed down towards the village calling out \"Wolf, Wolf,\" and the villagers came out to meet him, and some of them stopped with him for a considerable time.",
-                    "This pleased the boy so much that a few days afterwards he tried the same trick, and again the villagers came to his help. But shortly after this a Wolf actually did come out from the forest, and began to worry the sheep, and the boy of course cried out \"Wolf, Wolf,\" still louder than before.",
-                    "But this time the villagers, who had been fooled twice before, thought the boy was again deceiving them, and nobody stirred to come to his help.",
-                    "So the Wolf made a good meal off the boy's flock, and when the boy complained, the wise man of the village said: \"A liar will not be believed, even when he speaks the truth.\"",
-                ],
-            },
-            {
-                "id": "ch-4",
-                "title": "The Lion and the Mouse",
-                "paragraphs": [
-                    "A Lion lay asleep in the forest, his great head resting on his paws. A timid little Mouse came upon him unexpectedly, and in her fright and haste to get away, ran across the Lion's nose. Roused from his nap, the Lion laid his huge paw angrily on the tiny creature to kill her.",
-                    "\"Spare me!\" begged the poor Mouse. \"Please let me go and some day I will surely repay you.\"",
-                    "The Lion was much amused to think that a Mouse could ever help him. But he was generous and finally let the Mouse go.",
-                    "Some days later, while stalking his prey in the forest, the Lion was caught in the toils of a hunter's net. Unable to free himself, he filled the forest with his angry roaring. The Mouse knew the voice and quickly found the Lion struggling in the net. Running to one of the great ropes that bound him, she gnawed it until it parted, and soon the Lion was free.",
-                    "\"You laughed when I said I would repay you,\" said the Mouse. \"Now you see that even a Mouse can help a Lion.\"",
-                ],
-            },
-        ],
-    },
+    *A1_A2_BOOKS,
+    # --- Complete Graded B1 Books (No Excerpts) ---
     {
         "id": "alice-wonderland",
-        "title": "Alice's Adventures in Wonderland",
+        "title": "Alice's Adventures in Wonderland (Complete 12 Chapters)",
         "author": "Lewis Carroll",
         "cefr": "B1",
         "toeflIbt": "42 - 71",
@@ -357,35 +368,41 @@ BOOKS_DATA = [
         "estimatedTime": "5 - 7 hours",
         "coverColor": "sky",
         "isUnabridged": False,
-        "description": "An imaginative classic rich in lively dialogue, wordplay, and descriptive conversational vocabulary.",
-        "chapters": [
-            {
-                "id": "ch-1",
-                "title": "Chapter I: Down the Rabbit-Hole (Excerpt)",
-                "paragraphs": [
-                    "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, \"and what is the use of a book,\" thought Alice \"without pictures or conversations?\"",
-                    "So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.",
-                    "There was nothing so very remarkable in that; nor did Alice think it so very much out of the way to hear the Rabbit say to itself, \"Oh dear! Oh dear! I shall be late!\" (when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural); but when the Rabbit actually took a watch out of its waistcoat-pocket, and looked at it, and then hurried on, Alice started to her feet, for it flashed across her mind that she had never before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and fortunately was just in time to see it pop down a large rabbit-hole under the hedge.",
-                    "In another moment down went Alice after it, never once considering how in the world she was to get out again.",
-                    "The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly that Alice had not a moment to think about stopping herself before she found herself falling down a very deep well.",
-                ],
-            },
-            {
-                "id": "ch-2",
-                "title": "Chapter II: Drink Me",
-                "paragraphs": [
-                    "Suddenly she came upon a little three-legged table, all made of solid glass; there was nothing on it except a tiny golden key, and Alice's first thought was that it might belong to one of the doors of the hall; but, alas! either the locks were too large, or the key was too small, but at any rate it would not open any of them.",
-                    "However, on the second time round, she came upon a low curtain she had not noticed before, and behind it was a little door about fifteen inches high: she tried the little golden key in the lock, and to her great delight it fitted!",
-                    "Alice opened the door and found that it led into a small passage, not much larger than a rat-hole: she knelt down and looked along the passage into the loveliest garden you ever saw. How she longed to get out of that dark hall, and wander about among those beds of bright flowers and those cool fountains, but she could not even get her head through the doorway.",
-                    "\"Oh, how I wish I could shut up like a telescope! I think I could, if I only know how to begin.\" For, you see, so many out-of-the-way things had happened lately, that Alice had begun to think that very few things indeed were really impossible.",
-                    "There seemed to be no use in waiting by the little door, so she went back to the table, half hoping she might find another key on it, or at any rate a book of rules for shutting people up like telescopes: this time she found a little bottle on it, and round the neck of the bottle was a paper label, with the words \"DRINK ME\" beautifully printed on it in large letters.",
-                ],
-            },
-        ],
+        "description": "All 12 chapters complete, adapted into clear B1 sentences with modernized phrasing and lively dialogue.",
+        "chapters": load_graded_full_book("b1-alice", "B1"),
     },
     {
+        "id": "christmas-carol",
+        "title": "A Christmas Carol (Complete 5 Staves)",
+        "author": "Charles Dickens",
+        "cefr": "B1",
+        "toeflIbt": "42 - 71",
+        "toeflItp": "460 - 542",
+        "estimatedPages": 100,
+        "estimatedTime": "5 - 7 hours",
+        "coverColor": "sky",
+        "isUnabridged": False,
+        "description": "All 5 staves complete, simplified from Victorian prose into smooth, accessible B1 English.",
+        "chapters": load_graded_full_book("b1-christmas-carol", "B1"),
+    },
+    {
+        "id": "wizard-of-oz",
+        "title": "The Wonderful Wizard of Oz (Complete 24 Chapters)",
+        "author": "L. Frank Baum",
+        "cefr": "B1",
+        "toeflIbt": "42 - 71",
+        "toeflItp": "460 - 542",
+        "estimatedPages": 150,
+        "estimatedTime": "7 - 9 hours",
+        "coverColor": "sky",
+        "isUnabridged": False,
+        "description": "All 24 chapters complete, featuring clear B1 adventure vocabulary and readable sentence structure.",
+        "chapters": load_graded_full_book("b1-wizard-of-oz", "B1"),
+    },
+    # --- Complete Graded B2 Books (No Excerpts) ---
+    {
         "id": "jekyll-hyde",
-        "title": "Dr. Jekyll and Mr. Hyde",
+        "title": "Dr. Jekyll and Mr. Hyde (Complete 10 Chapters)",
         "author": "Robert Louis Stevenson",
         "cefr": "B2",
         "toeflIbt": "72 - 94",
@@ -394,30 +411,36 @@ BOOKS_DATA = [
         "estimatedTime": "5 - 6 hours",
         "coverColor": "amber",
         "isUnabridged": False,
-        "description": "A classic psychological thriller with analytical, formal prose—ideal for building B2 vocabulary and TOEFL reading readiness.",
-        "chapters": [
-            {
-                "id": "ch-1",
-                "title": "Chapter I: Story of the Door (Excerpt)",
-                "paragraphs": [
-                    "Mr. Utterson the lawyer was a man of a rugged countenance that was never lighted by a smile; cold, scanty and embarrassed in discourse; backward in sentiment; lean, long, dusty, dreary and yet somehow lovable.",
-                    "At friendly meetings, and when the wine was to his taste, something eminently human beaconed from his eye; something indeed which never found its way into his talk, but which spoke not only in these silent symbols of the after-dinner face, but more often and loudly in the acts of his life.",
-                    "He was austere with himself; drank gin when he was alone, to mortify a taste for vintages; and though he enjoyed the theatre, had not crossed the doors of one for twenty years. But he had an approved tolerance for others; sometimes wondering, almost with envy, at the high pressure of spirits involved in their misdeeds; and in any extremity inclined to help rather than to reprove.",
-                    "\"I incline to Cain's heresy,\" he used to say quaintly: \"I let my brother go to the devil in his own way.\" In this character, it was frequently his fortune to be the last reputable acquaintance and the last good influence in the lives of down-going men.",
-                    "It is no wonder that his friendship was sought after; and though his affection was slow to grow, it was remarkably steadfast when once established.",
-                ],
-            },
-            {
-                "id": "ch-2",
-                "title": "Chapter II: Search for Mr. Hyde (Excerpt)",
-                "paragraphs": [
-                    "That evening Mr. Utterson came home to his bachelor house in sombre spirits and sat down to dinner without relish. It was his custom of a Sunday, when this meal was over, to sit close by the fire, a volume of some dry divinity on his reading desk, until the clock of the neighbouring church rang out the hour of twelve, when he would go soberly and gratefully to bed.",
-                    "On this night, however, as soon as the cloth was taken away, he took up a candle and went into his business room. There he opened his safe, took from the most private part of it a document endorsed on the envelope as Dr. Jekyll's Will, and sat down with a clouded brow to study its contents.",
-                    "The will was holograph, for Mr. Utterson, though he took charge of it now that it was made, had refused to lend the least assistance in the making of it; it provided not only that, in case of the decease of Henry Jekyll, M.D., D.C.L., LL.D., F.R.S., all his possessions were to pass into the hands of his \"friend and benefactor Edward Hyde,\" but that in case of Dr. Jekyll's \"disappearance or unexplained absence for any period exceeding three calendar months,\" the said Edward Hyde should step into the said Henry Jekyll's shoes without further delay.",
-                    "This document had long been the lawyer's eyesore. It offended him both as a lawyer and as a lover of the sane and customary sides of life, to whom the fanciful was the immodest.",
-                ],
-            },
-        ],
+        "description": "All 10 chapters complete, preserving the psychological mystery in clear B2 analytical prose.",
+        "chapters": load_graded_full_book("b2-jekyll-hyde", "B2"),
+    },
+    {
+        "id": "call-of-the-wild",
+        "title": "The Call of the Wild (Complete 7 Chapters)",
+        "author": "Jack London",
+        "cefr": "B2",
+        "toeflIbt": "72 - 94",
+        "toeflItp": "543 - 626",
+        "estimatedPages": 115,
+        "estimatedTime": "6 - 8 hours",
+        "coverColor": "amber",
+        "isUnabridged": False,
+        "description": "All 7 chapters complete, adapted for B2 learners with vivid action and nature vocabulary.",
+        "chapters": load_graded_full_book("b2-call-of-the-wild", "B2"),
+    },
+    {
+        "id": "o-henry-stories",
+        "title": "The Gift of the Magi & Other Stories (10 Complete Stories)",
+        "author": "O. Henry",
+        "cefr": "B2",
+        "toeflIbt": "72 - 94",
+        "toeflItp": "543 - 626",
+        "estimatedPages": 85,
+        "estimatedTime": "4 - 5 hours",
+        "coverColor": "amber",
+        "isUnabridged": False,
+        "description": "Ten complete O. Henry short stories with classic twist endings, adapted into clean B2 English.",
+        "chapters": load_graded_full_book("b2-o-henry", "B2"),
     },
 
     # --- Unabridged Classics & Liberal Arts Canon ---
@@ -557,6 +580,8 @@ def main():
             }
             if ch.get("illustration"):
                 chapter_payload["illustration"] = ch["illustration"]
+            if ch.get("translationsId"):
+                chapter_payload["translationsId"] = ch["translationsId"]
 
             with open(book_out_dir / f"{ch['id']}.json", "w", encoding="utf-8") as f:
                 json.dump(chapter_payload, f, ensure_ascii=False)

@@ -1,6 +1,12 @@
 import { LevelTrack } from '../types';
 
 export const RANK_LADDERS: Record<LevelTrack, Array<{ minXp: number; title: string }>> = {
+  A1: [
+    { minXp: 0, title: 'First Steps' },
+    { minXp: 60, title: 'Word Starter' },
+    { minXp: 150, title: 'Sentence Builder' },
+    { minXp: 300, title: 'A1 Master' },
+  ],
   A2: [
     { minXp: 0, title: 'Novice Reader' },
     { minXp: 100, title: 'Word Explorer' },
@@ -28,6 +34,7 @@ export const RANK_LADDERS: Record<LevelTrack, Array<{ minXp: number; title: stri
 };
 
 export const BASE_CHAPTER_XP: Record<LevelTrack, number> = {
+  A1: 30,
   A2: 50,
   B1: 75,
   B2: 100,
@@ -36,6 +43,7 @@ export const BASE_CHAPTER_XP: Record<LevelTrack, number> = {
 
 export function getTrackForBook(cefr: string, isUnabridged?: boolean): LevelTrack {
   if (isUnabridged) return 'Unabridged';
+  if (cefr.startsWith('A1')) return 'A1';
   if (cefr.startsWith('A2')) return 'A2';
   if (cefr.startsWith('B1')) return 'B1';
   return 'B2';

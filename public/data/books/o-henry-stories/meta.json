@@ -1,0 +1,69 @@
+{
+  "id": "o-henry-stories",
+  "title": "The Gift of the Magi & Other Stories (10 Complete Stories)",
+  "author": "O. Henry",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 85,
+  "estimatedTime": "4 - 5 hours",
+  "coverColor": "amber",
+  "coverImage": null,
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Ten complete O. Henry short stories with classic twist endings, adapted into clean B2 English.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "A Retrieved Reformation",
+      "wordCount": 2924
+    },
+    {
+      "id": "ch-2",
+      "title": "After Twenty Years",
+      "wordCount": 1301
+    },
+    {
+      "id": "ch-3",
+      "title": "Hearts and Crosses",
+      "wordCount": 4438
+    },
+    {
+      "id": "ch-4",
+      "title": "Mammon and the Archer",
+      "wordCount": 2412
+    },
+    {
+      "id": "ch-5",
+      "title": "The Cop and the Anthem",
+      "wordCount": 2313
+    },
+    {
+      "id": "ch-6",
+      "title": "The Duplicity of Hargraves",
+      "wordCount": 4859
+    },
+    {
+      "id": "ch-7",
+      "title": "The Furnished Room",
+      "wordCount": 2504
+    },
+    {
+      "id": "ch-8",
+      "title": "The Gift of the Magi",
+      "wordCount": 2113
+    },
+    {
+      "id": "ch-9",
+      "title": "The Last Leaf",
+      "wordCount": 2412
+    },
+    {
+      "id": "ch-10",
+      "title": "The Ransom of Red Chief",
+      "wordCount": 4292
+    }
+  ]
+}

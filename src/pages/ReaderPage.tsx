@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronUp,
   Eye,
+  Languages,
   ListOrdered,
   Minus,
   PanelRightClose,
@@ -62,6 +63,7 @@ export const ReaderPage: React.FC = () => {
   const [loadingChapter, setLoadingChapter] = useState(false);
   const [showPreview, setShowPreview] = useState(false);
   const [showSummaries, setShowSummaries] = useState(false);
+  const [showTranslation, setShowTranslation] = useState(false);
   const [activeWord, setActiveWord] = useState<ActiveWord | null>(null);
   const [dictResult, setDictResult] = useState<DictEntry | null>(null);
   const [dictLoading, setDictLoading] = useState(false);
@@ -275,6 +277,23 @@ export const ReaderPage: React.FC = () => {
               <Eye className="h-4 w-4" />
             </button>
 
+            {chapter?.translationsId && chapter.translationsId.length > 0 && (
+              <button
+                onClick={() => setShowTranslation((v) => !v)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-semibold cursor-pointer transition-colors ${
+                  showTranslation
+                    ? 'border-emerald-500 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                    : `border-slate-300/50 ${theme.muted} hover:bg-slate-500/10`
+                }`}
+                title="Show / hide Indonesian translation"
+              >
+                <Languages className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">
+                  {showTranslation ? 'Hide ID' : 'Translation (ID)'}
+                </span>
+              </button>
+            )}
+
             {book.isUnabridged && (
               <button
                 onClick={() => setShowSummaries((v) => !v)}
@@ -378,6 +397,10 @@ export const ReaderPage: React.FC = () => {
                 const tokens = typeof para === 'string' ? tokenizeParagraph(para) : para.tokens;
                 const summary =
                   book.isUnabridged && showSummaries ? summarizeParagraph(raw) : '';
+                const translation =
+                  showTranslation && chapter.translationsId?.[pIdx]
+                    ? chapter.translationsId[pIdx]
+                    : '';
                 return (
                   <div
                     key={pIdx}
@@ -387,49 +410,56 @@ export const ReaderPage: React.FC = () => {
                         : ''
                     }
                   >
-                    <p>
-                      {tokens.map((tok, tIdx) => {
-                        if (!tok.w || !tok.l) {
-                          return <React.Fragment key={tIdx}>{tok.t}</React.Fragment>;
-                        }
-                        const status = getWordStatus(tok.l, tok.c);
-                        const isSelected =
-                          activeWord?.lemma === tok.l && activeWord?.surface === tok.t;
-
-                        let highlightClass =
-                          'hover:bg-slate-400/20 rounded px-0.5 -mx-0.5 transition-colors';
-                        if (settings.highlightLearning) {
-                          if (status === 'learning') {
-                            highlightClass +=
-                              ' underline decoration-amber-500/80 decoration-2 underline-offset-4 bg-amber-500/10';
-                          } else if (status === 'new' && !tok.c) {
-                            highlightClass +=
-                              ' underline decoration-sky-400/50 decoration-dotted underline-offset-4';
+                    <div>
+                      <p>
+                        {tokens.map((tok, tIdx) => {
+                          if (!tok.w || !tok.l) {
+                            return <React.Fragment key={tIdx}>{tok.t}</React.Fragment>;
                           }
-                        }
-                        if (isSelected) {
-                          highlightClass += ' ring-2 ring-slate-500 bg-slate-500/15';
-                        }
+                          const status = getWordStatus(tok.l, tok.c);
+                          const isSelected =
+                            activeWord?.lemma === tok.l && activeWord?.surface === tok.t;
 
-                        return (
-                          <span
-                            key={tIdx}
-                            role="button"
-                            tabIndex={0}
-                            onClick={() => handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c))}
-                            onKeyDown={(e) => {
-                              if (e.key === 'Enter' || e.key === ' ') {
-                                e.preventDefault();
-                                handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c));
-                              }
-                            }}
-                            className={`cursor-pointer ${highlightClass}`}
-                          >
-                            {tok.t}
-                          </span>
-                        );
-                      })}
-                    </p>
+                          let highlightClass =
+                            'hover:bg-slate-400/20 rounded px-0.5 -mx-0.5 transition-colors';
+                          if (settings.highlightLearning) {
+                            if (status === 'learning') {
+                              highlightClass +=
+                                ' underline decoration-amber-500/80 decoration-2 underline-offset-4 bg-amber-500/10';
+                            } else if (status === 'new' && !tok.c) {
+                              highlightClass +=
+                                ' underline decoration-sky-400/50 decoration-dotted underline-offset-4';
+                            }
+                          }
+                          if (isSelected) {
+                            highlightClass += ' ring-2 ring-slate-500 bg-slate-500/15';
+                          }
+
+                          return (
+                            <span
+                              key={tIdx}
+                              role="button"
+                              tabIndex={0}
+                              onClick={() => handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c))}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter' || e.key === ' ') {
+                                  e.preventDefault();
+                                  handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c));
+                                }
+                              }}
+                              className={`cursor-pointer ${highlightClass}`}
+                            >
+                              {tok.t}
+                            </span>
+                          );
+                        })}
+                      </p>
+                      {translation && (
+                        <p className={`mt-2 font-sans text-sm italic leading-relaxed pl-3 border-l-2 border-emerald-500/50 ${theme.muted}`}>
+                          {translation}
+                        </p>
+                      )}
+                    </div>
 
                     {book.isUnabridged && showSummaries && summary && (
                       <aside
