@@ -121,19 +121,19 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
 
   const signUp: AuthContextValue['signUp'] = async (payload) => {
     if (!gasUrl) {
-      return { ok: false, error: 'Google Apps Script URL is not configured yet.' };
+      return { ok: false, error: 'Member service is currently unavailable.' };
     }
     try {
       const res = await postGas(gasUrl, { action: 'signup', ...payload });
       return res.ok ? { ok: true } : { ok: false, error: res.error || 'Sign up failed.' };
     } catch {
-      return { ok: false, error: 'Failed to reach Google Apps Script server.' };
+      return { ok: false, error: 'Failed to reach member server.' };
     }
   };
 
   const verifyEmail: AuthContextValue['verifyEmail'] = async (email, code) => {
     if (!gasUrl) {
-      return { ok: false, error: 'Google Apps Script URL is not configured yet.' };
+      return { ok: false, error: 'Member service is currently unavailable.' };
     }
     try {
       const res = await postGas(gasUrl, { action: 'verifyEmail', email, code });
@@ -143,13 +143,13 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       }
       return { ok: false, error: res.error || 'Verification failed.' };
     } catch {
-      return { ok: false, error: 'Failed to reach Google Apps Script server.' };
+      return { ok: false, error: 'Failed to reach member server.' };
     }
   };
 
   const signIn: AuthContextValue['signIn'] = async (email, password) => {
     if (!gasUrl) {
-      return { ok: false, error: 'Google Apps Script URL is not configured yet.' };
+      return { ok: false, error: 'Member service is currently unavailable.' };
     }
     try {
       const res = await postGas(gasUrl, { action: 'signin', email, password });
@@ -163,7 +163,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         needsVerification: Boolean(res.needsVerification),
       };
     } catch {
-      return { ok: false, error: 'Failed to reach Google Apps Script server.' };
+      return { ok: false, error: 'Failed to reach member server.' };
     }
   };
 

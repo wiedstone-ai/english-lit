@@ -1,9 +1,9 @@
 import React, { useEffect, useState } from 'react';
-import { Award, CheckCircle2, LogOut, RefreshCw, Settings, Trophy, X } from 'lucide-react';
+import { Award, CheckCircle2, LogOut, RefreshCw, Trophy, X } from 'lucide-react';
 import { LeaderboardEntry, useAuth } from '../store/authStore';
 import { LevelTrack } from '../types';
 
-export type AuthModalMode = 'signin' | 'signup' | 'verify' | 'profile' | 'settings';
+export type AuthModalMode = 'signin' | 'signup' | 'verify' | 'profile';
 
 interface AuthModalProps {
   open: boolean;
@@ -14,8 +14,6 @@ interface AuthModalProps {
 export const AuthModal: React.FC<AuthModalProps> = ({ open, initialMode, onClose }) => {
   const {
     member,
-    gasUrl,
-    updateGasUrl,
     signUp,
     verifyEmail,
     signIn,
@@ -32,7 +30,6 @@ export const AuthModal: React.FC<AuthModalProps> = ({ open, initialMode, onClose
   const [city, setCity] = useState('');
   const [country, setCountry] = useState('');
   const [code, setCode] = useState('');
-  const [gasInput, setGasInput] = useState(gasUrl);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
   const [info, setInfo] = useState('');
@@ -96,13 +93,6 @@ export const AuthModal: React.FC<AuthModalProps> = ({ open, initialMode, onClose
     }
   };
 
-  const handleSaveGas = (e: React.FormEvent) => {
-    e.preventDefault();
-    updateGasUrl(gasInput);
-    setInfo('Google Apps Script URL saved.');
-    setTimeout(() => setInfo(''), 2500);
-  };
-
   const tracks: LevelTrack[] = ['A2', 'B1', 'B2', 'Unabridged'];
 
   return (
@@ -115,39 +105,15 @@ export const AuthModal: React.FC<AuthModalProps> = ({ open, initialMode, onClose
               {mode === 'signin' && 'Member Sign In'}
               {mode === 'verify' && 'Verify Your Email'}
               {mode === 'profile' && 'Member Profile & Leaderboard'}
-              {mode === 'settings' && 'Google Sheet Sync Settings'}
             </h2>
           </div>
-          <div className="flex items-center gap-1">
-            <button
-              onClick={() => setMode(mode === 'settings' ? (member ? 'profile' : 'signin') : 'settings')}
-              className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
-              title="Configure Google Apps Script URL"
-            >
-              <Settings className="h-4 w-4" />
-            </button>
-            <button
-              onClick={onClose}
-              className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
-            >
-              <X className="h-5 w-5" />
-            </button>
-          </div>
+          <button
+            onClick={onClose}
+            className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
+          >
+            <X className="h-5 w-5" />
+          </button>
         </div>
-
-        {!gasUrl && mode !== 'settings' && (
-          <div className="mb-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs text-amber-900">
-            Google Apps Script Web App URL is not set yet. Click the{' '}
-            <button
-              type="button"
-              onClick={() => setMode('settings')}
-              className="font-bold underline cursor-pointer"
-            >
-              Settings icon
-            </button>{' '}
-            to paste your deployed GAS URL.
-          </div>
-        )}
 
         {error && (
           <div className="mb-4 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs font-medium text-rose-800">
@@ -158,34 +124,6 @@ export const AuthModal: React.FC<AuthModalProps> = ({ open, initialMode, onClose
           <div className="mb-4 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-2.5 text-xs font-medium text-emerald-800">
             {info}
           </div>
-        )}
-
-        {mode === 'settings' && (
-          <form onSubmit={handleSaveGas} className="space-y-4">
-            <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1">
-                Google Apps Script Web App URL
-              </label>
-              <input
-                type="url"
-                value={gasInput}
-                onChange={(e) => setGasInput(e.target.value)}
-                placeholder="https://script.google.com/macros/s/.../exec"
-                className="w-full rounded-xl border border-slate-200 px-3 py-2 text-sm outline-none focus:border-slate-500"
-                required
-              />
-              <p className="mt-1.5 text-xs text-slate-500">
-                Deploy <code>gas/Code.gs</code> as a Web App (Execute as: Me, Access: Anyone) on
-                your Google Sheet, then paste the URL here.
-              </p>
-            </div>
-            <button
-              type="submit"
-              className="w-full rounded-xl bg-slate-900 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 cursor-pointer"
-            >
-              Save GAS URL
-            </button>
-          </form>
         )}
 
         {mode === 'signup' && (

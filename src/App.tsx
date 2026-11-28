@@ -7,6 +7,7 @@ import { BookDetailPage } from './pages/BookDetailPage';
 import { ReaderPage } from './pages/ReaderPage';
 import { VocabBankPage } from './pages/VocabBankPage';
 import { ReviewPage } from './pages/ReviewPage';
+import { AdminPage } from './pages/AdminPage';
 
 export type PageKind =
   | 'home'
@@ -19,7 +20,8 @@ export type PageKind =
   | 'book'
   | 'reader'
   | 'vocab'
-  | 'review';
+  | 'review'
+  | 'admin';
 
 export const App: React.FC<{ page: PageKind }> = ({ page }) => {
   return (
@@ -38,6 +40,7 @@ export const App: React.FC<{ page: PageKind }> = ({ page }) => {
           {page === 'reader' && <ReaderPage />}
           {page === 'vocab' && <VocabBankPage />}
           {page === 'review' && <ReviewPage />}
+          {page === 'admin' && <AdminPage />}
         </div>
       </AuthProvider>
     </VocabProvider>

@@ -20,6 +20,7 @@ export default defineConfig({
         reader: resolve(__dirname, 'reader.html'),
         vocab: resolve(__dirname, 'vocab.html'),
         review: resolve(__dirname, 'review.html'),
+        admin: resolve(__dirname, 'admin.html'),
       },
     },
   },
