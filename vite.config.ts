@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/english-lit/',
+  base: process.env.VERCEL ? '/' : '/english-lit/',
   build: {
     rollupOptions: {
       input: {
