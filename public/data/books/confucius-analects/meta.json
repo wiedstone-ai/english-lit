@@ -1,0 +1,119 @@
+{
+  "id": "confucius-analects",
+  "title": "The Analects",
+  "author": "Confucius",
+  "cefr": "B2 - C1",
+  "toeflIbt": "85 - 105",
+  "toeflItp": "580 - 635",
+  "estimatedPages": 130,
+  "estimatedTime": "7 - 9 hours",
+  "coverColor": "amber",
+  "coverImage": "images/confucius-analects/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Philosophy & Ethics",
+  "canonSource": "Harvard Classics; Lubbock's 100",
+  "description": "Foundational sayings on moral cultivation, filial piety, and wise governance.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 898
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 1059
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 1208
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 880
+    },
+    {
+      "id": "ch-5",
+      "title": "Book V",
+      "wordCount": 1419
+    },
+    {
+      "id": "ch-6",
+      "title": "Book VI",
+      "wordCount": 1388
+    },
+    {
+      "id": "ch-7",
+      "title": "Book VII",
+      "wordCount": 1480
+    },
+    {
+      "id": "ch-8",
+      "title": "Book VIII",
+      "wordCount": 1079
+    },
+    {
+      "id": "ch-9",
+      "title": "Book IX",
+      "wordCount": 1437
+    },
+    {
+      "id": "ch-10",
+      "title": "Book X",
+      "wordCount": 1476
+    },
+    {
+      "id": "ch-11",
+      "title": "Book XI",
+      "wordCount": 1824
+    },
+    {
+      "id": "ch-12",
+      "title": "Book XII",
+      "wordCount": 1692
+    },
+    {
+      "id": "ch-13",
+      "title": "Book XIII",
+      "wordCount": 1800
+    },
+    {
+      "id": "ch-14",
+      "title": "Book XIV",
+      "wordCount": 2366
+    },
+    {
+      "id": "ch-15",
+      "title": "Book XV",
+      "wordCount": 1575
+    },
+    {
+      "id": "ch-16",
+      "title": "Book XVI",
+      "wordCount": 1628
+    },
+    {
+      "id": "ch-17",
+      "title": "Book XVII",
+      "wordCount": 1781
+    },
+    {
+      "id": "ch-18",
+      "title": "Book XVIII",
+      "wordCount": 1132
+    },
+    {
+      "id": "ch-19",
+      "title": "Book XIX",
+      "wordCount": 1480
+    },
+    {
+      "id": "ch-20",
+      "title": "Book XX",
+      "wordCount": 690
+    }
+  ]
+}

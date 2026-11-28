@@ -1,0 +1,254 @@
+{
+  "id": "b2-little-women",
+  "title": "Little Women (Complete)",
+  "author": "Louisa May Alcott",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 320,
+  "estimatedTime": "15 - 17 hours",
+  "coverColor": "amber",
+  "coverImage": "images/b2-little-women/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Multi-character family classic with varied narrative tenses and 19th-century idioms.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 4277
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 4133
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 4035
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 4881
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 4584
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2756
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2679
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 4371
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 6500
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 3379
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 4351
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 7540
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 3665
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 3447
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 3403
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 2951
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 2741
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 3348
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 3309
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 2834
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 4624
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 2550
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 4473
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 4525
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 2543
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 4034
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 3067
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 5892
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 5029
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 4561
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 4062
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 4539
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 5151
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 6013
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 4194
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 2285
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 4303
+    },
+    {
+      "id": "ch-38",
+      "title": "XXXVIII",
+      "wordCount": 4944
+    },
+    {
+      "id": "ch-39",
+      "title": "XXXIX",
+      "wordCount": 5252
+    },
+    {
+      "id": "ch-40",
+      "title": "XL",
+      "wordCount": 2118
+    },
+    {
+      "id": "ch-41",
+      "title": "XLI",
+      "wordCount": 4989
+    },
+    {
+      "id": "ch-42",
+      "title": "XLII",
+      "wordCount": 3218
+    },
+    {
+      "id": "ch-43",
+      "title": "XLIII",
+      "wordCount": 6335
+    },
+    {
+      "id": "ch-44",
+      "title": "XLIV",
+      "wordCount": 2003
+    },
+    {
+      "id": "ch-45",
+      "title": "XLV",
+      "wordCount": 2249
+    },
+    {
+      "id": "ch-46",
+      "title": "XLVI",
+      "wordCount": 5152
+    },
+    {
+      "id": "ch-47",
+      "title": "XLVII",
+      "wordCount": 4240
+    }
+  ]
+}

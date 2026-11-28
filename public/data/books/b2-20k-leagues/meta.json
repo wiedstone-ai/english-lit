@@ -1,0 +1,249 @@
+{
+  "id": "b2-20k-leagues",
+  "title": "Twenty Thousand Leagues Under the Seas (Complete)",
+  "author": "Jules Verne",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 280,
+  "estimatedTime": "13 - 15 hours",
+  "coverColor": "amber",
+  "coverImage": "images/b2-20k-leagues/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Classic undersea expedition rich in marine science and descriptive prose.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "CHAPTER I",
+      "wordCount": 1642
+    },
+    {
+      "id": "ch-2",
+      "title": "CHAPTER II",
+      "wordCount": 1582
+    },
+    {
+      "id": "ch-3",
+      "title": "CHAPTER III",
+      "wordCount": 1021
+    },
+    {
+      "id": "ch-4",
+      "title": "CHAPTER IV",
+      "wordCount": 1850
+    },
+    {
+      "id": "ch-5",
+      "title": "CHAPTER V",
+      "wordCount": 1636
+    },
+    {
+      "id": "ch-6",
+      "title": "CHAPTER VI",
+      "wordCount": 2366
+    },
+    {
+      "id": "ch-7",
+      "title": "CHAPTER VII",
+      "wordCount": 1956
+    },
+    {
+      "id": "ch-8",
+      "title": "CHAPTER VIII",
+      "wordCount": 1982
+    },
+    {
+      "id": "ch-9",
+      "title": "CHAPTER IX",
+      "wordCount": 879
+    },
+    {
+      "id": "ch-10",
+      "title": "CHAPTER X",
+      "wordCount": 4747
+    },
+    {
+      "id": "ch-11",
+      "title": "CHAPTER XI",
+      "wordCount": 1610
+    },
+    {
+      "id": "ch-12",
+      "title": "CHAPTER XII",
+      "wordCount": 1742
+    },
+    {
+      "id": "ch-13",
+      "title": "CHAPTER XIII",
+      "wordCount": 2008
+    },
+    {
+      "id": "ch-14",
+      "title": "CHAPTER XIV",
+      "wordCount": 2221
+    },
+    {
+      "id": "ch-15",
+      "title": "CHAPTER XV",
+      "wordCount": 1780
+    },
+    {
+      "id": "ch-16",
+      "title": "CHAPTER XVI",
+      "wordCount": 2117
+    },
+    {
+      "id": "ch-17",
+      "title": "CHAPTER XVII",
+      "wordCount": 1657
+    },
+    {
+      "id": "ch-18",
+      "title": "CHAPTER XVIII",
+      "wordCount": 2486
+    },
+    {
+      "id": "ch-19",
+      "title": "CHAPTER XIX",
+      "wordCount": 2027
+    },
+    {
+      "id": "ch-20",
+      "title": "CHAPTER XX",
+      "wordCount": 2572
+    },
+    {
+      "id": "ch-21",
+      "title": "CHAPTER XXI",
+      "wordCount": 3055
+    },
+    {
+      "id": "ch-22",
+      "title": "CHAPTER XXII",
+      "wordCount": 2172
+    },
+    {
+      "id": "ch-23",
+      "title": "CHAPTER XXIII",
+      "wordCount": 2097
+    },
+    {
+      "id": "ch-24",
+      "title": "CHAPTER I",
+      "wordCount": 2501
+    },
+    {
+      "id": "ch-25",
+      "title": "CHAPTER II",
+      "wordCount": 1497
+    },
+    {
+      "id": "ch-26",
+      "title": "CHAPTER III",
+      "wordCount": 3229
+    },
+    {
+      "id": "ch-27",
+      "title": "CHAPTER IV",
+      "wordCount": 3099
+    },
+    {
+      "id": "ch-28",
+      "title": "CHAPTER V",
+      "wordCount": 2245
+    },
+    {
+      "id": "ch-29",
+      "title": "CHAPTER VI",
+      "wordCount": 2819
+    },
+    {
+      "id": "ch-30",
+      "title": "CHAPTER VII",
+      "wordCount": 1045
+    },
+    {
+      "id": "ch-31",
+      "title": "CHAPTER VIII",
+      "wordCount": 3094
+    },
+    {
+      "id": "ch-32",
+      "title": "CHAPTER IX",
+      "wordCount": 2784
+    },
+    {
+      "id": "ch-33",
+      "title": "CHAPTER X",
+      "wordCount": 2590
+    },
+    {
+      "id": "ch-34",
+      "title": "CHAPTER XI",
+      "wordCount": 1606
+    },
+    {
+      "id": "ch-35",
+      "title": "CHAPTER XII",
+      "wordCount": 2759
+    },
+    {
+      "id": "ch-36",
+      "title": "CHAPTER XIII",
+      "wordCount": 2997
+    },
+    {
+      "id": "ch-37",
+      "title": "CHAPTER XIV",
+      "wordCount": 3347
+    },
+    {
+      "id": "ch-38",
+      "title": "CHAPTER XV",
+      "wordCount": 1975
+    },
+    {
+      "id": "ch-39",
+      "title": "CHAPTER XVI",
+      "wordCount": 3216
+    },
+    {
+      "id": "ch-40",
+      "title": "CHAPTER XVII",
+      "wordCount": 2320
+    },
+    {
+      "id": "ch-41",
+      "title": "CHAPTER XVIII",
+      "wordCount": 2293
+    },
+    {
+      "id": "ch-42",
+      "title": "CHAPTER XIX",
+      "wordCount": 2603
+    },
+    {
+      "id": "ch-43",
+      "title": "CHAPTER XX",
+      "wordCount": 1869
+    },
+    {
+      "id": "ch-44",
+      "title": "CHAPTER XXI",
+      "wordCount": 2851
+    },
+    {
+      "id": "ch-45",
+      "title": "CHAPTER XXII",
+      "wordCount": 2313
+    },
+    {
+      "id": "ch-46",
+      "title": "CHAPTER XXIII",
+      "wordCount": 3426
+    }
+  ]
+}

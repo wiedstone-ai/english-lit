@@ -1,0 +1,49 @@
+{
+  "id": "a2-arabian-nights",
+  "title": "Tales from the Arabian Nights (A2 Retold - 6 Tales)",
+  "author": "Traditional / Andrew Lang",
+  "cefr": "A2",
+  "toeflIbt": "32 - 41",
+  "toeflItp": "380 - 459",
+  "estimatedPages": 65,
+  "estimatedTime": "2.5 - 3 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/a2-arabian-nights/ch-1.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Six classic Arabian Nights tales in lively A2 English with direct speech and Indonesian translation per paragraph.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. Aladdin and the Magic Lamp",
+      "wordCount": 166
+    },
+    {
+      "id": "ch-2",
+      "title": "2. Ali Baba and the Forty Thieves",
+      "wordCount": 176
+    },
+    {
+      "id": "ch-3",
+      "title": "3. Sinbad and the Valley of Diamonds",
+      "wordCount": 172
+    },
+    {
+      "id": "ch-4",
+      "title": "4. The Fisherman and the Jinni",
+      "wordCount": 154
+    },
+    {
+      "id": "ch-5",
+      "title": "5. The Ebony Horse",
+      "wordCount": 161
+    },
+    {
+      "id": "ch-6",
+      "title": "6. The Blind Man and the Greedy Merchant",
+      "wordCount": 170
+    }
+  ]
+}

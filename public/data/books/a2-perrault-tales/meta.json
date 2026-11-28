@@ -1,0 +1,49 @@
+{
+  "id": "a2-perrault-tales",
+  "title": "Perrault's Classic Fairy Tales (A2 - 6 Tales)",
+  "author": "Charles Perrault",
+  "cefr": "A2",
+  "toeflIbt": "32 - 41",
+  "toeflItp": "380 - 459",
+  "estimatedPages": 60,
+  "estimatedTime": "2.5 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/a2-perrault-tales/ch-1.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Six classic Charles Perrault fairy tales in clear A2 English with direct speech and Indonesian translation.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. Cinderella",
+      "wordCount": 165
+    },
+    {
+      "id": "ch-2",
+      "title": "2. Puss in Boots",
+      "wordCount": 177
+    },
+    {
+      "id": "ch-3",
+      "title": "3. Sleeping Beauty",
+      "wordCount": 163
+    },
+    {
+      "id": "ch-4",
+      "title": "4. Ricky of the Tuft",
+      "wordCount": 162
+    },
+    {
+      "id": "ch-5",
+      "title": "5. Hop-o'-My-Thumb",
+      "wordCount": 167
+    },
+    {
+      "id": "ch-6",
+      "title": "6. The Fairies (Diamonds and Toads)",
+      "wordCount": 170
+    }
+  ]
+}

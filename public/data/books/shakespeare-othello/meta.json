@@ -1,0 +1,44 @@
+{
+  "id": "shakespeare-othello",
+  "title": "Othello",
+  "author": "William Shakespeare",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 120",
+  "toeflItp": "645 - 677",
+  "estimatedPages": 120,
+  "estimatedTime": "7 - 8.5 hours",
+  "coverColor": "rose",
+  "coverImage": "images/shakespeare-othello/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Drama",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Intense tragedy of jealousy, rhetoric, and honor.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Act I",
+      "wordCount": 4517
+    },
+    {
+      "id": "ch-2",
+      "title": "Act II",
+      "wordCount": 3334
+    },
+    {
+      "id": "ch-3",
+      "title": "Act III",
+      "wordCount": 5008
+    },
+    {
+      "id": "ch-4",
+      "title": "Act IV",
+      "wordCount": 3008
+    },
+    {
+      "id": "ch-5",
+      "title": "Act V",
+      "wordCount": 3260
+    }
+  ]
+}

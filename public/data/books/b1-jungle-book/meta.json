@@ -1,0 +1,54 @@
+{
+  "id": "b1-jungle-book",
+  "title": "The Jungle Book (Mowgli Stories)",
+  "author": "Rudyard Kipling",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 140,
+  "estimatedTime": "6 - 7 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-jungle-book/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Classic Mowgli stories in clear B1 English with reported speech and adventure vocabulary.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Her Majesty’s Servants",
+      "wordCount": 6989
+    },
+    {
+      "id": "ch-2",
+      "title": "Kaa’s Hunting",
+      "wordCount": 9421
+    },
+    {
+      "id": "ch-3",
+      "title": "Mowgli’s Brothers",
+      "wordCount": 7662
+    },
+    {
+      "id": "ch-4",
+      "title": "“Rikki-Tikki-Tavi”",
+      "wordCount": 6218
+    },
+    {
+      "id": "ch-5",
+      "title": "The White Seal",
+      "wordCount": 7561
+    },
+    {
+      "id": "ch-6",
+      "title": "“Tiger! Tiger!”",
+      "wordCount": 7082
+    },
+    {
+      "id": "ch-7",
+      "title": "Toomai of the Elephants",
+      "wordCount": 7708
+    }
+  ]
+}

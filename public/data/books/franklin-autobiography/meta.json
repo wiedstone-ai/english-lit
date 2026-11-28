@@ -1,0 +1,114 @@
+{
+  "id": "franklin-autobiography",
+  "title": "The Autobiography of Benjamin Franklin",
+  "author": "Benjamin Franklin",
+  "cefr": "B2 - C1",
+  "toeflIbt": "82 - 100",
+  "toeflItp": "560 - 627",
+  "estimatedPages": 170,
+  "estimatedTime": "8 - 10 hours",
+  "coverColor": "amber",
+  "coverImage": "images/franklin-autobiography/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Essays & Thought",
+  "canonSource": "Harvard Classics",
+  "description": "Classic account of self-improvement, industry, and civic life.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 3442
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 3588
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 2821
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 2952
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 1445
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 4525
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 5496
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 3926
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 4197
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 2933
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 2538
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 3131
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 4869
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 788
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 1157
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 4051
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 3080
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 1315
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 5535
+    }
+  ]
+}

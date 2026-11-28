@@ -1,0 +1,119 @@
+{
+  "id": "robinson-crusoe",
+  "title": "Robinson Crusoe",
+  "author": "Daniel Defoe",
+  "cefr": "B2 - C1",
+  "toeflIbt": "85 - 100",
+  "toeflItp": "580 - 627",
+  "estimatedPages": 280,
+  "estimatedTime": "13 - 15 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/robinson-crusoe/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "Lubbock's 100",
+  "description": "Classic survival narrative of resourcefulness and reflection.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 5268
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 5217
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 7640
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 8711
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 5416
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 5651
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 3927
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 4373
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 7021
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 5015
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 5580
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 7098
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 5592
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 6832
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 6223
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 7125
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 6406
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 6930
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 6115
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 5102
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "wuthering-heights",
+  "title": "Wuthering Heights",
+  "author": "Emily Brontë",
+  "cefr": "C1",
+  "toeflIbt": "95 - 115",
+  "toeflItp": "627 - 665",
+  "estimatedPages": 330,
+  "estimatedTime": "16 - 19 hours",
+  "coverColor": "rose",
+  "coverImage": "images/wuthering-heights/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "English Literary Canon",
+  "description": "Layered Gothic masterpiece set on the Yorkshire moors.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 1951
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 3419
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 4906
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 2750
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 1433
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2636
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 4104
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 3476
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 6276
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 6477
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 4178
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 5085
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 4392
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 3445
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 3203
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 1798
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 6984
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 3663
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 1631
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 2241
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 6518
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 2404
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 2983
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 3986
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 1452
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 1528
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 4671
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 2708
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 2341
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 2451
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 2130
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 4172
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 3212
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 4463
+    }
+  ]
+}

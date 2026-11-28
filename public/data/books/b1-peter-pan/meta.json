@@ -1,0 +1,104 @@
+{
+  "id": "b1-peter-pan",
+  "title": "Peter Pan (Peter and Wendy)",
+  "author": "J. M. Barrie",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 160,
+  "estimatedTime": "7 - 8 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-peter-pan/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Imaginative Neverland classic featuring Second Conditionals and lively banter.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 3088
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 3010
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 4197
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 2921
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 3607
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2509
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2422
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 3951
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 1090
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 1975
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 2347
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 1655
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 2891
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 2330
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 3213
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 3008
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 3546
+    }
+  ]
+}

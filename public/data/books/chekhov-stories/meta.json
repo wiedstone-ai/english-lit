@@ -1,0 +1,169 @@
+{
+  "id": "chekhov-stories",
+  "title": "Selected Short Stories of Anton Chekhov",
+  "author": "Anton Chekhov",
+  "cefr": "B2 - C1",
+  "toeflIbt": "85 - 105",
+  "toeflItp": "580 - 635",
+  "estimatedPages": 260,
+  "estimatedTime": "12 - 14 hours",
+  "coverColor": "slate",
+  "coverImage": "images/chekhov-stories/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "World Literary Canon",
+  "description": "Masterpieces of psychological realism and subtle subtext.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "A Bad Business",
+      "wordCount": 1979
+    },
+    {
+      "id": "ch-2",
+      "title": "A Blunder",
+      "wordCount": 667
+    },
+    {
+      "id": "ch-3",
+      "title": "A Chameleon",
+      "wordCount": 1325
+    },
+    {
+      "id": "ch-4",
+      "title": "A Classical Student",
+      "wordCount": 1125
+    },
+    {
+      "id": "ch-5",
+      "title": "A Country Cottage",
+      "wordCount": 683
+    },
+    {
+      "id": "ch-6",
+      "title": "A Daughter of Albion",
+      "wordCount": 1514
+    },
+    {
+      "id": "ch-7",
+      "title": "A Day in the Country",
+      "wordCount": 2401
+    },
+    {
+      "id": "ch-8",
+      "title": "A Dead Body",
+      "wordCount": 1824
+    },
+    {
+      "id": "ch-9",
+      "title": "A Defenceless Creature",
+      "wordCount": 1801
+    },
+    {
+      "id": "ch-10",
+      "title": "A Dreary Story",
+      "wordCount": 24081
+    },
+    {
+      "id": "ch-11",
+      "title": "A Father",
+      "wordCount": 3082
+    },
+    {
+      "id": "ch-12",
+      "title": "A Gentleman Friend",
+      "wordCount": 1341
+    },
+    {
+      "id": "ch-13",
+      "title": "A Happy Ending",
+      "wordCount": 1587
+    },
+    {
+      "id": "ch-14",
+      "title": "A Happy Man",
+      "wordCount": 1853
+    },
+    {
+      "id": "ch-15",
+      "title": "A Joke",
+      "wordCount": 1641
+    },
+    {
+      "id": "ch-16",
+      "title": "A Lady’s Story",
+      "wordCount": 1744
+    },
+    {
+      "id": "ch-17",
+      "title": "A Living Chattel",
+      "wordCount": 13570
+    },
+    {
+      "id": "ch-18",
+      "title": "A Malefactor",
+      "wordCount": 1467
+    },
+    {
+      "id": "ch-19",
+      "title": "A Misfortune",
+      "wordCount": 5065
+    },
+    {
+      "id": "ch-20",
+      "title": "A Mystery",
+      "wordCount": 1584
+    },
+    {
+      "id": "ch-21",
+      "title": "A Nervous Breakdown",
+      "wordCount": 8826
+    },
+    {
+      "id": "ch-22",
+      "title": "A Nightmare",
+      "wordCount": 5368
+    },
+    {
+      "id": "ch-23",
+      "title": "A Peculiar Man",
+      "wordCount": 1635
+    },
+    {
+      "id": "ch-24",
+      "title": "A Pink Stocking",
+      "wordCount": 1382
+    },
+    {
+      "id": "ch-25",
+      "title": "A Play",
+      "wordCount": 1868
+    },
+    {
+      "id": "ch-26",
+      "title": "A Problem",
+      "wordCount": 2688
+    },
+    {
+      "id": "ch-27",
+      "title": "A Slander",
+      "wordCount": 1467
+    },
+    {
+      "id": "ch-28",
+      "title": "A Story Without a Title",
+      "wordCount": 1677
+    },
+    {
+      "id": "ch-29",
+      "title": "A Story Without an End",
+      "wordCount": 3324
+    },
+    {
+      "id": "ch-30",
+      "title": "A Tragic Actor",
+      "wordCount": 1313
+    }
+  ]
+}

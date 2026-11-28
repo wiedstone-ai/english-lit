@@ -1,0 +1,264 @@
+{
+  "id": "b1-black-beauty",
+  "title": "Black Beauty (Complete)",
+  "author": "Anna Sewell",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 175,
+  "estimatedTime": "8 - 9 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-black-beauty/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "First-person narrative classic teaching empathy, Passive Voice, and past habits.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 786
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 1030
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 1462
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 991
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 1260
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 562
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 1592
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 1314
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 1003
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 1964
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 1070
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 1164
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 1017
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 972
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 1017
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 1345
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1301
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 1325
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 769
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 932
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 925
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 1361
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 1119
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 2061
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 1226
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 942
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 933
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 1234
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 2210
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 848
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 963
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 1186
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 1366
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 1686
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 1906
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 1602
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 1174
+    },
+    {
+      "id": "ch-38",
+      "title": "XXXVIII",
+      "wordCount": 1337
+    },
+    {
+      "id": "ch-39",
+      "title": "XXXIX",
+      "wordCount": 1261
+    },
+    {
+      "id": "ch-40",
+      "title": "XL",
+      "wordCount": 729
+    },
+    {
+      "id": "ch-41",
+      "title": "XLI",
+      "wordCount": 1028
+    },
+    {
+      "id": "ch-42",
+      "title": "XLII",
+      "wordCount": 564
+    },
+    {
+      "id": "ch-43",
+      "title": "XLIII",
+      "wordCount": 1414
+    },
+    {
+      "id": "ch-44",
+      "title": "XLIV",
+      "wordCount": 1504
+    },
+    {
+      "id": "ch-45",
+      "title": "XLV",
+      "wordCount": 1986
+    },
+    {
+      "id": "ch-46",
+      "title": "XLVI",
+      "wordCount": 1230
+    },
+    {
+      "id": "ch-47",
+      "title": "XLVII",
+      "wordCount": 1476
+    },
+    {
+      "id": "ch-48",
+      "title": "XLVIII",
+      "wordCount": 1256
+    },
+    {
+      "id": "ch-49",
+      "title": "XLIX",
+      "wordCount": 1073
+    }
+  ]
+}

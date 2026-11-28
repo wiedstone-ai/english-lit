@@ -1,0 +1,169 @@
+{
+  "id": "seneca-letters",
+  "title": "Letters from a Stoic",
+  "author": "Seneca",
+  "cefr": "B2 - C1",
+  "toeflIbt": "85 - 105",
+  "toeflItp": "580 - 635",
+  "estimatedPages": 280,
+  "estimatedTime": "14 - 17 hours",
+  "coverColor": "slate",
+  "coverImage": "images/seneca-letters/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Philosophy & Ethics",
+  "canonSource": "Harvard Classics; Loeb",
+  "description": "Practical Stoic letters on time, friendship, and tranquility.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Letter I",
+      "wordCount": 505
+    },
+    {
+      "id": "ch-2",
+      "title": "Letter II",
+      "wordCount": 539
+    },
+    {
+      "id": "ch-3",
+      "title": "Letter III",
+      "wordCount": 598
+    },
+    {
+      "id": "ch-4",
+      "title": "Letter IV",
+      "wordCount": 981
+    },
+    {
+      "id": "ch-5",
+      "title": "Letter V",
+      "wordCount": 783
+    },
+    {
+      "id": "ch-6",
+      "title": "Letter VI",
+      "wordCount": 614
+    },
+    {
+      "id": "ch-7",
+      "title": "Letter VII",
+      "wordCount": 1147
+    },
+    {
+      "id": "ch-8",
+      "title": "Letter VIII",
+      "wordCount": 938
+    },
+    {
+      "id": "ch-9",
+      "title": "Letter IX",
+      "wordCount": 2108
+    },
+    {
+      "id": "ch-10",
+      "title": "Letter X",
+      "wordCount": 517
+    },
+    {
+      "id": "ch-11",
+      "title": "Letter XI",
+      "wordCount": 732
+    },
+    {
+      "id": "ch-12",
+      "title": "Letter XII",
+      "wordCount": 1114
+    },
+    {
+      "id": "ch-13",
+      "title": "Letter XIII",
+      "wordCount": 1731
+    },
+    {
+      "id": "ch-14",
+      "title": "Letter XIV",
+      "wordCount": 1775
+    },
+    {
+      "id": "ch-15",
+      "title": "Letter XV",
+      "wordCount": 1128
+    },
+    {
+      "id": "ch-16",
+      "title": "Letter XVI",
+      "wordCount": 916
+    },
+    {
+      "id": "ch-17",
+      "title": "Letter XVII",
+      "wordCount": 1126
+    },
+    {
+      "id": "ch-18",
+      "title": "Letter XVIII",
+      "wordCount": 1330
+    },
+    {
+      "id": "ch-19",
+      "title": "Letter XIX",
+      "wordCount": 1248
+    },
+    {
+      "id": "ch-20",
+      "title": "Letter XX",
+      "wordCount": 1255
+    },
+    {
+      "id": "ch-21",
+      "title": "Letter XXI",
+      "wordCount": 1198
+    },
+    {
+      "id": "ch-22",
+      "title": "Letter XXII",
+      "wordCount": 1577
+    },
+    {
+      "id": "ch-23",
+      "title": "Letter XXIII",
+      "wordCount": 1055
+    },
+    {
+      "id": "ch-24",
+      "title": "Letter XXIV",
+      "wordCount": 2540
+    },
+    {
+      "id": "ch-25",
+      "title": "Letter XXV",
+      "wordCount": 748
+    },
+    {
+      "id": "ch-26",
+      "title": "Letter XXVI",
+      "wordCount": 931
+    },
+    {
+      "id": "ch-27",
+      "title": "Letter XXVII",
+      "wordCount": 842
+    },
+    {
+      "id": "ch-28",
+      "title": "Letter XXVIII",
+      "wordCount": 810
+    },
+    {
+      "id": "ch-29",
+      "title": "Letter XXIX",
+      "wordCount": 1196
+    },
+    {
+      "id": "ch-30",
+      "title": "Letter XXX",
+      "wordCount": 1729
+    }
+  ]
+}

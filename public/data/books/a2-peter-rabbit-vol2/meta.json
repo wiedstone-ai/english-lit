@@ -1,0 +1,39 @@
+{
+  "id": "a2-peter-rabbit-vol2",
+  "title": "Beatrix Potter Collection Vol. 2 (4 Stories)",
+  "author": "Beatrix Potter",
+  "cefr": "A2",
+  "toeflIbt": "32 - 41",
+  "toeflItp": "380 - 459",
+  "estimatedPages": 55,
+  "estimatedTime": "2 - 2.5 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/a2-peter-rabbit-vol2/ch-1.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Four classic Beatrix Potter animal tales (Squirrel Nutkin, Tom Kitten, Jeremy Fisher, Two Bad Mice) in A2 English with direct speech.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. The Tale of Squirrel Nutkin",
+      "wordCount": 147
+    },
+    {
+      "id": "ch-2",
+      "title": "2. The Tale of Tom Kitten",
+      "wordCount": 153
+    },
+    {
+      "id": "ch-3",
+      "title": "3. The Tale of Mr. Jeremy Fisher",
+      "wordCount": 149
+    },
+    {
+      "id": "ch-4",
+      "title": "4. The Tale of Two Bad Mice",
+      "wordCount": 165
+    }
+  ]
+}

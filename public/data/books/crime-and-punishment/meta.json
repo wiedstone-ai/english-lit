@@ -1,0 +1,219 @@
+{
+  "id": "crime-and-punishment",
+  "title": "Crime and Punishment",
+  "author": "Fyodor Dostoevsky",
+  "cefr": "C1",
+  "toeflIbt": "95 - 112",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 520,
+  "estimatedTime": "26 - 30 hours",
+  "coverColor": "rose",
+  "coverImage": "images/crime-and-punishment/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "World Literary Canon",
+  "description": "Deep psychological exploration of guilt, morality, and redemption.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 3382
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 7437
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 5627
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 5189
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 4262
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 5075
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 4942
+    },
+    {
+      "id": "ch-8",
+      "title": "I",
+      "wordCount": 6853
+    },
+    {
+      "id": "ch-9",
+      "title": "II",
+      "wordCount": 4221
+    },
+    {
+      "id": "ch-10",
+      "title": "III",
+      "wordCount": 5450
+    },
+    {
+      "id": "ch-11",
+      "title": "IV",
+      "wordCount": 4223
+    },
+    {
+      "id": "ch-12",
+      "title": "V",
+      "wordCount": 4058
+    },
+    {
+      "id": "ch-13",
+      "title": "VI",
+      "wordCount": 7717
+    },
+    {
+      "id": "ch-14",
+      "title": "VII",
+      "wordCount": 7097
+    },
+    {
+      "id": "ch-15",
+      "title": "I",
+      "wordCount": 5309
+    },
+    {
+      "id": "ch-16",
+      "title": "II",
+      "wordCount": 4531
+    },
+    {
+      "id": "ch-17",
+      "title": "III",
+      "wordCount": 5102
+    },
+    {
+      "id": "ch-18",
+      "title": "IV",
+      "wordCount": 4254
+    },
+    {
+      "id": "ch-19",
+      "title": "V",
+      "wordCount": 7181
+    },
+    {
+      "id": "ch-20",
+      "title": "VI",
+      "wordCount": 4343
+    },
+    {
+      "id": "ch-21",
+      "title": "I",
+      "wordCount": 5085
+    },
+    {
+      "id": "ch-22",
+      "title": "II",
+      "wordCount": 4613
+    },
+    {
+      "id": "ch-23",
+      "title": "III",
+      "wordCount": 3080
+    },
+    {
+      "id": "ch-24",
+      "title": "IV",
+      "wordCount": 6232
+    },
+    {
+      "id": "ch-25",
+      "title": "V",
+      "wordCount": 7241
+    },
+    {
+      "id": "ch-26",
+      "title": "VI",
+      "wordCount": 2801
+    },
+    {
+      "id": "ch-27",
+      "title": "I",
+      "wordCount": 6302
+    },
+    {
+      "id": "ch-28",
+      "title": "II",
+      "wordCount": 5022
+    },
+    {
+      "id": "ch-29",
+      "title": "III",
+      "wordCount": 5643
+    },
+    {
+      "id": "ch-30",
+      "title": "IV",
+      "wordCount": 6769
+    },
+    {
+      "id": "ch-31",
+      "title": "V",
+      "wordCount": 5202
+    },
+    {
+      "id": "ch-32",
+      "title": "I",
+      "wordCount": 3906
+    },
+    {
+      "id": "ch-33",
+      "title": "II",
+      "wordCount": 5729
+    },
+    {
+      "id": "ch-34",
+      "title": "III",
+      "wordCount": 3944
+    },
+    {
+      "id": "ch-35",
+      "title": "IV",
+      "wordCount": 4544
+    },
+    {
+      "id": "ch-36",
+      "title": "V",
+      "wordCount": 5723
+    },
+    {
+      "id": "ch-37",
+      "title": "VI",
+      "wordCount": 5542
+    },
+    {
+      "id": "ch-38",
+      "title": "VII",
+      "wordCount": 3700
+    },
+    {
+      "id": "ch-39",
+      "title": "VIII",
+      "wordCount": 3998
+    },
+    {
+      "id": "ch-40",
+      "title": "Epilogue",
+      "wordCount": 6385
+    }
+  ]
+}

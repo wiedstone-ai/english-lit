@@ -1,0 +1,24 @@
+{
+  "id": "heart-of-darkness",
+  "title": "Heart of Darkness",
+  "author": "Joseph Conrad",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 118",
+  "toeflItp": "645 - 672",
+  "estimatedPages": 110,
+  "estimatedTime": "6 - 7.5 hours",
+  "coverColor": "slate",
+  "coverImage": "images/heart-of-darkness/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "Modernist Canon",
+  "description": "Layered modernist novella probing colonialism and human darkness.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Heart of Darkness",
+      "wordCount": 38963
+    }
+  ]
+}

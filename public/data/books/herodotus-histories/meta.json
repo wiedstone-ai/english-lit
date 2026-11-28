@@ -1,0 +1,64 @@
+{
+  "id": "herodotus-histories",
+  "title": "The Histories",
+  "author": "Herodotus",
+  "cefr": "C1",
+  "toeflIbt": "95 - 110",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 620,
+  "estimatedTime": "32 - 38 hours",
+  "coverColor": "amber",
+  "coverImage": "images/herodotus-histories/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Essays & Thought",
+  "canonSource": "Great Books; Lubbock's 100",
+  "description": "The founding work of Western history chronicling the Greco-Persian Wars.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 44498
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 37234
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 33034
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 33569
+    },
+    {
+      "id": "ch-5",
+      "title": "Book V",
+      "wordCount": 22992
+    },
+    {
+      "id": "ch-6",
+      "title": "Book VI",
+      "wordCount": 24192
+    },
+    {
+      "id": "ch-7",
+      "title": "Book VII",
+      "wordCount": 41803
+    },
+    {
+      "id": "ch-8",
+      "title": "Book VIII",
+      "wordCount": 24670
+    },
+    {
+      "id": "ch-9",
+      "title": "Book IX",
+      "wordCount": 23087
+    }
+  ]
+}

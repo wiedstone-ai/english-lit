@@ -1,0 +1,1874 @@
+{
+  "b1-jungle-book": {
+    "cover": {
+      "src": "images/b1-jungle-book/cover.jpg",
+      "caption": "Classic Illustration — The jungle book (1894) (14761969346)"
+    },
+    "plates": [
+      {
+        "src": "images/b1-jungle-book/cover.jpg",
+        "caption": "Classic Illustration — The jungle book (1894) (14761969346)"
+      },
+      {
+        "src": "images/b1-jungle-book/plate-1.jpg",
+        "caption": "Classic Illustration — The jungle book (1894) (14784969345)"
+      },
+      {
+        "src": "images/b1-jungle-book/plate-2.jpg",
+        "caption": "Classic Illustration — The jungle book (1894) (14761971876)"
+      },
+      {
+        "src": "images/b1-jungle-book/plate-3.jpg",
+        "caption": "Classic Illustration — The jungle book (1894) (14598473147)"
+      },
+      {
+        "src": "images/b1-jungle-book/plate-4.jpg",
+        "caption": "Classic Illustration — The jungle book (1894) (14598455877)"
+      },
+      {
+        "src": "images/b1-jungle-book/plate-5.jpg",
+        "caption": "Classic Illustration — The jungle book (1894) (14598262110)"
+      }
+    ]
+  },
+  "b1-treasure-island": {
+    "cover": {
+      "src": "images/b1-treasure-island/cover.jpg",
+      "caption": "Classic Illustration — N. C. Wyeth - Treasure Island - The Hostage"
+    },
+    "plates": [
+      {
+        "src": "images/b1-treasure-island/cover.jpg",
+        "caption": "Classic Illustration — N. C. Wyeth - Treasure Island - The Hostage"
+      },
+      {
+        "src": "images/b1-treasure-island/plate-1.jpg",
+        "caption": "Classic Illustration — N. C. Wyeth - Treasure Island - The Black Spot"
+      },
+      {
+        "src": "images/b1-treasure-island/plate-2.jpg",
+        "caption": "Classic Illustration — N. C. Wyeth - Treasure Island - Blind Pew"
+      },
+      {
+        "src": "images/b1-treasure-island/plate-3.jpg",
+        "caption": "Classic Illustration — N. C. Wyeth - Treasure Island - Captain Bill Bones"
+      },
+      {
+        "src": "images/b1-treasure-island/plate-4.jpg",
+        "caption": "Classic Illustration — N. C. Wyeth - Treasure Island - Jim Hawkins leaves home"
+      },
+      {
+        "src": "images/b1-treasure-island/plate-5.jpg",
+        "caption": "Classic Illustration — N. C. Wyeth - Treasure Island - Captain Bones routs Black Dog"
+      }
+    ]
+  },
+  "b1-secret-garden": {
+    "cover": {
+      "src": "images/b1-secret-garden/cover.jpg",
+      "caption": "Classic Illustration — Houghton AC85 B9345 911s - Secret Garden, 1911 - cover"
+    },
+    "plates": [
+      {
+        "src": "images/b1-secret-garden/cover.jpg",
+        "caption": "Classic Illustration — Houghton AC85 B9345 911s - Secret Garden, 1911 - cover"
+      },
+      {
+        "src": "images/b1-secret-garden/plate-1.jpg",
+        "caption": "Classic Illustration — Secret Garden-Kirk-0011"
+      },
+      {
+        "src": "images/b1-secret-garden/plate-2.jpg",
+        "caption": "Classic Illustration — Houghton AC85 B9345 911s - Secret Garden, 1911 - plate 250"
+      },
+      {
+        "src": "images/b1-secret-garden/plate-3.jpg",
+        "caption": "Classic Illustration — Houghton AC85 B9345 911s - Secret Garden, 1911 - frontispiece"
+      },
+      {
+        "src": "images/b1-secret-garden/plate-4.jpg",
+        "caption": "Classic Illustration — Secret Garden-Kirk-173"
+      },
+      {
+        "src": "images/b1-secret-garden/plate-5.jpg",
+        "caption": "Classic Illustration — Secret Garden-Kirk-269"
+      }
+    ]
+  },
+  "b1-black-beauty": {
+    "cover": {
+      "src": "images/b1-black-beauty/cover.jpg",
+      "caption": "Classic Illustration — Black-Beauty-horse-illustration-Cecil-Aldin-novel-Anna-Sewell-1916-edition"
+    },
+    "plates": [
+      {
+        "src": "images/b1-black-beauty/cover.jpg",
+        "caption": "Classic Illustration — Black-Beauty-horse-illustration-Cecil-Aldin-novel-Anna-Sewell-1916-edition"
+      },
+      {
+        "src": "images/b1-black-beauty/plate-1.jpg",
+        "caption": "Classic Illustration — Black Beauty (1877), page 6"
+      },
+      {
+        "src": "images/b1-black-beauty/plate-2.jpg",
+        "caption": "Classic Illustration — Carriers of the New Black Plague"
+      },
+      {
+        "src": "images/b1-black-beauty/plate-3.jpg",
+        "caption": "Classic Illustration — Rosa American Beauty illustration"
+      }
+    ]
+  },
+  "b1-wind-willows": {
+    "cover": {
+      "src": "images/b1-wind-willows/cover.png",
+      "caption": "Classic Illustration — Wind in the Willows - 1908 frontispiece"
+    },
+    "plates": [
+      {
+        "src": "images/b1-wind-willows/cover.png",
+        "caption": "Classic Illustration — Wind in the Willows - 1908 frontispiece"
+      },
+      {
+        "src": "images/b1-wind-willows/plate-1.jpg",
+        "caption": "Classic Illustration — Wind in the Willows (1913) - Piper at the Gates of Dawn"
+      },
+      {
+        "src": "images/b1-wind-willows/plate-2.jpg",
+        "caption": "Classic Illustration — InWakeWillowsCover2ndE"
+      },
+      {
+        "src": "images/b1-wind-willows/plate-3.jpg",
+        "caption": "Classic Illustration — Fountain Grahame"
+      },
+      {
+        "src": "images/b1-wind-willows/plate-4.jpg",
+        "caption": "Classic Illustration — Wind in the Willows - Paul Bransom - Mr Toad standing"
+      },
+      {
+        "src": "images/b1-wind-willows/plate-5.png",
+        "caption": "Classic Illustration — Wind in the Willows pg 195"
+      }
+    ]
+  },
+  "b1-heidi": {
+    "cover": {
+      "src": "images/b1-heidi/cover.png",
+      "caption": "Classic Illustration — Heidi - facing p70"
+    },
+    "plates": [
+      {
+        "src": "images/b1-heidi/cover.png",
+        "caption": "Classic Illustration — Heidi - facing p70"
+      },
+      {
+        "src": "images/b1-heidi/plate-1.png",
+        "caption": "Classic Illustration — Heidi - facing p104"
+      },
+      {
+        "src": "images/b1-heidi/plate-2.png",
+        "caption": "Classic Illustration — Heidi - facing p318"
+      },
+      {
+        "src": "images/b1-heidi/plate-3.png",
+        "caption": "Classic Illustration — Heidi - facing p344"
+      },
+      {
+        "src": "images/b1-heidi/plate-4.png",
+        "caption": "Classic Illustration — Heidi - p353"
+      },
+      {
+        "src": "images/b1-heidi/plate-5.png",
+        "caption": "Classic Illustration — Heidi - p245"
+      }
+    ]
+  },
+  "b1-anne-green-gables": {
+    "cover": {
+      "src": "images/b1-anne-green-gables/cover.jpg",
+      "caption": "Classic Illustration — Anne of Green Gables - pg257a"
+    },
+    "plates": [
+      {
+        "src": "images/b1-anne-green-gables/cover.jpg",
+        "caption": "Classic Illustration — Anne of Green Gables - pg257a"
+      },
+      {
+        "src": "images/b1-anne-green-gables/plate-1.jpg",
+        "caption": "Classic Illustration — Anne of Green Gables - 112a"
+      },
+      {
+        "src": "images/b1-anne-green-gables/plate-2.jpg",
+        "caption": "Classic Illustration — Lucy Maud Montgomery, Anne of Green Gables, 1908, title page"
+      },
+      {
+        "src": "images/b1-anne-green-gables/plate-3.jpg",
+        "caption": "Classic Illustration — Anne of Green Gables - pg313a"
+      },
+      {
+        "src": "images/b1-anne-green-gables/plate-4.jpg",
+        "caption": "Classic Illustration — Sheet music cover - ANNE OF GREEN GABLES (1919)"
+      },
+      {
+        "src": "images/b1-anne-green-gables/plate-5.jpg",
+        "caption": "Classic Illustration — Anne of Avonlea--cover page"
+      }
+    ]
+  },
+  "b1-pinocchio": {
+    "cover": {
+      "src": "images/b1-pinocchio/cover.png",
+      "caption": "Classic Illustration — Pinocchio par Carlo Chiostri"
+    },
+    "plates": [
+      {
+        "src": "images/b1-pinocchio/cover.png",
+        "caption": "Classic Illustration — Pinocchio par Carlo Chiostri"
+      },
+      {
+        "src": "images/b1-pinocchio/plate-1.jpg",
+        "caption": "Classic Illustration — Le avventure di Pinocchio-pag007"
+      },
+      {
+        "src": "images/b1-pinocchio/plate-2.jpg",
+        "caption": "Classic Illustration — Pinocchio paradox"
+      },
+      {
+        "src": "images/b1-pinocchio/plate-3.jpg",
+        "caption": "Classic Illustration — PinocchioChiostri03"
+      },
+      {
+        "src": "images/b1-pinocchio/plate-4.jpg",
+        "caption": "Classic Illustration — PinocchioChiostri01"
+      },
+      {
+        "src": "images/b1-pinocchio/plate-5.jpg",
+        "caption": "Classic Illustration — PinocchioChiostri04"
+      }
+    ]
+  },
+  "b1-peter-pan": {
+    "cover": {
+      "src": "images/b1-peter-pan/cover.jpg",
+      "caption": "Classic Illustration — Peter Pan-Arthur Rackham-127"
+    },
+    "plates": [
+      {
+        "src": "images/b1-peter-pan/cover.jpg",
+        "caption": "Classic Illustration — Peter Pan-Arthur Rackham-127"
+      },
+      {
+        "src": "images/b1-peter-pan/plate-1.jpg",
+        "caption": "Classic Illustration — Peter Pan-Arthur Rackham-065"
+      },
+      {
+        "src": "images/b1-peter-pan/plate-2.jpg",
+        "caption": "Classic Illustration — Peter Pan-Arthur Rackham-051"
+      },
+      {
+        "src": "images/b1-peter-pan/plate-3.jpg",
+        "caption": "Classic Illustration — Arthur Rackham Peter Pan in Kensington Gardens illustration"
+      },
+      {
+        "src": "images/b1-peter-pan/plate-4.jpg",
+        "caption": "Classic Illustration — Houghton Typ 905.12.7265 - Arthur Rackham, Peter Pan in Kensington Gardens"
+      },
+      {
+        "src": "images/b1-peter-pan/plate-5.png",
+        "caption": "Classic Illustration — Houghton Typ 905R.06.195 (A) - Arthur Rackham, Peter Pan - Peter Pan is the fairies' orche"
+      }
+    ]
+  },
+  "b1-tom-sawyer": {
+    "cover": {
+      "src": "images/b1-tom-sawyer/cover.jpg",
+      "caption": "Classic Illustration — Tom Sawyer 1876 frontispiece"
+    },
+    "plates": [
+      {
+        "src": "images/b1-tom-sawyer/cover.jpg",
+        "caption": "Classic Illustration — Tom Sawyer 1876 frontispiece"
+      },
+      {
+        "src": "images/b1-tom-sawyer/plate-1.png",
+        "caption": "Classic Illustration — Adventures of Tom Sawyer-pg040"
+      },
+      {
+        "src": "images/b1-tom-sawyer/plate-2.jpg",
+        "caption": "Classic Illustration — Tom Sawyer - 21-170"
+      },
+      {
+        "src": "images/b1-tom-sawyer/plate-3.jpg",
+        "caption": "Classic Illustration — Tom Sawyer - 03-033"
+      },
+      {
+        "src": "images/b1-tom-sawyer/plate-4.jpg",
+        "caption": "Classic Illustration — The Adventures of Tom Sawyer. Mark Twain. 1876"
+      },
+      {
+        "src": "images/b1-tom-sawyer/plate-5.png",
+        "caption": "Classic Illustration — Adventures of Tom Sawyer-front cover"
+      }
+    ]
+  },
+  "b2-sherlock-holmes": {
+    "cover": {
+      "src": "images/b2-sherlock-holmes/cover.jpg",
+      "caption": "Classic Illustration — Portrait of Sherlock Holmes by Sidney Paget-Cropped"
+    },
+    "plates": [
+      {
+        "src": "images/b2-sherlock-holmes/cover.jpg",
+        "caption": "Classic Illustration — Portrait of Sherlock Holmes by Sidney Paget-Cropped"
+      },
+      {
+        "src": "images/b2-sherlock-holmes/plate-1.jpg",
+        "caption": "Classic Illustration — SidneyEdwardPaget"
+      },
+      {
+        "src": "images/b2-sherlock-holmes/plate-2.jpg",
+        "caption": "Classic Illustration — Sidney Paget - On the track of Lobengula, 1893"
+      },
+      {
+        "src": "images/b2-sherlock-holmes/plate-3.png",
+        "caption": "Classic Illustration — Sidney Paget - Original illustration of The Death of Sherlock Holmes, 1893"
+      },
+      {
+        "src": "images/b2-sherlock-holmes/plate-4.jpg",
+        "caption": "Classic Illustration — Sherlock Holmes Portrait Paget"
+      },
+      {
+        "src": "images/b2-sherlock-holmes/plate-5.jpg",
+        "caption": "Classic Illustration — Sidney Paget - Prince Alexander of Bulgaria signing his abdication, 1886"
+      }
+    ]
+  },
+  "b2-hound-baskervilles": {
+    "cover": {
+      "src": "images/b2-hound-baskervilles/cover.jpg",
+      "caption": "Classic Illustration — Houn-53 - The coal-black Hound (Hound of Baskervilles)"
+    },
+    "plates": [
+      {
+        "src": "images/b2-hound-baskervilles/cover.jpg",
+        "caption": "Classic Illustration — Houn-53 - The coal-black Hound (Hound of Baskervilles)"
+      },
+      {
+        "src": "images/b2-hound-baskervilles/plate-1.jpg",
+        "caption": "Classic Illustration — Houn-42 - Frontispiece (Hound of Baskervilles)"
+      },
+      {
+        "src": "images/b2-hound-baskervilles/plate-2.png",
+        "caption": "Classic Illustration — The Hound of the Baskervilles, pg.260"
+      },
+      {
+        "src": "images/b2-hound-baskervilles/plate-3.jpg",
+        "caption": "Classic Illustration — Houn-28 - Hound of Baskervilles, page 163"
+      },
+      {
+        "src": "images/b2-hound-baskervilles/plate-4.jpg",
+        "caption": "Classic Illustration — Houn-11 - Sir Henry Baskerville (Hound of Baskervilles, page 58)"
+      },
+      {
+        "src": "images/b2-hound-baskervilles/plate-5.jpg",
+        "caption": "Classic Illustration — Houn-34 - Hound of Baskervilles, page 204"
+      }
+    ]
+  },
+  "b2-time-machine": {
+    "cover": {
+      "src": "images/b2-time-machine/cover.png",
+      "caption": "Classic Illustration — The Time Machine – Frontpage Heinemann"
+    },
+    "plates": [
+      {
+        "src": "images/b2-time-machine/cover.png",
+        "caption": "Classic Illustration — The Time Machine – Frontpage Heinemann"
+      },
+      {
+        "src": "images/b2-time-machine/plate-1.jpg",
+        "caption": "Classic Illustration — The Time Machine (H. G. Wells, William Heinemann, 1895) title page"
+      },
+      {
+        "src": "images/b2-time-machine/plate-2.jpg",
+        "caption": "Classic Illustration — Time Machine title page"
+      }
+    ]
+  },
+  "b2-war-worlds": {
+    "cover": {
+      "src": "images/b2-war-worlds/cover.jpg",
+      "caption": "Classic Illustration — The War of the Worlds by Henrique Alvim Corrêa, original graphic 15"
+    },
+    "plates": [
+      {
+        "src": "images/b2-war-worlds/cover.jpg",
+        "caption": "Classic Illustration — The War of the Worlds by Henrique Alvim Corrêa, original graphic 15"
+      },
+      {
+        "src": "images/b2-war-worlds/plate-1.jpg",
+        "caption": "Classic Illustration — War of the worlds Henrique Alvim correa"
+      },
+      {
+        "src": "images/b2-war-worlds/plate-2.jpg",
+        "caption": "Classic Illustration — War of the worlds end henrique alvim correa"
+      },
+      {
+        "src": "images/b2-war-worlds/plate-3.jpg",
+        "caption": "Classic Illustration — The War of the Worlds - poster by Henrique Alvim Corrêa, original graphic"
+      },
+      {
+        "src": "images/b2-war-worlds/plate-4.jpg",
+        "caption": "Classic Illustration — The War of the Worlds by Henrique Alvim Corrêa, original graphic 05"
+      },
+      {
+        "src": "images/b2-war-worlds/plate-5.jpg",
+        "caption": "Classic Illustration — The War of the Worlds by Henrique Alvim Corrêa, original graphic 02"
+      }
+    ]
+  },
+  "b2-around-world-80": {
+    "cover": {
+      "src": "images/b2-around-world-80/cover.jpg",
+      "caption": "Classic Illustration — 'Around the World in Eighty Days' by Neuville and Benett 12"
+    },
+    "plates": [
+      {
+        "src": "images/b2-around-world-80/cover.jpg",
+        "caption": "Classic Illustration — 'Around the World in Eighty Days' by Neuville and Benett 12"
+      },
+      {
+        "src": "images/b2-around-world-80/plate-1.jpg",
+        "caption": "Classic Illustration — 'Around the World in Eighty Days' by Neuville and Benett 14"
+      },
+      {
+        "src": "images/b2-around-world-80/plate-2.jpg",
+        "caption": "Classic Illustration — 'Around the World in Eighty Days' by Neuville and Benett 06"
+      },
+      {
+        "src": "images/b2-around-world-80/plate-3.jpg",
+        "caption": "Classic Illustration — 'Around the World in Eighty Days' by Neuville and Benett 49"
+      },
+      {
+        "src": "images/b2-around-world-80/plate-4.jpg",
+        "caption": "Classic Illustration — 'Around the World in Eighty Days' by Neuville and Benett 48"
+      },
+      {
+        "src": "images/b2-around-world-80/plate-5.jpg",
+        "caption": "Classic Illustration — 'Around the World in Eighty Days' by Neuville and Benett 52"
+      }
+    ]
+  },
+  "b2-20k-leagues": {
+    "cover": {
+      "src": "images/b2-20k-leagues/cover.jpg",
+      "caption": "Classic Illustration — 'Twenty Thousand Leagues Under the Sea' by Neuville and Riou 027 (2)"
+    },
+    "plates": [
+      {
+        "src": "images/b2-20k-leagues/cover.jpg",
+        "caption": "Classic Illustration — 'Twenty Thousand Leagues Under the Sea' by Neuville and Riou 027 (2)"
+      },
+      {
+        "src": "images/b2-20k-leagues/plate-1.jpg",
+        "caption": "Classic Illustration — 'Twenty Thousand Leagues Under the Sea' by Neuville and Riou 027"
+      },
+      {
+        "src": "images/b2-20k-leagues/plate-2.jpg",
+        "caption": "Classic Illustration — 'Twenty Thousand Leagues Under the Sea' by Neuville and Riou 034"
+      },
+      {
+        "src": "images/b2-20k-leagues/plate-3.jpg",
+        "caption": "Classic Illustration — 'Twenty Thousand Leagues Under the Sea' by Neuville and Riou 106"
+      },
+      {
+        "src": "images/b2-20k-leagues/plate-4.jpg",
+        "caption": "Classic Illustration — 'Twenty Thousand Leagues Under the Sea' by Neuville and Riou 094"
+      },
+      {
+        "src": "images/b2-20k-leagues/plate-5.jpg",
+        "caption": "Classic Illustration — 'Twenty Thousand Leagues Under the Sea' by Neuville and Riou 061"
+      }
+    ]
+  },
+  "b2-dorian-gray": {
+    "cover": {
+      "src": "images/b2-dorian-gray/cover.jpg",
+      "caption": "Classic Illustration — Hurd Hatfield in The Picture of Dorian Gray trailer"
+    },
+    "plates": [
+      {
+        "src": "images/b2-dorian-gray/cover.jpg",
+        "caption": "Classic Illustration — Hurd Hatfield in The Picture of Dorian Gray trailer"
+      },
+      {
+        "src": "images/b2-dorian-gray/plate-1.jpg",
+        "caption": "Classic Illustration — The Picture of Dorian Gray"
+      },
+      {
+        "src": "images/b2-dorian-gray/plate-2.jpg",
+        "caption": "Classic Illustration — Marquee of the Music Box Theatre during the run of The Picture of Dorian Gray."
+      },
+      {
+        "src": "images/b2-dorian-gray/plate-3.png",
+        "caption": "Classic Illustration — From The Picture of Dorian Gray by Eugène Dété after Thiriat"
+      },
+      {
+        "src": "images/b2-dorian-gray/plate-4.png",
+        "caption": "Classic Illustration — The title card of an 1891 print of The Picture of Dorian Gray, by Oscar Wilde"
+      },
+      {
+        "src": "images/b2-dorian-gray/plate-5.jpg",
+        "caption": "Classic Illustration — Odalisque MET DP873178"
+      }
+    ]
+  },
+  "b2-little-women": {
+    "cover": {
+      "src": "images/b2-little-women/cover.jpg",
+      "caption": "Classic Illustration — Boys and Girls of Bookland Little Women"
+    },
+    "plates": [
+      {
+        "src": "images/b2-little-women/cover.jpg",
+        "caption": "Classic Illustration — Boys and Girls of Bookland Little Women"
+      },
+      {
+        "src": "images/b2-little-women/plate-1.jpg",
+        "caption": "Classic Illustration — Little Women flier, 1917"
+      },
+      {
+        "src": "images/b2-little-women/plate-2.png",
+        "caption": "Classic Illustration — Little Women Alcott"
+      },
+      {
+        "src": "images/b2-little-women/plate-3.png",
+        "caption": "Classic Illustration — Little Women - frontispiece"
+      },
+      {
+        "src": "images/b2-little-women/plate-4.jpg",
+        "caption": "Classic Illustration — Little Women (1918) - 4"
+      },
+      {
+        "src": "images/b2-little-women/plate-5.jpg",
+        "caption": "Classic Illustration — Little Women (1918) - 3"
+      }
+    ]
+  },
+  "b2-dracula": {
+    "cover": {
+      "src": "images/b2-dracula/cover.jpg",
+      "caption": "Classic Illustration — Dracula-First-Edition-1897"
+    },
+    "plates": [
+      {
+        "src": "images/b2-dracula/cover.jpg",
+        "caption": "Classic Illustration — Dracula-First-Edition-1897"
+      },
+      {
+        "src": "images/b2-dracula/plate-1.jpg",
+        "caption": "Classic Illustration — Dracula 1st ed cover reproduction"
+      },
+      {
+        "src": "images/b2-dracula/plate-2.png",
+        "caption": "Classic Illustration — Count Dracula"
+      },
+      {
+        "src": "images/b2-dracula/plate-3.jpg",
+        "caption": "Classic Illustration — Dracula-First-Edition-1897 (cropped)"
+      },
+      {
+        "src": "images/b2-dracula/plate-4.jpg",
+        "caption": "Classic Illustration — Dracula1st"
+      },
+      {
+        "src": "images/b2-dracula/plate-5.jpg",
+        "caption": "Classic Illustration — Stoker Dracula"
+      }
+    ]
+  },
+  "b2-great-gatsby": {
+    "cover": {
+      "src": "images/b2-great-gatsby/cover.jpg",
+      "caption": "Classic Illustration — The Great Gatsby Cover 1925 Retouched"
+    },
+    "plates": [
+      {
+        "src": "images/b2-great-gatsby/cover.jpg",
+        "caption": "Classic Illustration — The Great Gatsby Cover 1925 Retouched"
+      },
+      {
+        "src": "images/b2-great-gatsby/plate-1.jpg",
+        "caption": "Classic Illustration — The Great Gatsby cover 1925 wikisource"
+      },
+      {
+        "src": "images/b2-great-gatsby/plate-2.jpg",
+        "caption": "Classic Illustration — F. Scott Fitzgerald, The Great Gatsby, 1925, title page"
+      },
+      {
+        "src": "images/b2-great-gatsby/plate-3.jpg",
+        "caption": "Classic Illustration — F. Scott Fitzgerald Passport Photo Circa 1925"
+      },
+      {
+        "src": "images/b2-great-gatsby/plate-4.jpg",
+        "caption": "Classic Illustration — F. Scott Fitzgerald circa 1923"
+      },
+      {
+        "src": "images/b2-great-gatsby/plate-5.jpg",
+        "caption": "Classic Illustration — The Great Gatsby Print Advertisement The Daily Princetonian May 30 1925"
+      }
+    ]
+  },
+  "jane-eyre": {
+    "cover": {
+      "src": "images/jane-eyre/cover.jpg",
+      "caption": "Classic Illustration — Rochester with dying wife from Jane Eyre"
+    },
+    "plates": [
+      {
+        "src": "images/jane-eyre/cover.jpg",
+        "caption": "Classic Illustration — Rochester with dying wife from Jane Eyre"
+      },
+      {
+        "src": "images/jane-eyre/plate-1.jpg",
+        "caption": "Classic Illustration — P107b"
+      },
+      {
+        "src": "images/jane-eyre/plate-2.jpg",
+        "caption": "Classic Illustration — P272b"
+      },
+      {
+        "src": "images/jane-eyre/plate-3.jpg",
+        "caption": "Classic Illustration — P30b"
+      },
+      {
+        "src": "images/jane-eyre/plate-4.jpg",
+        "caption": "Classic Illustration — P422b"
+      },
+      {
+        "src": "images/jane-eyre/plate-5.jpg",
+        "caption": "Classic Illustration — P413b"
+      }
+    ]
+  },
+  "wuthering-heights": {
+    "cover": {
+      "src": "images/wuthering-heights/cover.jpg",
+      "caption": "Classic Illustration — Släktträd - Svindlande Höjder"
+    },
+    "plates": [
+      {
+        "src": "images/wuthering-heights/cover.jpg",
+        "caption": "Classic Illustration — Släktträd - Svindlande Höjder"
+      },
+      {
+        "src": "images/wuthering-heights/plate-1.jpg",
+        "caption": "Classic Illustration — The Slade; a collection of drawings and some pictures done by past and present students of"
+      },
+      {
+        "src": "images/wuthering-heights/plate-2.jpg",
+        "caption": "Classic Illustration — The Slade; a collection of drawings and some pictures done by past and present students of"
+      },
+      {
+        "src": "images/wuthering-heights/plate-3.jpg",
+        "caption": "Classic Illustration — Hareton and his Cousin, by Edna Clarke Hall"
+      },
+      {
+        "src": "images/wuthering-heights/plate-4.jpg",
+        "caption": "Classic Illustration — Houghton Lowell 1238.5 (A) - Wuthering Heights, 1847"
+      },
+      {
+        "src": "images/wuthering-heights/plate-5.jpg",
+        "caption": "Classic Illustration — Wuthering Heights 1920"
+      }
+    ]
+  },
+  "great-expectations": {
+    "cover": {
+      "src": "images/great-expectations/cover.jpg",
+      "caption": "Classic Illustration — Don't Go Home, by Marcus Stone"
+    },
+    "plates": [
+      {
+        "src": "images/great-expectations/cover.jpg",
+        "caption": "Classic Illustration — Don't Go Home, by Marcus Stone"
+      },
+      {
+        "src": "images/great-expectations/plate-1.jpg",
+        "caption": "Classic Illustration — Near the lime-kiln, by Marcus Stone"
+      },
+      {
+        "src": "images/great-expectations/plate-2.jpg",
+        "caption": "Classic Illustration — With Estella after all, by Marcus Stone"
+      },
+      {
+        "src": "images/great-expectations/plate-3.jpg",
+        "caption": "Classic Illustration — A Rubber at Miss Havisham's, by Marcus Stone"
+      },
+      {
+        "src": "images/great-expectations/plate-4.jpg",
+        "caption": "Classic Illustration — Taking Leave of Joe, by Marcus Stone"
+      },
+      {
+        "src": "images/great-expectations/plate-5.jpg",
+        "caption": "Classic Illustration — Herbert lecturing on capital, by Marcus Stone"
+      }
+    ]
+  },
+  "tale-of-two-cities": {
+    "cover": {
+      "src": "images/tale-of-two-cities/cover.jpg",
+      "caption": "Classic Illustration — Cover for A Tale of Two Cities, by Phiz"
+    },
+    "plates": [
+      {
+        "src": "images/tale-of-two-cities/cover.jpg",
+        "caption": "Classic Illustration — Cover for A Tale of Two Cities, by Phiz"
+      },
+      {
+        "src": "images/tale-of-two-cities/plate-1.png",
+        "caption": "Classic Illustration — Tale of two cities, by Phiz"
+      },
+      {
+        "src": "images/tale-of-two-cities/plate-2.jpg",
+        "caption": "Classic Illustration — Charles Dickens- A Tale of Two Cities-With Illustrations by H K Browne, 1859"
+      },
+      {
+        "src": "images/tale-of-two-cities/plate-3.jpg",
+        "caption": "Classic Illustration — Mr Lorry and Miss Pross guiltily destroy Dr Manette's workbench (Phiz)"
+      },
+      {
+        "src": "images/tale-of-two-cities/plate-4.jpg",
+        "caption": "Classic Illustration — T2C, The Double Recognition, by Phiz"
+      },
+      {
+        "src": "images/tale-of-two-cities/plate-5.jpg",
+        "caption": "Classic Illustration — T2C The Shoemaker, by Phiz"
+      }
+    ]
+  },
+  "moby-dick": {
+    "cover": {
+      "src": "images/moby-dick/cover.jpg",
+      "caption": "Classic Illustration — Rockwell Kent, The Whale, 1930"
+    },
+    "plates": [
+      {
+        "src": "images/moby-dick/cover.jpg",
+        "caption": "Classic Illustration — Rockwell Kent, The Whale, 1930"
+      },
+      {
+        "src": "images/moby-dick/plate-1.jpg",
+        "caption": "Classic Illustration — Moby Dick final chase"
+      },
+      {
+        "src": "images/moby-dick/plate-2.jpg",
+        "caption": "Classic Illustration — Moby Dick p510 illustration (cropped)"
+      },
+      {
+        "src": "images/moby-dick/plate-3.jpg",
+        "caption": "Classic Illustration — Moby Dick p91 illustration (cropped)"
+      },
+      {
+        "src": "images/moby-dick/plate-4.jpg",
+        "caption": "Classic Illustration — Moby Dick p91 illustration"
+      },
+      {
+        "src": "images/moby-dick/plate-5.jpg",
+        "caption": "Classic Illustration — Moby Dick Cropped"
+      }
+    ]
+  },
+  "crime-and-punishment": {
+    "cover": {
+      "src": "images/crime-and-punishment/cover.jpg",
+      "caption": "Classic Illustration — Grabar Crime and Punishment Sonya visiting Marmeladov 1894"
+    },
+    "plates": [
+      {
+        "src": "images/crime-and-punishment/cover.jpg",
+        "caption": "Classic Illustration — Grabar Crime and Punishment Sonya visiting Marmeladov 1894"
+      },
+      {
+        "src": "images/crime-and-punishment/plate-1.jpg",
+        "caption": "Classic Illustration — Karazin1"
+      },
+      {
+        "src": "images/crime-and-punishment/plate-2.jpg",
+        "caption": "Classic Illustration — Raskolnikov i meshanin 1881"
+      },
+      {
+        "src": "images/crime-and-punishment/plate-3.png",
+        "caption": "Classic Illustration — Crime and Punishment-1"
+      },
+      {
+        "src": "images/crime-and-punishment/plate-4.jpg",
+        "caption": "Classic Illustration — Cover of the first edition of Crime and Punishment"
+      },
+      {
+        "src": "images/crime-and-punishment/plate-5.jpg",
+        "caption": "Classic Illustration — Rock opera \"Crime and Punishment\" by Eduard Artemyev"
+      }
+    ]
+  },
+  "brothers-karamazov": {
+    "cover": {
+      "src": "images/brothers-karamazov/cover.jpg",
+      "caption": "Classic Illustration — Copeau Brothers Karamazov"
+    },
+    "plates": [
+      {
+        "src": "images/brothers-karamazov/cover.jpg",
+        "caption": "Classic Illustration — Copeau Brothers Karamazov"
+      },
+      {
+        "src": "images/brothers-karamazov/plate-1.jpg",
+        "caption": "Classic Illustration — Saint-Petersbourg, Tombe de Fyodor Dostoevsky dans le , Cimetière Tikhvine"
+      },
+      {
+        "src": "images/brothers-karamazov/plate-2.jpg",
+        "caption": "Classic Illustration — Dostoevsky 1872"
+      },
+      {
+        "src": "images/brothers-karamazov/plate-3.jpg",
+        "caption": "Classic Illustration — Dostoevsky Fyodor Mikhailovich LR"
+      }
+    ]
+  },
+  "anna-karenina": {
+    "cover": {
+      "src": "images/anna-karenina/cover.jpg",
+      "caption": "Classic Illustration — Anna Karenina Wrubel"
+    },
+    "plates": [
+      {
+        "src": "images/anna-karenina/cover.jpg",
+        "caption": "Classic Illustration — Anna Karenina Wrubel"
+      },
+      {
+        "src": "images/anna-karenina/plate-1.jpg",
+        "caption": "Classic Illustration — Anna Karenina - a novel (1919) (14578124148)"
+      },
+      {
+        "src": "images/anna-karenina/plate-2.jpg",
+        "caption": "Classic Illustration — Anna Karenina - a novel (1919) (14761583501)"
+      },
+      {
+        "src": "images/anna-karenina/plate-3.jpg",
+        "caption": "Classic Illustration — Anna Karenina - a novel (1919) (14578300897)"
+      },
+      {
+        "src": "images/anna-karenina/plate-4.jpg",
+        "caption": "Classic Illustration — Anna Karenina by H. Manizer"
+      },
+      {
+        "src": "images/anna-karenina/plate-5.jpg",
+        "caption": "Classic Illustration — Anna Karenina - a novel (1919) (14764760585)"
+      }
+    ]
+  },
+  "don-quixote": {
+    "cover": {
+      "src": "images/don-quixote/cover.jpg",
+      "caption": "Classic Illustration — Don Quixote 1"
+    },
+    "plates": [
+      {
+        "src": "images/don-quixote/cover.jpg",
+        "caption": "Classic Illustration — Don Quixote 1"
+      },
+      {
+        "src": "images/don-quixote/plate-1.jpg",
+        "caption": "Classic Illustration — Gustave Doré - Miguel de Cervantes - Don Quixote - Part 1 - Chapter 1 - Plate 1 \"A world o"
+      },
+      {
+        "src": "images/don-quixote/plate-2.jpg",
+        "caption": "Classic Illustration — Don Quixote and Sancho Panza Entertained by Basil and Quiteria MET DP318275"
+      },
+      {
+        "src": "images/don-quixote/plate-3.jpg",
+        "caption": "Classic Illustration — Don Quixote, by Gustave Doré"
+      },
+      {
+        "src": "images/don-quixote/plate-4.jpg",
+        "caption": "Classic Illustration — Don Quixote - Engravings by Gustave Doré"
+      },
+      {
+        "src": "images/don-quixote/plate-5.jpg",
+        "caption": "Classic Illustration — Don Quixote and Sancho Panza by Gustave Dore (92687408)"
+      }
+    ]
+  },
+  "count-of-monte-cristo": {
+    "cover": {
+      "src": "images/count-of-monte-cristo/cover.jpg",
+      "caption": "Classic Illustration — Le comte de Monte-Cristo - Jules Rouff"
+    },
+    "plates": [
+      {
+        "src": "images/count-of-monte-cristo/cover.jpg",
+        "caption": "Classic Illustration — Le comte de Monte-Cristo - Jules Rouff"
+      },
+      {
+        "src": "images/count-of-monte-cristo/plate-1.jpg",
+        "caption": "Classic Illustration — Jules Chéret - Le comte de Monte-Cristo (Alexandre Dumas)"
+      },
+      {
+        "src": "images/count-of-monte-cristo/plate-2.jpg",
+        "caption": "Classic Illustration — Jules Chéret - Le comte de Monte-Cristo (Alexandre Dumas) - Jules Rouff"
+      }
+    ]
+  },
+  "les-miserables": {
+    "cover": {
+      "src": "images/les-miserables/cover.jpg",
+      "caption": "Classic Illustration — Cosette-sweeping-les-miserables-emile-bayard-1862"
+    },
+    "plates": [
+      {
+        "src": "images/les-miserables/cover.jpg",
+        "caption": "Classic Illustration — Cosette-sweeping-les-miserables-emile-bayard-1862"
+      },
+      {
+        "src": "images/les-miserables/plate-1.jpg",
+        "caption": "Classic Illustration — Gavroche (Les Misérables)"
+      },
+      {
+        "src": "images/les-miserables/plate-2.jpg",
+        "caption": "Classic Illustration — Émile Bayard - Il lui ferma les yeux"
+      },
+      {
+        "src": "images/les-miserables/plate-3.jpg",
+        "caption": "Classic Illustration — Emile Bayard - Cosette"
+      },
+      {
+        "src": "images/les-miserables/plate-4.jpg",
+        "caption": "Classic Illustration — Émile Bayard - Cosette et la poupée"
+      },
+      {
+        "src": "images/les-miserables/plate-5.jpg",
+        "caption": "Classic Illustration — Émile Bayard - L'enlèvement de Cosette"
+      }
+    ]
+  },
+  "scarlet-letter": {
+    "cover": {
+      "src": "images/scarlet-letter/cover.jpg",
+      "caption": "Classic Illustration — Hester and Arthur Dimmesdale, Hugh Thomson - Scarlet Letter illustration"
+    },
+    "plates": [
+      {
+        "src": "images/scarlet-letter/cover.jpg",
+        "caption": "Classic Illustration — Hester and Arthur Dimmesdale, Hugh Thomson - Scarlet Letter illustration"
+      },
+      {
+        "src": "images/scarlet-letter/plate-1.png",
+        "caption": "Classic Illustration — Scarlet Letter - Illustration Logo"
+      },
+      {
+        "src": "images/scarlet-letter/plate-2.jpg",
+        "caption": "Classic Illustration — Hugues Merle - The Scarlet Letter - Walters 37172"
+      },
+      {
+        "src": "images/scarlet-letter/plate-3.jpg",
+        "caption": "Classic Illustration — Hugues Merle - The Scarlet Letter - Walters 37172 (2)"
+      }
+    ]
+  },
+  "emma": {
+    "cover": {
+      "src": "images/emma/cover.jpg",
+      "caption": "Classic Illustration — Emma-ch01 (I,1)"
+    },
+    "plates": [
+      {
+        "src": "images/emma/cover.jpg",
+        "caption": "Classic Illustration — Emma-ch01 (I,1)"
+      },
+      {
+        "src": "images/emma/plate-1.jpg",
+        "caption": "Classic Illustration — Image taken from page 379 of '(Emma. New edition.)' (11299328635) (cropped)"
+      },
+      {
+        "src": "images/emma/plate-2.jpg",
+        "caption": "Classic Illustration — Emma-Mr Woodhouse"
+      },
+      {
+        "src": "images/emma/plate-3.jpg",
+        "caption": "Classic Illustration — Emma-Mr Knightley"
+      },
+      {
+        "src": "images/emma/plate-4.jpg",
+        "caption": "Classic Illustration — Emma-frontispice (ch04)"
+      },
+      {
+        "src": "images/emma/plate-5.jpg",
+        "caption": "Classic Illustration — Emma-ch38A (III,2)"
+      }
+    ]
+  },
+  "robinson-crusoe": {
+    "cover": {
+      "src": "images/robinson-crusoe/cover.jpg",
+      "caption": "Classic Illustration — Robinson Crusoe Wyeth 1920"
+    },
+    "plates": [
+      {
+        "src": "images/robinson-crusoe/cover.jpg",
+        "caption": "Classic Illustration — Robinson Crusoe Wyeth 1920"
+      },
+      {
+        "src": "images/robinson-crusoe/plate-1.jpg",
+        "caption": "Classic Illustration — Robinson Crusoe Walter Paget 1896 344"
+      },
+      {
+        "src": "images/robinson-crusoe/plate-2.jpg",
+        "caption": "Classic Illustration — Robinson Crusoe Walter Paget 1896 110"
+      },
+      {
+        "src": "images/robinson-crusoe/plate-3.jpg",
+        "caption": "Classic Illustration — Robinson Crusoe Walter Paget 1896 237"
+      },
+      {
+        "src": "images/robinson-crusoe/plate-4.jpg",
+        "caption": "Classic Illustration — Robinson Crusoe Walter Paget 1896 053"
+      },
+      {
+        "src": "images/robinson-crusoe/plate-5.jpg",
+        "caption": "Classic Illustration — Robinson Crusoe Walter Paget 1896 177"
+      }
+    ]
+  },
+  "heart-of-darkness": {
+    "cover": {
+      "src": "images/heart-of-darkness/cover.jpg",
+      "caption": "Classic Illustration — Houghton EC9 C7638 902y (A) - Conrad, Heart of Darkness 1"
+    },
+    "plates": [
+      {
+        "src": "images/heart-of-darkness/cover.jpg",
+        "caption": "Classic Illustration — Houghton EC9 C7638 902y (A) - Conrad, Heart of Darkness 1"
+      },
+      {
+        "src": "images/heart-of-darkness/plate-1.jpg",
+        "caption": "Classic Illustration — Blackwood's Magazine - 1899 cover"
+      },
+      {
+        "src": "images/heart-of-darkness/plate-2.jpg",
+        "caption": "Classic Illustration — Edible Book Contest Heart of Darkness (Conrad)"
+      },
+      {
+        "src": "images/heart-of-darkness/plate-3.jpg",
+        "caption": "Classic Illustration — Joseph Conrad grave"
+      },
+      {
+        "src": "images/heart-of-darkness/plate-4.jpg",
+        "caption": "Classic Illustration — Joseph Wright - Frederick Augustus Conrad Muhlenberg - NPG.74.1 - National Portrait Galler"
+      },
+      {
+        "src": "images/heart-of-darkness/plate-5.jpg",
+        "caption": "Classic Illustration — Bust of Joseph Conrad, NPG London"
+      }
+    ]
+  },
+  "paradise-lost": {
+    "cover": {
+      "src": "images/paradise-lost/cover.jpg",
+      "caption": "Classic Illustration — GustaveDoreParadiseLostSatanProfile"
+    },
+    "plates": [
+      {
+        "src": "images/paradise-lost/cover.jpg",
+        "caption": "Classic Illustration — GustaveDoreParadiseLostSatanProfile"
+      },
+      {
+        "src": "images/paradise-lost/plate-1.jpg",
+        "caption": "Classic Illustration — Gustave Dore Satan's Despair"
+      },
+      {
+        "src": "images/paradise-lost/plate-2.jpg",
+        "caption": "Classic Illustration — Paradise Lost 12"
+      },
+      {
+        "src": "images/paradise-lost/plate-3.jpg",
+        "caption": "Classic Illustration — Paradise Lost 10"
+      },
+      {
+        "src": "images/paradise-lost/plate-4.jpg",
+        "caption": "Classic Illustration — Paradise Lost 24"
+      },
+      {
+        "src": "images/paradise-lost/plate-5.jpg",
+        "caption": "Classic Illustration — Paradise Lost 42"
+      }
+    ]
+  },
+  "shakespeare-king-lear": {
+    "cover": {
+      "src": "images/shakespeare-king-lear/cover.jpg",
+      "caption": "Classic Illustration — Edwin Austin Abbey King Lear, Act I, Scene I The Metropolitan Museum of Art"
+    },
+    "plates": [
+      {
+        "src": "images/shakespeare-king-lear/cover.jpg",
+        "caption": "Classic Illustration — Edwin Austin Abbey King Lear, Act I, Scene I The Metropolitan Museum of Art"
+      },
+      {
+        "src": "images/shakespeare-king-lear/plate-1.jpg",
+        "caption": "Classic Illustration — Benjamin West King Lear Act III scene 4"
+      },
+      {
+        "src": "images/shakespeare-king-lear/plate-2.jpg",
+        "caption": "Classic Illustration — 'King Lear' by Peter F. Rothermel, Dayton Art Institute"
+      },
+      {
+        "src": "images/shakespeare-king-lear/plate-3.jpg",
+        "caption": "Classic Illustration — King Lear by George Frederick Bensell"
+      },
+      {
+        "src": "images/shakespeare-king-lear/plate-4.jpg",
+        "caption": "Classic Illustration — King Lear and Cordelia (West, 1793)"
+      },
+      {
+        "src": "images/shakespeare-king-lear/plate-5.jpg",
+        "caption": "Classic Illustration — Benjamin West - King Lear - 77.58 - Detroit Institute of Arts"
+      }
+    ]
+  },
+  "shakespeare-othello": {
+    "cover": {
+      "src": "images/shakespeare-othello/cover.jpg",
+      "caption": "Classic Illustration — Unknown artist - Thomas Mead as Othello in 'Othello' - MM254 - University of Bristol Theat"
+    },
+    "plates": [
+      {
+        "src": "images/shakespeare-othello/cover.jpg",
+        "caption": "Classic Illustration — Unknown artist - Thomas Mead as Othello in 'Othello' - MM254 - University of Bristol Theat"
+      },
+      {
+        "src": "images/shakespeare-othello/plate-1.jpg",
+        "caption": "Classic Illustration — Frederick Richard Pickersgill - Othello and Desdemona"
+      },
+      {
+        "src": "images/shakespeare-othello/plate-2.jpg",
+        "caption": "Classic Illustration — Lovis Corinth Othello 1884"
+      },
+      {
+        "src": "images/shakespeare-othello/plate-3.jpg",
+        "caption": "Classic Illustration — Othello and Desdemona by Alexandre-Marie Colin"
+      },
+      {
+        "src": "images/shakespeare-othello/plate-4.jpg",
+        "caption": "Classic Illustration — Othello and Desdemona in Venice by Théodore Chassériau"
+      },
+      {
+        "src": "images/shakespeare-othello/plate-5.jpg",
+        "caption": "Classic Illustration — Henry Perronet Briggs - Ira Aldridge as Othello - Google Art Project"
+      }
+    ]
+  },
+  "shakespeare-tempest": {
+    "cover": {
+      "src": "images/shakespeare-tempest/cover.jpg",
+      "caption": "Classic Illustration — Arthur Rackham (Hudson) P86"
+    },
+    "plates": [
+      {
+        "src": "images/shakespeare-tempest/cover.jpg",
+        "caption": "Classic Illustration — Arthur Rackham (Hudson) P86"
+      },
+      {
+        "src": "images/shakespeare-tempest/plate-1.jpg",
+        "caption": "Classic Illustration — The Tempest-Rackham-0006"
+      },
+      {
+        "src": "images/shakespeare-tempest/plate-2.jpg",
+        "caption": "Classic Illustration — Tempest 1926-077"
+      },
+      {
+        "src": "images/shakespeare-tempest/plate-3.jpg",
+        "caption": "Classic Illustration — Tempest 1926-021"
+      },
+      {
+        "src": "images/shakespeare-tempest/plate-4.jpg",
+        "caption": "Classic Illustration — Tempest 1926-085"
+      },
+      {
+        "src": "images/shakespeare-tempest/plate-5.jpg",
+        "caption": "Classic Illustration — Tempest 1926-067"
+      }
+    ]
+  },
+  "chekhov-stories": {
+    "cover": {
+      "src": "images/chekhov-stories/cover.jpg",
+      "caption": "Classic Illustration — Anton Tschechow - Ölskizze von Lewitan"
+    },
+    "plates": [
+      {
+        "src": "images/chekhov-stories/cover.jpg",
+        "caption": "Classic Illustration — Anton Tschechow - Ölskizze von Lewitan"
+      },
+      {
+        "src": "images/chekhov-stories/plate-1.jpg",
+        "caption": "Classic Illustration — Anton Pavlovich Chekhov"
+      },
+      {
+        "src": "images/chekhov-stories/plate-2.jpg",
+        "caption": "Classic Illustration — Osip Braz - Anton Chekhov, 1898"
+      },
+      {
+        "src": "images/chekhov-stories/plate-3.jpg",
+        "caption": "Classic Illustration — Chekhov 1898 by Osip Braz"
+      },
+      {
+        "src": "images/chekhov-stories/plate-4.jpg",
+        "caption": "Classic Illustration — Anton Chekhov by Osip Braz (1898, GTG) FRAME"
+      },
+      {
+        "src": "images/chekhov-stories/plate-5.jpg",
+        "caption": "Classic Illustration — Anton Chekhov by Osip Braz (1898, GTG) detail"
+      }
+    ]
+  },
+  "aristotle-politics": {
+    "cover": {
+      "src": "images/aristotle-politics/cover.jpg",
+      "caption": "Classic Illustration — Aristotle Altemps Inv8575"
+    },
+    "plates": [
+      {
+        "src": "images/aristotle-politics/cover.jpg",
+        "caption": "Classic Illustration — Aristotle Altemps Inv8575"
+      },
+      {
+        "src": "images/aristotle-politics/plate-1.jpg",
+        "caption": "Classic Illustration — Rembrandt - Aristotle with a Bust of Homer - WGA19232"
+      },
+      {
+        "src": "images/aristotle-politics/plate-2.jpg",
+        "caption": "Classic Illustration — Portrait; bust of Aristotle. Wellcome M0005620"
+      },
+      {
+        "src": "images/aristotle-politics/plate-3.jpg",
+        "caption": "Classic Illustration — Aristotelis Valaoritis bust National Garden Athens, Greece"
+      },
+      {
+        "src": "images/aristotle-politics/plate-4.jpg",
+        "caption": "Classic Illustration — Bust of Aristotle 01"
+      },
+      {
+        "src": "images/aristotle-politics/plate-5.jpg",
+        "caption": "Classic Illustration — Aristotle with a Bust of Homer MET DP319026"
+      }
+    ]
+  },
+  "plato-symposium": {
+    "cover": {
+      "src": "images/plato-symposium/cover.jpg",
+      "caption": "Classic Illustration — Plato's Symposium - Anselm Feuerbach - Google Cultural Institute"
+    },
+    "plates": [
+      {
+        "src": "images/plato-symposium/cover.jpg",
+        "caption": "Classic Illustration — Plato's Symposium - Anselm Feuerbach - Google Cultural Institute"
+      },
+      {
+        "src": "images/plato-symposium/plate-1.jpg",
+        "caption": "Classic Illustration — 1869 Anselm Feuerbach Das Gastmahl des Plato, München, erste Fassung"
+      },
+      {
+        "src": "images/plato-symposium/plate-2.jpg",
+        "caption": "Classic Illustration — Anselm Feuerbach - Das Gastmahl des Plato - 813 - Staatliche Kunsthalle Karlsruhe"
+      },
+      {
+        "src": "images/plato-symposium/plate-3.jpg",
+        "caption": "Classic Illustration — Anselm Feuerbach - Das Gastmahl. Nach Platon (zweite Fassung) - Google Art Project"
+      },
+      {
+        "src": "images/plato-symposium/plate-4.jpg",
+        "caption": "Classic Illustration — Feuerbach symposium"
+      },
+      {
+        "src": "images/plato-symposium/plate-5.jpg",
+        "caption": "Classic Illustration — Anselm Feuerbach 002"
+      }
+    ]
+  },
+  "seneca-letters": {
+    "cover": {
+      "src": "images/seneca-letters/cover.jpg",
+      "caption": "Classic Illustration — Bust of Lucius Annaeus Seneca-Busts of philosophers in Sanssouci"
+    },
+    "plates": [
+      {
+        "src": "images/seneca-letters/cover.jpg",
+        "caption": "Classic Illustration — Bust of Lucius Annaeus Seneca-Busts of philosophers in Sanssouci"
+      },
+      {
+        "src": "images/seneca-letters/plate-1.jpg",
+        "caption": "Classic Illustration — Bust of Pseudo-Seneca, Italian c.1700, Albertinum, Dresden"
+      },
+      {
+        "src": "images/seneca-letters/plate-2.jpg",
+        "caption": "Classic Illustration — Bust of Pseudo-Seneca MET DP359039"
+      },
+      {
+        "src": "images/seneca-letters/plate-3.jpg",
+        "caption": "Classic Illustration — Bust of Pseudo-Seneca MET DT730"
+      },
+      {
+        "src": "images/seneca-letters/plate-4.jpg",
+        "caption": "Classic Illustration — Andries Vaillant Bust of Seneca engraving 1680"
+      },
+      {
+        "src": "images/seneca-letters/plate-5.jpg",
+        "caption": "Classic Illustration — Bust of Pseudo-Seneca MET rl1975.1.843.R"
+      }
+    ]
+  },
+  "hobbes-leviathan": {
+    "cover": {
+      "src": "images/hobbes-leviathan/cover.jpg",
+      "caption": "Classic Illustration — Leviathan frontispiece cropped British Museum"
+    },
+    "plates": [
+      {
+        "src": "images/hobbes-leviathan/cover.jpg",
+        "caption": "Classic Illustration — Leviathan frontispiece cropped British Museum"
+      },
+      {
+        "src": "images/hobbes-leviathan/plate-1.jpg",
+        "caption": "Classic Illustration — Leviathan frontispiece cropped British Library"
+      },
+      {
+        "src": "images/hobbes-leviathan/plate-2.jpg",
+        "caption": "Classic Illustration — Leviathan - Hobbes' Leviathan (1651), title page - BL"
+      },
+      {
+        "src": "images/hobbes-leviathan/plate-3.jpg",
+        "caption": "Classic Illustration — Leviathan frontispiece"
+      },
+      {
+        "src": "images/hobbes-leviathan/plate-4.jpg",
+        "caption": "Classic Illustration — Leviathan livre"
+      },
+      {
+        "src": "images/hobbes-leviathan/plate-5.jpg",
+        "caption": "Classic Illustration — Drawing of frontispiece of Leviathan"
+      }
+    ]
+  },
+  "rousseau-social-contract": {
+    "cover": {
+      "src": "images/rousseau-social-contract/cover.jpg",
+      "caption": "Classic Illustration — Allan Ramsay - Jean-Jacques Rousseau (1712 - 1778) - Google Art Project"
+    },
+    "plates": [
+      {
+        "src": "images/rousseau-social-contract/cover.jpg",
+        "caption": "Classic Illustration — Allan Ramsay - Jean-Jacques Rousseau (1712 - 1778) - Google Art Project"
+      },
+      {
+        "src": "images/rousseau-social-contract/plate-1.jpg",
+        "caption": "Classic Illustration — Allan Ramsay - Jean-Jacques Rousseau"
+      },
+      {
+        "src": "images/rousseau-social-contract/plate-2.jpg",
+        "caption": "Classic Illustration — Allan Ramsay (1713-1784) (after) - Jean-Jacques Rousseau (1712–1778) - 618105 - National T"
+      },
+      {
+        "src": "images/rousseau-social-contract/plate-3.jpg",
+        "caption": "Classic Illustration — Allan Ramsay - Jean-Jacques Rousseau (1712 - 1778) - Google Art Project (cropped)"
+      },
+      {
+        "src": "images/rousseau-social-contract/plate-4.jpg",
+        "caption": "Classic Illustration — Allan Ramsay - Jean-Jacques Rousseau (1712 - 1778) - NG 820 - National Galleries of Scotla"
+      },
+      {
+        "src": "images/rousseau-social-contract/plate-5.jpg",
+        "caption": "Classic Illustration — David Martin after Allan Ramsay, Jean Jacques Rousseau, 1766, NGA 119649"
+      }
+    ]
+  },
+  "kant-metaphysics-morals": {
+    "cover": {
+      "src": "images/kant-metaphysics-morals/cover.jpg",
+      "caption": "Classic Illustration — Immanuel Kant - Gemaelde 1"
+    },
+    "plates": [
+      {
+        "src": "images/kant-metaphysics-morals/cover.jpg",
+        "caption": "Classic Illustration — Immanuel Kant - Gemaelde 1"
+      },
+      {
+        "src": "images/kant-metaphysics-morals/plate-1.jpg",
+        "caption": "Classic Illustration — Immanuel Kant (1724-1804) engraving"
+      },
+      {
+        "src": "images/kant-metaphysics-morals/plate-2.jpg",
+        "caption": "Classic Illustration — Immanuel Kant portrait c1790"
+      },
+      {
+        "src": "images/kant-metaphysics-morals/plate-3.jpg",
+        "caption": "Classic Illustration — Immanuel Kant by Johann Christoph Frisch"
+      },
+      {
+        "src": "images/kant-metaphysics-morals/plate-4.jpg",
+        "caption": "Classic Illustration — Immanuel Kant (portrait)"
+      },
+      {
+        "src": "images/kant-metaphysics-morals/plate-5.jpg",
+        "caption": "Classic Illustration — Immanuel Kant"
+      }
+    ]
+  },
+  "nietzsche-beyond-good-evil": {
+    "cover": {
+      "src": "images/nietzsche-beyond-good-evil/cover.png",
+      "caption": "Classic Illustration — Portrait Bust of Friedrich Nietzsche (SM sgp1)"
+    },
+    "plates": [
+      {
+        "src": "images/nietzsche-beyond-good-evil/cover.png",
+        "caption": "Classic Illustration — Portrait Bust of Friedrich Nietzsche (SM sgp1)"
+      },
+      {
+        "src": "images/nietzsche-beyond-good-evil/plate-1.jpg",
+        "caption": "Classic Illustration — Nietzsche1882"
+      },
+      {
+        "src": "images/nietzsche-beyond-good-evil/plate-2.jpg",
+        "caption": "Classic Illustration — Portrait of Friedrich Nietzsche"
+      },
+      {
+        "src": "images/nietzsche-beyond-good-evil/plate-3.jpg",
+        "caption": "Classic Illustration — Léon Spilliaert - Ecce Homo (Portrait of Friedrich Nietzsche)"
+      },
+      {
+        "src": "images/nietzsche-beyond-good-evil/plate-4.jpg",
+        "caption": "Classic Illustration — Weimar, Museum Neues Weimar, Hans Olde, Friedrich Nietzsche auf dem Krankenbett"
+      },
+      {
+        "src": "images/nietzsche-beyond-good-evil/plate-5.jpg",
+        "caption": "Classic Illustration — Edvard Munch - Friedrich Nietzsche - MM.M.00254 - Munch Museum"
+      }
+    ]
+  },
+  "laozi-tao-te-ching": {
+    "cover": {
+      "src": "images/laozi-tao-te-ching/cover.jpg",
+      "caption": "Classic Illustration — Stone painting - Confucius meeting Laozi, the Han dynasty, Shandong Museum"
+    },
+    "plates": [
+      {
+        "src": "images/laozi-tao-te-ching/cover.jpg",
+        "caption": "Classic Illustration — Stone painting - Confucius meeting Laozi, the Han dynasty, Shandong Museum"
+      },
+      {
+        "src": "images/laozi-tao-te-ching/plate-1.jpg",
+        "caption": "Classic Illustration — Baby Laozi Qingyanggong Chengdu"
+      },
+      {
+        "src": "images/laozi-tao-te-ching/plate-2.jpg",
+        "caption": "Classic Illustration — Zhang Lu-Laozi Riding an Ox"
+      },
+      {
+        "src": "images/laozi-tao-te-ching/plate-3.jpg",
+        "caption": "Classic Illustration — Confucius and Laozi, fresco from a Western Han tomb of Dongping County, Shandong province,"
+      },
+      {
+        "src": "images/laozi-tao-te-ching/plate-4.jpg",
+        "caption": "Classic Illustration — Zhang Lu-Laozi Riding an Ox (cropped)"
+      },
+      {
+        "src": "images/laozi-tao-te-ching/plate-5.jpg",
+        "caption": "Classic Illustration — Laozi aus Bronze (2003), von Yungang Chen (chinesisch, geb. 1956) 2, Malkastenpark, Düssel"
+      }
+    ]
+  },
+  "confucius-analects": {
+    "cover": {
+      "src": "images/confucius-analects/cover.jpg",
+      "caption": "Classic Illustration — Cropped version of Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (1304433594"
+    },
+    "plates": [
+      {
+        "src": "images/confucius-analects/cover.jpg",
+        "caption": "Classic Illustration — Cropped version of Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (1304433594"
+      },
+      {
+        "src": "images/confucius-analects/plate-1.jpg",
+        "caption": "Classic Illustration — Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044335945)"
+      },
+      {
+        "src": "images/confucius-analects/plate-2.jpg",
+        "caption": "Classic Illustration — Portrait of Confucius by Michinobu Kano"
+      },
+      {
+        "src": "images/confucius-analects/plate-3.jpg",
+        "caption": "Classic Illustration — Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044361055)"
+      },
+      {
+        "src": "images/confucius-analects/plate-4.jpg",
+        "caption": "Classic Illustration — Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044702754)"
+      },
+      {
+        "src": "images/confucius-analects/plate-5.jpg",
+        "caption": "Classic Illustration — Confucius Portrait, Kongzi (Confucius) Family Mansion, Qufu (13044365375)"
+      }
+    ]
+  },
+  "sun-tzu-art-of-war": {
+    "cover": {
+      "src": "images/sun-tzu-art-of-war/cover.jpg",
+      "caption": "Classic Illustration — Enchoen27n3200"
+    },
+    "plates": [
+      {
+        "src": "images/sun-tzu-art-of-war/cover.jpg",
+        "caption": "Classic Illustration — Enchoen27n3200"
+      },
+      {
+        "src": "images/sun-tzu-art-of-war/plate-1.jpg",
+        "caption": "Classic Illustration — Bamboo book - closed - UCR"
+      },
+      {
+        "src": "images/sun-tzu-art-of-war/plate-2.jpg",
+        "caption": "Classic Illustration — 吴司马孙武"
+      },
+      {
+        "src": "images/sun-tzu-art-of-war/plate-3.jpg",
+        "caption": "Classic Illustration — Bamboo Slips with Text of Sunzi (9873600775)"
+      },
+      {
+        "src": "images/sun-tzu-art-of-war/plate-4.jpg",
+        "caption": "Classic Illustration — Bamboo book - binding - UCR"
+      },
+      {
+        "src": "images/sun-tzu-art-of-war/plate-5.jpg",
+        "caption": "Classic Illustration — Inscribed bamboo-slips of Art of War"
+      }
+    ]
+  },
+  "tocqueville-democracy": {
+    "cover": {
+      "src": "images/tocqueville-democracy/cover.jpg",
+      "caption": "Classic Illustration — Alexis de tocqueville"
+    },
+    "plates": [
+      {
+        "src": "images/tocqueville-democracy/cover.jpg",
+        "caption": "Classic Illustration — Alexis de tocqueville"
+      },
+      {
+        "src": "images/tocqueville-democracy/plate-1.jpg",
+        "caption": "Classic Illustration — Alexis de tocqueville cropped"
+      },
+      {
+        "src": "images/tocqueville-democracy/plate-2.jpg",
+        "caption": "Classic Illustration — Alexis de Tocqueville (Théodore Chassériau - Versailles)"
+      },
+      {
+        "src": "images/tocqueville-democracy/plate-3.jpg",
+        "caption": "Classic Illustration — Cléral de Tocqueville (cropped)"
+      },
+      {
+        "src": "images/tocqueville-democracy/plate-4.jpg",
+        "caption": "Classic Illustration — Cléral de Tocqueville"
+      },
+      {
+        "src": "images/tocqueville-democracy/plate-5.jpg",
+        "caption": "Classic Illustration — Portrait of Alexis de Tocqueville"
+      }
+    ]
+  },
+  "wollstonecraft-rights-woman": {
+    "cover": {
+      "src": "images/wollstonecraft-rights-woman/cover.jpg",
+      "caption": "Classic Illustration — Mary Wollstonecraft Tate portrait"
+    },
+    "plates": [
+      {
+        "src": "images/wollstonecraft-rights-woman/cover.jpg",
+        "caption": "Classic Illustration — Mary Wollstonecraft Tate portrait"
+      },
+      {
+        "src": "images/wollstonecraft-rights-woman/plate-1.jpg",
+        "caption": "Classic Illustration — Mary Wollstonecraft by John Opie (c. 1797)"
+      },
+      {
+        "src": "images/wollstonecraft-rights-woman/plate-2.png",
+        "caption": "Classic Illustration — Century Mag John Opie Wollstonecraft"
+      },
+      {
+        "src": "images/wollstonecraft-rights-woman/plate-3.jpg",
+        "caption": "Classic Illustration — Brooklyn Museum - Mary Wollstonecraft - Timothy Cole"
+      },
+      {
+        "src": "images/wollstonecraft-rights-woman/plate-4.jpg",
+        "caption": "Classic Illustration — Mary Wollstonecraft by John Opie from the National Portrait Gallery"
+      },
+      {
+        "src": "images/wollstonecraft-rights-woman/plate-5.jpg",
+        "caption": "Classic Illustration — MaryWollstonecraft"
+      }
+    ]
+  },
+  "herodotus-histories": {
+    "cover": {
+      "src": "images/herodotus-histories/cover.jpg",
+      "caption": "Classic Illustration — Bust of Herodotus in Palazzo Massimo (Rome)"
+    },
+    "plates": [
+      {
+        "src": "images/herodotus-histories/cover.jpg",
+        "caption": "Classic Illustration — Bust of Herodotus in Palazzo Massimo (Rome)"
+      },
+      {
+        "src": "images/herodotus-histories/plate-1.jpg",
+        "caption": "Classic Illustration — 2018 Cameron Gallery - Bust of Herodotus (clipping)"
+      },
+      {
+        "src": "images/herodotus-histories/plate-2.png",
+        "caption": "Classic Illustration — Herodotus-bust-noBG"
+      },
+      {
+        "src": "images/herodotus-histories/plate-3.jpg",
+        "caption": "Classic Illustration — Bust of Herodotus (8590559695)"
+      },
+      {
+        "src": "images/herodotus-histories/plate-4.jpg",
+        "caption": "Classic Illustration — 2018 Cameron Gallery - Bust of Herodotus"
+      },
+      {
+        "src": "images/herodotus-histories/plate-5.jpg",
+        "caption": "Classic Illustration — Bust of Herodotus-Ancient Roman busts in the Neues Museum"
+      }
+    ]
+  },
+  "thucydides-peloponnesian": {
+    "cover": {
+      "src": "images/thucydides-peloponnesian/cover.jpg",
+      "caption": "Classic Illustration — Thucydides-bust-cutout ROM"
+    },
+    "plates": [
+      {
+        "src": "images/thucydides-peloponnesian/cover.jpg",
+        "caption": "Classic Illustration — Thucydides-bust-cutout ROM"
+      },
+      {
+        "src": "images/thucydides-peloponnesian/plate-1.jpg",
+        "caption": "Classic Illustration — Thucydides pushkin02"
+      },
+      {
+        "src": "images/thucydides-peloponnesian/plate-2.jpg",
+        "caption": "Classic Illustration — Greece from the Coming of the Hellenes to AD. 14, page 165, Thucydides"
+      },
+      {
+        "src": "images/thucydides-peloponnesian/plate-3.jpg",
+        "caption": "Classic Illustration — Thucydides pushkin01"
+      },
+      {
+        "src": "images/thucydides-peloponnesian/plate-4.jpg",
+        "caption": "Classic Illustration — Thucydides, marble head, Roman copy, AM Corfu, Krfm23"
+      },
+      {
+        "src": "images/thucydides-peloponnesian/plate-5.jpg",
+        "caption": "Classic Illustration — Thucydides Mosaic from Jerash, Jordan, Roman, 3rd century CE at the Pergamon Museum in Ber"
+      }
+    ]
+  },
+  "franklin-autobiography": {
+    "cover": {
+      "src": "images/franklin-autobiography/cover.jpg",
+      "caption": "Classic Illustration — Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project"
+    },
+    "plates": [
+      {
+        "src": "images/franklin-autobiography/cover.jpg",
+        "caption": "Classic Illustration — Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project"
+      },
+      {
+        "src": "images/franklin-autobiography/plate-1.jpg",
+        "caption": "Classic Illustration — Benjamin Franklin after Joseph Siffred Duplessis"
+      },
+      {
+        "src": "images/franklin-autobiography/plate-2.jpg",
+        "caption": "Classic Illustration — Benjamin Franklin by Joseph Duplessis 1778"
+      },
+      {
+        "src": "images/franklin-autobiography/plate-3.jpg",
+        "caption": "Classic Illustration — Benjamin Franklin (1706–1790) MET DP312881"
+      },
+      {
+        "src": "images/franklin-autobiography/plate-4.jpg",
+        "caption": "Classic Illustration — Benjamin Franklin MET DP375103"
+      },
+      {
+        "src": "images/franklin-autobiography/plate-5.jpg",
+        "caption": "Classic Illustration — Benjamin Franklin - Joseph Siffrein Duplessis"
+      }
+    ]
+  },
+  "douglass-narrative": {
+    "cover": {
+      "src": "images/douglass-narrative/cover.jpg",
+      "caption": "Classic Illustration — Frederick Douglass (circa 1879)"
+    },
+    "plates": [
+      {
+        "src": "images/douglass-narrative/cover.jpg",
+        "caption": "Classic Illustration — Frederick Douglass (circa 1879)"
+      },
+      {
+        "src": "images/douglass-narrative/plate-1.png",
+        "caption": "Classic Illustration — Frederick Douglass icon"
+      },
+      {
+        "src": "images/douglass-narrative/plate-2.jpg",
+        "caption": "Classic Illustration — Frederick Douglass ambrotype (1856)"
+      },
+      {
+        "src": "images/douglass-narrative/plate-3.png",
+        "caption": "Classic Illustration — Frederick Douglass MET DT1144 Retouched by N-Shea"
+      },
+      {
+        "src": "images/douglass-narrative/plate-4.png",
+        "caption": "Classic Illustration — Frederick Douglass portrait photo"
+      },
+      {
+        "src": "images/douglass-narrative/plate-5.jpg",
+        "caption": "Classic Illustration — Frederick Douglass (1840s)"
+      }
+    ]
+  },
+  "washington-up-from-slavery": {
+    "cover": {
+      "src": "images/washington-up-from-slavery/cover.jpg",
+      "caption": "Classic Illustration — Booker T. Washington by Francis Benjamin Johnston, c. 1895"
+    },
+    "plates": [
+      {
+        "src": "images/washington-up-from-slavery/cover.jpg",
+        "caption": "Classic Illustration — Booker T. Washington by Francis Benjamin Johnston, c. 1895"
+      },
+      {
+        "src": "images/washington-up-from-slavery/plate-1.jpg",
+        "caption": "Classic Illustration — 'Portrait of Booker T. Washington' by Henry Ossawa Tanner, 1917. Oil on canvas"
+      },
+      {
+        "src": "images/washington-up-from-slavery/plate-2.jpg",
+        "caption": "Classic Illustration — Booker T Washington portrait"
+      },
+      {
+        "src": "images/washington-up-from-slavery/plate-3.jpg",
+        "caption": "Classic Illustration — Booker T. Washington sculpture at National Portrait Gallery IMG 4385"
+      },
+      {
+        "src": "images/washington-up-from-slavery/plate-4.jpg",
+        "caption": "Classic Illustration — Famous Living Americans - Booker T. Washington Signature"
+      },
+      {
+        "src": "images/washington-up-from-slavery/plate-5.jpg",
+        "caption": "Classic Illustration — Booker T. Washington, portrait bust in patined plaster"
+      }
+    ]
+  },
+  "thoreau-walden": {
+    "cover": {
+      "src": "images/thoreau-walden/cover.jpg",
+      "caption": "Classic Illustration — Benjamin D. Maxham - Henry David Thoreau - Restored"
+    },
+    "plates": [
+      {
+        "src": "images/thoreau-walden/cover.jpg",
+        "caption": "Classic Illustration — Benjamin D. Maxham - Henry David Thoreau - Restored"
+      },
+      {
+        "src": "images/thoreau-walden/plate-1.jpg",
+        "caption": "Classic Illustration — Henry David Thoreau, ca 1855 (PORTRAITS 247)"
+      },
+      {
+        "src": "images/thoreau-walden/plate-2.jpg",
+        "caption": "Classic Illustration — Henry David Thoreau by Gaspard"
+      },
+      {
+        "src": "images/thoreau-walden/plate-3.jpg",
+        "caption": "Classic Illustration — Benjamin D. Maxham - Henry David Thoreau - Restored - greyscale - straightened"
+      },
+      {
+        "src": "images/thoreau-walden/plate-4.png",
+        "caption": "Classic Illustration — Henry David Thoreau par Félix Vallotton - T11p385"
+      },
+      {
+        "src": "images/thoreau-walden/plate-5.png",
+        "caption": "Classic Illustration — Thoreau 1846 (1854) Map of Walden Pond"
+      }
+    ]
+  },
+  "faraday-candle": {
+    "cover": {
+      "src": "images/faraday-candle/cover.jpg",
+      "caption": "Classic Illustration — Thomas Phillips (1770-1845) - Michael Faraday - NPG 269 - National Portrait Gallery"
+    },
+    "plates": [
+      {
+        "src": "images/faraday-candle/cover.jpg",
+        "caption": "Classic Illustration — Thomas Phillips (1770-1845) - Michael Faraday - NPG 269 - National Portrait Gallery"
+      },
+      {
+        "src": "images/faraday-candle/plate-1.jpg",
+        "caption": "Classic Illustration — Portrait of Michael Faraday MET DP829484"
+      },
+      {
+        "src": "images/faraday-candle/plate-2.jpg",
+        "caption": "Classic Illustration — Michael Faraday sitting"
+      },
+      {
+        "src": "images/faraday-candle/plate-3.jpg",
+        "caption": "Classic Illustration — Michael Faraday sitting crop"
+      },
+      {
+        "src": "images/faraday-candle/plate-4.jpg",
+        "caption": "Classic Illustration — Portrait of Michael Faraday (1791-1867) Wellcome M0011250"
+      },
+      {
+        "src": "images/faraday-candle/plate-5.jpg",
+        "caption": "Classic Illustration — Portrait of Michael Faraday, by Drummond after Eddis Wellcome L0005470"
+      }
+    ]
+  },
+  "einstein-relativity": {
+    "cover": {
+      "src": "images/einstein-relativity/cover.jpg",
+      "caption": "Classic Illustration — Einstein 1921 by F Schmutzer - restoration"
+    },
+    "plates": [
+      {
+        "src": "images/einstein-relativity/cover.jpg",
+        "caption": "Classic Illustration — Einstein 1921 by F Schmutzer - restoration"
+      },
+      {
+        "src": "images/einstein-relativity/plate-1.jpg",
+        "caption": "Classic Illustration — Albert Einstein 1921 by F Schmutzer"
+      },
+      {
+        "src": "images/einstein-relativity/plate-2.jpg",
+        "caption": "Classic Illustration — Albert Einstein Head"
+      },
+      {
+        "src": "images/einstein-relativity/plate-3.jpg",
+        "caption": "Classic Illustration — Solvay conference 1927 Version2"
+      },
+      {
+        "src": "images/einstein-relativity/plate-4.jpg",
+        "caption": "Classic Illustration — Albert Einstein 1921"
+      },
+      {
+        "src": "images/einstein-relativity/plate-5.jpg",
+        "caption": "Classic Illustration — Einstein 1921 portrait2"
+      }
+    ]
+  }
+}

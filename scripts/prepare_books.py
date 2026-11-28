@@ -11,6 +11,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from a1_a2_books import A1_A2_BOOKS
+from a1_a2_v3_books import A1_A2_V3_BOOKS
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "public" / "data"
@@ -151,9 +152,48 @@ def parse_split_sections(path: Path, split_tag: str, prefix: str = "") -> list[d
     return sections
 
 
+def parse_gutenberg_txt(path: Path) -> list[dict]:
+    text = path.read_text(encoding="utf-8", errors="ignore").replace("\r\n", "\n")
+    start_m = re.search(r"\*\*\*\s*START OF (?:THE )?PROJECT GUTENBERG.*?\*\*\*", text, re.I)
+    end_m = re.search(r"\*\*\*\s*END OF (?:THE )?PROJECT GUTENBERG", text, re.I)
+    if start_m:
+        text = text[start_m.end():]
+    if end_m:
+        text = text[:end_m.start()]
+
+    heading_re = re.compile(r"^(?:CHAPTER|BOOK|PART|LECTURE|SECTION|PREFACE|INTRODUCTION)\s+[IVXLCDM\d]+[^\n]*$", re.M)
+    matches = list(heading_re.finditer(text))
+    chapters = []
+    if len(matches) >= 3:
+        for idx, m in enumerate(matches):
+            start = m.end()
+            end = matches[idx + 1].start() if idx + 1 < len(matches) else len(text)
+            body = text[start:end].strip()
+            paras = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", body) if len(p.strip()) > 25]
+            if len(paras) >= 2:
+                chapters.append({
+                    "id": f"ch-{len(chapters) + 1}",
+                    "title": re.sub(r"\s+", " ", m.group(0)).strip(),
+                    "paragraphs": paras,
+                })
+    if not chapters:
+        paras = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", text) if len(p.strip()) > 30]
+        chunk_size = 35
+        for i in range(0, len(paras), chunk_size):
+            chapters.append({
+                "id": f"ch-{len(chapters) + 1}",
+                "title": f"Section {len(chapters) + 1}",
+                "paragraphs": paras[i:i + chunk_size],
+            })
+    return chapters[:60]
+
+
 def load_raw_book_chapters(book_id: str) -> list[dict]:
     book_raw = RAW_DIR / book_id
+    gt_file = book_raw / "gutenberg.txt"
     order_file = book_raw / "_order.json"
+    if gt_file.exists() and not order_file.exists():
+        return parse_gutenberg_txt(gt_file)
     if not order_file.exists():
         return []
     files = json.loads(order_file.read_text(encoding="utf-8"))
@@ -356,6 +396,7 @@ def load_graded_full_book(book_id: str, level: str) -> list[dict]:
 
 BOOKS_DATA = [
     *A1_A2_BOOKS,
+    *A1_A2_V3_BOOKS,
     # --- Complete Graded B1 Books (No Excerpts) ---
     {
         "id": "alice-wonderland",
@@ -518,6 +559,12 @@ ILLUST_MANIFEST = (
     if ILLUST_MANIFEST_PATH.exists()
     else {}
 )
+V3_ILLUST_PATH = ROOT / "scripts" / "v3_illustrations_manifest.json"
+V3_ILLUST = (
+    json.loads(V3_ILLUST_PATH.read_text(encoding="utf-8"))
+    if V3_ILLUST_PATH.exists()
+    else {}
+)
 
 for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc in CANON_SPECS:
     chapters = load_raw_book_chapters(bid)
@@ -530,6 +577,129 @@ for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc
             if not chapters[target_idx].get("illustration"):
                 chapters[target_idx]["illustration"] = art["interior"]
 
+        FICTION_CATS = ("Fiction & Epic", "Fiction & Drama", "Fiction & Novel")
+        BOOKS_DATA.append({
+            "id": bid,
+            "title": title,
+            "author": author,
+            "cefr": cefr,
+            "toeflIbt": ibt,
+            "toeflItp": itp,
+            "estimatedPages": pages,
+            "estimatedTime": est_time,
+            "coverColor": color,
+            "coverImage": art["cover"]["src"] if art.get("cover") else None,
+            "isUnabridged": True,
+            "unabridgedType": "fiction" if cat in FICTION_CATS else "nonfiction",
+            "category": cat,
+            "canonSource": canon,
+            "description": desc,
+            "chapters": chapters,
+        })
+
+# --- V3 Expansion: 20 B1/B2 Graded Books + 40 Unabridged Fiction & Non-Fiction ---
+V3_GRADED_SPECS = [
+    ("b1-jungle-book", "The Jungle Book (Mowgli Stories)", "Rudyard Kipling", "B1", "42 - 71", "460 - 542", 140, "6 - 7 hours", "sky", "Classic Mowgli stories in clear B1 English with reported speech and adventure vocabulary."),
+    ("b1-treasure-island", "Treasure Island (Complete)", "Robert Louis Stevenson", "B1", "42 - 71", "460 - 542", 190, "8 - 10 hours", "sky", "Complete seafaring adventure novel with lively dialogue and phrasal verbs."),
+    ("b1-secret-garden", "The Secret Garden (Complete)", "Frances Hodgson Burnett", "B1", "42 - 71", "460 - 542", 210, "9 - 11 hours", "sky", "Beloved B1 classic about friendship, nature, and personal renewal."),
+    ("b1-black-beauty", "Black Beauty (Complete)", "Anna Sewell", "B1", "42 - 71", "460 - 542", 175, "8 - 9 hours", "sky", "First-person narrative classic teaching empathy, Passive Voice, and past habits."),
+    ("b1-wind-willows", "The Wind in the Willows (Complete)", "Kenneth Grahame", "B1", "42 - 71", "460 - 542", 180, "8 - 9 hours", "sky", "Charming riverside animal adventures with humorous dialogue and descriptive B1 prose."),
+    ("b1-heidi", "Heidi (Complete)", "Johanna Spyri", "B1", "42 - 71", "460 - 542", 200, "9 - 10 hours", "sky", "Heartwarming Swiss Alps story in clear B1 English."),
+    ("b1-anne-green-gables", "Anne of Green Gables (Complete)", "L. M. Montgomery", "B1", "42 - 71", "460 - 542", 240, "10 - 12 hours", "sky", "Expressive B1 classic with rich dialogue, relative clauses, and vivid imagination."),
+    ("b1-pinocchio", "The Adventures of Pinocchio (Complete)", "Carlo Collodi", "B1", "42 - 71", "460 - 542", 150, "6 - 7 hours", "sky", "Classic moral adventure with cause-and-effect dialogue and modals."),
+    ("b1-peter-pan", "Peter Pan (Peter and Wendy)", "J. M. Barrie", "B1", "42 - 71", "460 - 542", 160, "7 - 8 hours", "sky", "Imaginative Neverland classic featuring Second Conditionals and lively banter."),
+    ("b1-tom-sawyer", "The Adventures of Tom Sawyer (Complete)", "Mark Twain", "B1", "42 - 71", "460 - 542", 210, "9 - 11 hours", "sky", "American youth classic with colloquial dialogue and narrative humor."),
+    ("b2-sherlock-holmes", "The Adventures of Sherlock Holmes (12 Stories)", "Arthur Conan Doyle", "B2", "72 - 94", "543 - 626", 260, "12 - 14 hours", "amber", "Twelve classic detective stories rich in modals of deduction and layered dialogue."),
+    ("b2-hound-baskervilles", "The Hound of the Baskervilles (Complete)", "Arthur Conan Doyle", "B2", "72 - 94", "543 - 626", 180, "8 - 9 hours", "amber", "Atmospheric Sherlock Holmes mystery with complex sentences and forensic vocabulary."),
+    ("b2-time-machine", "The Time Machine (Complete)", "H. G. Wells", "B2", "72 - 94", "543 - 626", 100, "4.5 - 5.5 hours", "amber", "Foundational sci-fi novella with speculative prose and participial clauses."),
+    ("b2-war-worlds", "The War of the Worlds (Complete)", "H. G. Wells", "B2", "72 - 94", "543 - 626", 175, "8 - 9 hours", "amber", "Dramatic journalistic narrative of Martian invasion in rich B2 English."),
+    ("b2-around-world-80", "Around the World in 80 Days (Complete)", "Jules Verne", "B2", "72 - 94", "543 - 626", 195, "9 - 10 hours", "amber", "Fast-paced global race featuring chronological complexity and Third Conditionals."),
+    ("b2-20k-leagues", "Twenty Thousand Leagues Under the Seas (Complete)", "Jules Verne", "B2", "72 - 94", "543 - 626", 280, "13 - 15 hours", "amber", "Classic undersea expedition rich in marine science and descriptive prose."),
+    ("b2-dorian-gray", "The Picture of Dorian Gray (Complete)", "Oscar Wilde", "B2", "72 - 94", "543 - 626", 200, "9 - 11 jam", "amber", "Philosophical London novel famous for witty aphorisms and free indirect speech."),
+    ("b2-little-women", "Little Women (Complete)", "Louisa May Alcott", "B2", "72 - 94", "543 - 626", 320, "15 - 17 hours", "amber", "Multi-character family classic with varied narrative tenses and 19th-century idioms."),
+    ("b2-dracula", "Dracula (Complete Epistolary Novel)", "Bram Stoker", "B2", "72 - 94", "543 - 626", 340, "16 - 18 hours", "amber", "Epistolary Gothic masterpiece combining diaries, letters, and suspense."),
+    ("b2-great-gatsby", "The Great Gatsby (Complete)", "F. Scott Fitzgerald", "B2", "72 - 94", "543 - 626", 165, "7 - 8.5 hours", "amber", "Jazz Age classic rich in metaphor, irony, and retrospective Past Perfect."),
+]
+
+for bid, title, author, cefr, ibt, itp, pages, est_time, color, desc in V3_GRADED_SPECS:
+    chapters = load_raw_book_chapters(bid)
+    if chapters:
+        art = V3_ILLUST.get(bid, {})
+        plates = art.get("plates") or []
+        for idx, ch in enumerate(chapters):
+            if not ch.get("illustration") and plates:
+                p = plates[idx % len(plates)]
+                ch["illustration"] = {"src": p["src"], "caption": f"{p['caption']} ({ch['title']})"}
+        BOOKS_DATA.append({
+            "id": bid,
+            "title": title,
+            "author": author,
+            "cefr": cefr,
+            "toeflIbt": ibt,
+            "toeflItp": itp,
+            "estimatedPages": pages,
+            "estimatedTime": est_time,
+            "coverColor": color,
+            "coverImage": art["cover"]["src"] if art.get("cover") else None,
+            "isUnabridged": False,
+            "description": desc,
+            "chapters": chapters,
+        })
+
+V3_CANON_SPECS = [
+    # Unabridged Fiction (20)
+    ("jane-eyre", "Jane Eyre", "Charlotte Brontë", "C1", "95 - 110", "627 - 660", 450, "22 - 25 hours", "rose", "Fiction & Novel", "English Literary Canon", "Passionate first-person Bildungsroman on moral integrity and independence."),
+    ("wuthering-heights", "Wuthering Heights", "Emily Brontë", "C1", "95 - 115", "627 - 665", 330, "16 - 19 hours", "rose", "Fiction & Novel", "English Literary Canon", "Layered Gothic masterpiece set on the Yorkshire moors."),
+    ("great-expectations", "Great Expectations", "Charles Dickens", "C1", "95 - 110", "627 - 660", 440, "21 - 24 hours", "amber", "Fiction & Novel", "English Literary Canon", "Iconic Victorian tale of ambition, social class, and redemption."),
+    ("tale-of-two-cities", "A Tale of Two Cities", "Charles Dickens", "C1", "95 - 110", "627 - 660", 360, "17 - 20 hours", "rose", "Fiction & Novel", "English Literary Canon", "Historical drama of London and Paris during the French Revolution."),
+    ("moby-dick", "Moby-Dick; or, The Whale", "Herman Melville", "C1 - C2", "105 - 120", "645 - 677", 540, "28 - 34 hours", "sky", "Fiction & Epic", "Great Books; American Canon", "Monumental maritime epic of obsession, nature, and philosophical allegory."),
+    ("crime-and-punishment", "Crime and Punishment", "Fyodor Dostoevsky", "C1", "95 - 112", "627 - 660", 520, "26 - 30 hours", "rose", "Fiction & Novel", "World Literary Canon", "Deep psychological exploration of guilt, morality, and redemption."),
+    ("brothers-karamazov", "The Brothers Karamazov", "Fyodor Dostoevsky", "C1 - C2", "105 - 120", "645 - 677", 720, "36 - 44 hours", "rose", "Fiction & Novel", "Great Books; World Canon", "Philosophical novel on faith, doubt, free will, and family drama."),
+    ("anna-karenina", "Anna Karenina", "Leo Tolstoy", "C1", "95 - 112", "627 - 660", 750, "38 - 45 hours", "rose", "Fiction & Novel", "World Literary Canon", "Masterpiece of Russian realism exploring love, society, and conscience."),
+    ("don-quixote", "Don Quixote", "Miguel de Cervantes", "C1", "95 - 112", "627 - 660", 780, "38 - 46 hours", "amber", "Fiction & Novel", "Great Books; Lubbock's 100", "Foundational European novel contrasting chivalric idealism with reality."),
+    ("count-of-monte-cristo", "The Count of Monte Cristo", "Alexandre Dumas", "B2 - C1", "85 - 105", "580 - 635", 850, "40 - 48 hours", "amber", "Fiction & Novel", "French Literary Canon", "Sweeping tale of betrayal, patience, justice, and forgiveness."),
+    ("les-miserables", "Les Misérables", "Victor Hugo", "C1", "95 - 115", "627 - 665", 950, "45 - 55 hours", "rose", "Fiction & Novel", "World Literary Canon", "Epic of social justice, law, and mercy in 19th-century France."),
+    ("scarlet-letter", "The Scarlet Letter", "Nathaniel Hawthorne", "C1", "95 - 110", "627 - 660", 230, "11 - 13 hours", "rose", "Fiction & Novel", "American Literary Canon", "Symbolic drama of sin, conscience, and Puritan society."),
+    ("emma", "Emma", "Jane Austen", "C1", "95 - 110", "627 - 660", 390, "18 - 22 hours", "rose", "Fiction & Novel", "English Literary Canon", "Masterwork of free indirect discourse, social comedy, and self-knowledge."),
+    ("robinson-crusoe", "Robinson Crusoe", "Daniel Defoe", "B2 - C1", "85 - 100", "580 - 627", 280, "13 - 15 hours", "emerald", "Fiction & Novel", "Lubbock's 100", "Classic survival narrative of resourcefulness and reflection."),
+    ("heart-of-darkness", "Heart of Darkness", "Joseph Conrad", "C1 - C2", "105 - 118", "645 - 672", 110, "6 - 7.5 hours", "slate", "Fiction & Novel", "Modernist Canon", "Layered modernist novella probing colonialism and human darkness."),
+    ("paradise-lost", "Paradise Lost", "John Milton", "C2", "110 - 120", "655 - 677", 310, "18 - 22 hours", "indigo", "Fiction & Epic", "Great Books; Harvard Classics", "Grand English blank-verse epic of the Fall of Man."),
+    ("shakespeare-king-lear", "King Lear", "William Shakespeare", "C1 - C2", "105 - 120", "645 - 677", 130, "7 - 9 hours", "rose", "Fiction & Drama", "Great Books; Harvard Classics", "Monumental tragedy of power, filial loyalty, and suffering."),
+    ("shakespeare-othello", "Othello", "William Shakespeare", "C1 - C2", "105 - 120", "645 - 677", 120, "7 - 8.5 hours", "rose", "Fiction & Drama", "Great Books; Harvard Classics", "Intense tragedy of jealousy, rhetoric, and honor."),
+    ("shakespeare-tempest", "The Tempest", "William Shakespeare", "C1 - C2", "105 - 118", "645 - 672", 100, "5.5 - 7 hours", "sky", "Fiction & Drama", "Great Books; Harvard Classics", "Shakespeare's late romance on forgiveness, art, and reconciliation."),
+    ("chekhov-stories", "Selected Short Stories of Anton Chekhov", "Anton Chekhov", "B2 - C1", "85 - 105", "580 - 635", 260, "12 - 14 hours", "slate", "Fiction & Novel", "World Literary Canon", "Masterpieces of psychological realism and subtle subtext."),
+    # Unabridged Non-Fiction (20)
+    ("aristotle-politics", "Politics", "Aristotle", "C1", "95 - 112", "627 - 660", 310, "16 - 20 hours", "indigo", "Politics & Economics", "Great Books", "Classical treatise on citizenship, constitutional forms, and the polis."),
+    ("plato-symposium", "Symposium", "Plato", "B2 - C1", "85 - 105", "580 - 635", 90, "5 - 6 hours", "indigo", "Philosophy & Ethics", "Great Books", "Celebrated dialogue on love, beauty, and philosophical ascent."),
+    ("seneca-letters", "Letters from a Stoic", "Seneca", "B2 - C1", "85 - 105", "580 - 635", 280, "14 - 17 hours", "slate", "Philosophy & Ethics", "Harvard Classics; Loeb", "Practical Stoic letters on time, friendship, and tranquility."),
+    ("hobbes-leviathan", "Leviathan", "Thomas Hobbes", "C1 - C2", "105 - 118", "645 - 672", 480, "25 - 32 hours", "slate", "Politics & Economics", "Great Books", "Foundational work on the state of nature, sovereignty, and social contract."),
+    ("rousseau-social-contract", "The Social Contract", "Jean-Jacques Rousseau", "C1", "95 - 112", "627 - 660", 160, "8 - 10 hours", "indigo", "Politics & Economics", "Great Books", "Classic treatise on the general will, civic freedom, and political legitimacy."),
+    ("kant-metaphysics-morals", "Fundamental Principles of the Metaphysic of Morals", "Immanuel Kant", "C1 - C2", "105 - 120", "645 - 677", 110, "6.5 - 8.5 hours", "indigo", "Philosophy & Ethics", "Great Books; Harvard Classics", "Kant's landmark foundation of duty-based ethics and the categorical imperative."),
+    ("nietzsche-beyond-good-evil", "Beyond Good and Evil", "Friedrich Nietzsche", "C1 - C2", "105 - 120", "645 - 677", 210, "11 - 14 hours", "rose", "Philosophy & Ethics", "Modern Philosophical Canon", "Aphoristic critique of traditional morality and dogmatism."),
+    ("laozi-tao-te-ching", "Tao Te Ching", "Laozi", "B2 - C1", "85 - 105", "580 - 635", 70, "4 - 5 hours", "emerald", "Philosophy & Ethics", "Sacred Books of the East", "Poetic Eastern classic on harmony with the Tao, wu wei, and humility."),
+    ("confucius-analects", "The Analects", "Confucius", "B2 - C1", "85 - 105", "580 - 635", 130, "7 - 9 hours", "amber", "Philosophy & Ethics", "Harvard Classics; Lubbock's 100", "Foundational sayings on moral cultivation, filial piety, and wise governance."),
+    ("sun-tzu-art-of-war", "The Art of War", "Sun Tzu", "B2", "75 - 95", "550 - 626", 75, "3.5 - 4.5 hours", "rose", "Politics & Economics", "World Classic", "Timeless treatise on strategy, foresight, and leadership."),
+    ("tocqueville-democracy", "Democracy in America", "Alexis de Tocqueville", "C1", "95 - 112", "627 - 660", 580, "30 - 36 hours", "slate", "Politics & Economics", "Great Books", "Classic sociological study of equality, civil society, and democracy."),
+    ("wollstonecraft-rights-woman", "A Vindication of the Rights of Woman", "Mary Wollstonecraft", "C1", "95 - 112", "627 - 660", 220, "11 - 14 hours", "rose", "Essays & Thought", "Liberal & Feminist Canon", "Pioneering argument for rational education and equal rights."),
+    ("herodotus-histories", "The Histories", "Herodotus", "C1", "95 - 110", "627 - 660", 620, "32 - 38 hours", "amber", "Essays & Thought", "Great Books; Lubbock's 100", "The founding work of Western history chronicling the Greco-Persian Wars."),
+    ("thucydides-peloponnesian", "History of the Peloponnesian War", "Thucydides", "C1 - C2", "100 - 115", "635 - 665", 520, "28 - 34 hours", "slate", "Politics & Economics", "Great Books; Lubbock's 100", "Rigorous political history and realist analysis of war and power."),
+    ("franklin-autobiography", "The Autobiography of Benjamin Franklin", "Benjamin Franklin", "B2 - C1", "82 - 100", "560 - 627", 170, "8 - 10 hours", "amber", "Essays & Thought", "Harvard Classics", "Classic account of self-improvement, industry, and civic life."),
+    ("douglass-narrative", "Narrative of the Life of Frederick Douglass", "Frederick Douglass", "B2 - C1", "82 - 100", "560 - 627", 120, "5.5 - 7 hours", "slate", "Essays & Thought", "American Literary Canon", "Powerful memoir on literacy, human dignity, and the struggle for freedom."),
+    ("washington-up-from-slavery", "Up from Slavery", "Booker T. Washington", "B2", "75 - 92", "550 - 620", 210, "9 - 11 hours", "amber", "Essays & Thought", "American Canon", "Inspiring autobiography of education, perseverance, and community building."),
+    ("thoreau-walden", "Walden; or, Life in the Woods", "Henry David Thoreau", "C1", "95 - 112", "627 - 660", 280, "14 - 17 hours", "emerald", "Essays & Thought", "Harvard Classics", "Reflective classic on simple living, nature, and self-reliance."),
+    ("faraday-candle", "The Chemical History of a Candle", "Michael Faraday", "B2", "75 - 92", "550 - 620", 110, "5 - 6.5 hours", "emerald", "Science & Nature", "Harvard Classics", "Lucid scientific lectures explaining chemistry through a burning candle."),
+    ("einstein-relativity", "Relativity: The Special and General Theory", "Albert Einstein", "C1", "95 - 110", "627 - 660", 130, "7 - 9 hours", "sky", "Science & Nature", "Modern Science Canon", "Einstein's accessible explanation of space, time, and gravitation."),
+]
+
+for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc in V3_CANON_SPECS:
+    chapters = load_raw_book_chapters(bid)
+    if chapters:
+        art = V3_ILLUST.get(bid, {})
+        plates = art.get("plates") or []
+        for idx, ch in enumerate(chapters):
+            if not ch.get("illustration") and plates:
+                p = plates[idx % len(plates)]
+                ch["illustration"] = {"src": p["src"], "caption": f"{p['caption']} ({ch['title']})"}
         FICTION_CATS = ("Fiction & Epic", "Fiction & Drama", "Fiction & Novel")
         BOOKS_DATA.append({
             "id": bid,
@@ -564,6 +734,8 @@ def main():
         # Attach A1/A2/B1/B2 covers and per-chapter classic illustrations automatically
         if book["id"] in (
             "a1-folk-tales", "a1-andersen-tales", "aesop-fables", "a2-peter-rabbit",
+            "a1-everyday-stories", "a1-animal-stories", "a1-grimm-short",
+            "a2-arabian-nights", "a2-perrault-tales", "a2-peter-rabbit-vol2", "a2-robin-hood",
             "alice-wonderland", "christmas-carol", "wizard-of-oz",
             "jekyll-hyde", "call-of-the-wild", "o-henry-stories", "telltale-heart",
         ):
@@ -578,7 +750,7 @@ def main():
                     if ch1_img.exists():
                         book["coverImage"] = f"images/{book['id']}/ch-1.{ext}"
                         break
-            is_a1_a2 = book["id"] in ("a1-folk-tales", "a1-andersen-tales", "aesop-fables", "a2-peter-rabbit")
+            is_a1_a2 = book["id"].startswith(("a1-", "a2-", "aesop-"))
             cap_prefix = "Classic Storybook Illustration" if is_a1_a2 else "Classic Book Illustration"
             for ch in book["chapters"]:
                 if not ch.get("illustration"):

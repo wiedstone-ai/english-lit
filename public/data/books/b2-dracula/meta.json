@@ -1,0 +1,159 @@
+{
+  "id": "b2-dracula",
+  "title": "Dracula (Complete Epistolary Novel)",
+  "author": "Bram Stoker",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 340,
+  "estimatedTime": "16 - 18 hours",
+  "coverColor": "amber",
+  "coverImage": "images/b2-dracula/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Epistolary Gothic masterpiece combining diaries, letters, and suspense.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 5756
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 5533
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 5751
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 5869
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 3967
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 11570
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 12994
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 11940
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 7930
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 11834
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 7146
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 12837
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 12849
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 12387
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 11382
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 4638
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 11300
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 14018
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 11456
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 11920
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 6253
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 5507
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 11476
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 12698
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 12634
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 13331
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 15316
+    },
+    {
+      "id": "ch-28",
+      "title": "Note",
+      "wordCount": 350
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "b1-heidi",
+  "title": "Heidi (Complete)",
+  "author": "Johanna Spyri",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 200,
+  "estimatedTime": "9 - 10 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-heidi/cover.png",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Heartwarming Swiss Alps story in clear B1 English.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 3741
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 2155
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 2991
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 2747
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 2032
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 1518
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2362
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 1694
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 1043
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 1747
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 1109
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 1997
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 3103
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 2396
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 1472
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 1895
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1619
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 2371
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 1362
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 2773
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 1398
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 2790
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 4559
+    },
+    {
+      "id": "ch-24",
+      "title": "Part I",
+      "wordCount": 7
+    },
+    {
+      "id": "ch-25",
+      "title": "Part II",
+      "wordCount": 6
+    }
+  ]
+}

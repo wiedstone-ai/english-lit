@@ -1,0 +1,119 @@
+{
+  "id": "b2-dorian-gray",
+  "title": "The Picture of Dorian Gray (Complete)",
+  "author": "Oscar Wilde",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 200,
+  "estimatedTime": "9 - 11 jam",
+  "coverColor": "amber",
+  "coverImage": "images/b2-dorian-gray/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Philosophical London novel famous for witty aphorisms and free indirect speech.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 5020
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 5700
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 4485
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 5670
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 4444
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2868
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 4479
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 5359
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 3965
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 3284
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 7455
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 2824
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 2522
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 4616
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 3189
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 3154
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1812
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 3367
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 3636
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 1938
+    }
+  ]
+}

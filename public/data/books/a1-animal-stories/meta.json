@@ -1,0 +1,49 @@
+{
+  "id": "a1-animal-stories",
+  "title": "First Animal Stories (6 Short Tales)",
+  "author": "Litera Vocab / Classic Adaptation",
+  "cefr": "A1",
+  "toeflIbt": "< 20",
+  "toeflItp": "< 337",
+  "estimatedPages": 26,
+  "estimatedTime": "1 hour",
+  "coverColor": "emerald",
+  "coverImage": "images/a1-animal-stories/ch-1.png",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Six gentle animal stories in simple A1 English (Present Simple, no direct speech) with Indonesian translation.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. The Lost Puppy",
+      "wordCount": 72
+    },
+    {
+      "id": "ch-2",
+      "title": "2. The Clever Squirrel",
+      "wordCount": 73
+    },
+    {
+      "id": "ch-3",
+      "title": "3. The Blue Bird's Nest",
+      "wordCount": 72
+    },
+    {
+      "id": "ch-4",
+      "title": "4. Barnaby the Barn Owl",
+      "wordCount": 70
+    },
+    {
+      "id": "ch-5",
+      "title": "5. The Kind Dolphin",
+      "wordCount": 71
+    },
+    {
+      "id": "ch-6",
+      "title": "6. The Helpful Honeybee",
+      "wordCount": 60
+    }
+  ]
+}

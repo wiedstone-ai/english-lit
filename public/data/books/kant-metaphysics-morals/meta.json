@@ -1,0 +1,49 @@
+{
+  "id": "kant-metaphysics-morals",
+  "title": "Fundamental Principles of the Metaphysic of Morals",
+  "author": "Immanuel Kant",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 120",
+  "toeflItp": "645 - 677",
+  "estimatedPages": 110,
+  "estimatedTime": "6.5 - 8.5 hours",
+  "coverColor": "indigo",
+  "coverImage": "images/kant-metaphysics-morals/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Philosophy & Ethics",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Kant's landmark foundation of duty-based ethics and the categorical imperative.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Section 1",
+      "wordCount": 4975
+    },
+    {
+      "id": "ch-2",
+      "title": "Section 2",
+      "wordCount": 6431
+    },
+    {
+      "id": "ch-3",
+      "title": "Section 3",
+      "wordCount": 5635
+    },
+    {
+      "id": "ch-4",
+      "title": "Section 4",
+      "wordCount": 4563
+    },
+    {
+      "id": "ch-5",
+      "title": "Section 5",
+      "wordCount": 4680
+    },
+    {
+      "id": "ch-6",
+      "title": "Section 6",
+      "wordCount": 4777
+    }
+  ]
+}

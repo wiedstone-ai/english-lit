@@ -1,0 +1,49 @@
+{
+  "id": "shakespeare-tempest",
+  "title": "The Tempest",
+  "author": "William Shakespeare",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 118",
+  "toeflItp": "645 - 672",
+  "estimatedPages": 100,
+  "estimatedTime": "5.5 - 7 hours",
+  "coverColor": "sky",
+  "coverImage": "images/shakespeare-tempest/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Drama",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Shakespeare's late romance on forgiveness, art, and reconciliation.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Act I",
+      "wordCount": 4236
+    },
+    {
+      "id": "ch-2",
+      "title": "Act II",
+      "wordCount": 2068
+    },
+    {
+      "id": "ch-3",
+      "title": "Act III",
+      "wordCount": 2167
+    },
+    {
+      "id": "ch-4",
+      "title": "Act IV",
+      "wordCount": 1727
+    },
+    {
+      "id": "ch-5",
+      "title": "Act V",
+      "wordCount": 2457
+    },
+    {
+      "id": "ch-6",
+      "title": "Epilogue",
+      "wordCount": 131
+    }
+  ]
+}

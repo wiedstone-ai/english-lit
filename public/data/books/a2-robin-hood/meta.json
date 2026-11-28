@@ -1,0 +1,49 @@
+{
+  "id": "a2-robin-hood",
+  "title": "Robin Hood: Simple Adventures (A2 - 6 Episodes)",
+  "author": "Howard Pyle / Traditional",
+  "cefr": "A2",
+  "toeflIbt": "32 - 41",
+  "toeflItp": "380 - 459",
+  "estimatedPages": 70,
+  "estimatedTime": "3 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/a2-robin-hood/ch-1.png",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Six classic Robin Hood episodes in clear A2 English with direct speech and Indonesian translation per paragraph.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. How Robin Met Little John",
+      "wordCount": 151
+    },
+    {
+      "id": "ch-2",
+      "title": "2. The Golden Arrow Contest",
+      "wordCount": 144
+    },
+    {
+      "id": "ch-3",
+      "title": "3. Friar Tuck Joins the Band",
+      "wordCount": 145
+    },
+    {
+      "id": "ch-4",
+      "title": "4. Helping the Poor Knight",
+      "wordCount": 156
+    },
+    {
+      "id": "ch-5",
+      "title": "5. Maid Marian and the Rescue",
+      "wordCount": 143
+    },
+    {
+      "id": "ch-6",
+      "title": "6. The King Visits Sherwood",
+      "wordCount": 147
+    }
+  ]
+}

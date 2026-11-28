@@ -1,0 +1,49 @@
+{
+  "id": "laozi-tao-te-ching",
+  "title": "Tao Te Ching",
+  "author": "Laozi",
+  "cefr": "B2 - C1",
+  "toeflIbt": "85 - 105",
+  "toeflItp": "580 - 635",
+  "estimatedPages": 70,
+  "estimatedTime": "4 - 5 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/laozi-tao-te-ching/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Philosophy & Ethics",
+  "canonSource": "Sacred Books of the East",
+  "description": "Poetic Eastern classic on harmony with the Tao, wu wei, and humility.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Part I",
+      "wordCount": 10407
+    },
+    {
+      "id": "ch-2",
+      "title": "Was Taoism Older Than Laozi?",
+      "wordCount": 962
+    },
+    {
+      "id": "ch-3",
+      "title": "The Texts of the Tao Te Ching and Chuang-Tzŭ Shu, as Regards Their Authenticity and Genuineness, and the Arrangement of Them",
+      "wordCount": 1899
+    },
+    {
+      "id": "ch-4",
+      "title": "What Is the Meaning of the Name Tao? And the Chief Points of the Belief in Taoism",
+      "wordCount": 7413
+    },
+    {
+      "id": "ch-5",
+      "title": "Accounts of Laozi and Chuang-Tzŭ Given by Ssŭ-Ma Chʽien",
+      "wordCount": 1914
+    },
+    {
+      "id": "ch-6",
+      "title": "Preface by James Legge",
+      "wordCount": 2616
+    }
+  ]
+}

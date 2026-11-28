@@ -1,0 +1,44 @@
+{
+  "id": "shakespeare-king-lear",
+  "title": "King Lear",
+  "author": "William Shakespeare",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 120",
+  "toeflItp": "645 - 677",
+  "estimatedPages": 130,
+  "estimatedTime": "7 - 9 hours",
+  "coverColor": "rose",
+  "coverImage": "images/shakespeare-king-lear/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Drama",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Monumental tragedy of power, filial loyalty, and suffering.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Act I",
+      "wordCount": 3772
+    },
+    {
+      "id": "ch-2",
+      "title": "Act II",
+      "wordCount": 3902
+    },
+    {
+      "id": "ch-3",
+      "title": "Act III",
+      "wordCount": 3129
+    },
+    {
+      "id": "ch-4",
+      "title": "Act IV",
+      "wordCount": 4555
+    },
+    {
+      "id": "ch-5",
+      "title": "Act V",
+      "wordCount": 3049
+    }
+  ]
+}

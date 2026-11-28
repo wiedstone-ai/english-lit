@@ -1,0 +1,279 @@
+{
+  "id": "hobbes-leviathan",
+  "title": "Leviathan",
+  "author": "Thomas Hobbes",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 118",
+  "toeflItp": "645 - 672",
+  "estimatedPages": 480,
+  "estimatedTime": "25 - 32 hours",
+  "coverColor": "slate",
+  "coverImage": "images/hobbes-leviathan/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Politics & Economics",
+  "canonSource": "Great Books",
+  "description": "Foundational work on the state of nature, sovereignty, and social contract.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 691
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 2214
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 1874
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 3225
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 2567
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 3565
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 1229
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 4192
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 235
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 3119
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 2568
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 4515
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 1799
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 4177
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 4986
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 1570
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1710
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 3338
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 3924
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 3222
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 4090
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 4567
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 1712
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 2292
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 2895
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 7841
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 5604
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 3057
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 4040
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 6073
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 4211
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 1947
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 4161
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 4700
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 3049
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 6030
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 2956
+    },
+    {
+      "id": "ch-38",
+      "title": "XXXVIII",
+      "wordCount": 6104
+    },
+    {
+      "id": "ch-39",
+      "title": "XXXIX",
+      "wordCount": 942
+    },
+    {
+      "id": "ch-40",
+      "title": "XL",
+      "wordCount": 4162
+    },
+    {
+      "id": "ch-41",
+      "title": "XLI",
+      "wordCount": 2991
+    },
+    {
+      "id": "ch-42",
+      "title": "XLII",
+      "wordCount": 29029
+    },
+    {
+      "id": "ch-43",
+      "title": "XLIII",
+      "wordCount": 5798
+    },
+    {
+      "id": "ch-44",
+      "title": "XLIV",
+      "wordCount": 10139
+    },
+    {
+      "id": "ch-45",
+      "title": "XLV",
+      "wordCount": 8017
+    },
+    {
+      "id": "ch-46",
+      "title": "XLVI",
+      "wordCount": 7070
+    },
+    {
+      "id": "ch-47",
+      "title": "XLVII",
+      "wordCount": 3459
+    },
+    {
+      "id": "ch-48",
+      "title": "A Review, and Conclusion",
+      "wordCount": 3919
+    },
+    {
+      "id": "ch-49",
+      "title": "Part I",
+      "wordCount": 2
+    },
+    {
+      "id": "ch-50",
+      "title": "Part II",
+      "wordCount": 2
+    },
+    {
+      "id": "ch-51",
+      "title": "Part III",
+      "wordCount": 4
+    },
+    {
+      "id": "ch-52",
+      "title": "Part IV",
+      "wordCount": 5
+    }
+  ]
+}

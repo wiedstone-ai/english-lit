@@ -1,0 +1,154 @@
+{
+  "id": "b1-secret-garden",
+  "title": "The Secret Garden (Complete)",
+  "author": "Frances Hodgson Burnett",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 210,
+  "estimatedTime": "9 - 11 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-secret-garden/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Beloved B1 classic about friendship, nature, and personal renewal.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 1916
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 2780
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 1502
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 5471
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 2281
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2310
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2055
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 2796
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 3194
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 3867
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 2554
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 2658
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 4278
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 3820
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 4076
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 2452
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 2371
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 2288
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 3622
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 2610
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 3367
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 1672
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 4109
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 4059
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 2431
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 3143
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 5227
+    }
+  ]
+}

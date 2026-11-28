@@ -1,0 +1,79 @@
+{
+  "id": "b1-wind-willows",
+  "title": "The Wind in the Willows (Complete)",
+  "author": "Kenneth Grahame",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 180,
+  "estimatedTime": "8 - 9 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-wind-willows/cover.png",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Charming riverside animal adventures with humorous dialogue and descriptive B1 prose.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 4481
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 4423
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 4552
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 4832
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 5393
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 4605
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 3848
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 4957
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 6013
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 6090
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 6337
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 4883
+    }
+  ]
+}

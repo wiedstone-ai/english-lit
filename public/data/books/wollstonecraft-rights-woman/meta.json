@@ -1,0 +1,84 @@
+{
+  "id": "wollstonecraft-rights-woman",
+  "title": "A Vindication of the Rights of Woman",
+  "author": "Mary Wollstonecraft",
+  "cefr": "C1",
+  "toeflIbt": "95 - 112",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 220,
+  "estimatedTime": "11 - 14 hours",
+  "coverColor": "rose",
+  "coverImage": "images/wollstonecraft-rights-woman/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Essays & Thought",
+  "canonSource": "Liberal & Feminist Canon",
+  "description": "Pioneering argument for rational education and equal rights.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 2826
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 8367
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 5520
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 11328
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 16192
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2554
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 4218
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 4170
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 4537
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 1030
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 2128
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 9803
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 7166
+    }
+  ]
+}

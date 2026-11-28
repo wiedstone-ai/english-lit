@@ -1,0 +1,139 @@
+{
+  "id": "scarlet-letter",
+  "title": "The Scarlet Letter",
+  "author": "Nathaniel Hawthorne",
+  "cefr": "C1",
+  "toeflIbt": "95 - 110",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 230,
+  "estimatedTime": "11 - 13 hours",
+  "coverColor": "rose",
+  "coverImage": "images/scarlet-letter/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "American Literary Canon",
+  "description": "Symbolic drama of sin, conscience, and Puritan society.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 502
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 3527
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 3226
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 2394
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 3513
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 3511
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2521
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 3185
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 3563
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 3370
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 2486
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 3827
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 2990
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 2265
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 2318
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 2243
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 3311
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 2174
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 2444
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 3904
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 3176
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 3768
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 3116
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 2138
+    }
+  ]
+}

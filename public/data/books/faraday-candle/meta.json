@@ -1,0 +1,54 @@
+{
+  "id": "faraday-candle",
+  "title": "The Chemical History of a Candle",
+  "author": "Michael Faraday",
+  "cefr": "B2",
+  "toeflIbt": "75 - 92",
+  "toeflItp": "550 - 620",
+  "estimatedPages": 110,
+  "estimatedTime": "5 - 6.5 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/faraday-candle/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Science & Nature",
+  "canonSource": "Harvard Classics",
+  "description": "Lucid scientific lectures explaining chemistry through a burning candle.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "LECTURE VI.",
+      "wordCount": 22
+    },
+    {
+      "id": "ch-2",
+      "title": "LECTURE I.",
+      "wordCount": 5769
+    },
+    {
+      "id": "ch-3",
+      "title": "LECTURE II.",
+      "wordCount": 4909
+    },
+    {
+      "id": "ch-4",
+      "title": "LECTURE III.",
+      "wordCount": 5734
+    },
+    {
+      "id": "ch-5",
+      "title": "LECTURE IV.",
+      "wordCount": 5277
+    },
+    {
+      "id": "ch-6",
+      "title": "LECTURE V.",
+      "wordCount": 6087
+    },
+    {
+      "id": "ch-7",
+      "title": "LECTURE VI.",
+      "wordCount": 16581
+    }
+  ]
+}

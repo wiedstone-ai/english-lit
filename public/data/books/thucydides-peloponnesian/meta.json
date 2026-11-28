@@ -1,0 +1,154 @@
+{
+  "id": "thucydides-peloponnesian",
+  "title": "History of the Peloponnesian War",
+  "author": "Thucydides",
+  "cefr": "C1 - C2",
+  "toeflIbt": "100 - 115",
+  "toeflItp": "635 - 665",
+  "estimatedPages": 520,
+  "estimatedTime": "28 - 34 hours",
+  "coverColor": "slate",
+  "coverImage": "images/thucydides-peloponnesian/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Politics & Economics",
+  "canonSource": "Great Books; Lubbock's 100",
+  "description": "Rigorous political history and realist analysis of war and power.",
+  "chapters": [
+    {
+      "id": "ch-9",
+      "title": "I",
+      "wordCount": 5093
+    },
+    {
+      "id": "ch-10",
+      "title": "II",
+      "wordCount": 8672
+    },
+    {
+      "id": "ch-11",
+      "title": "III",
+      "wordCount": 5495
+    },
+    {
+      "id": "ch-12",
+      "title": "IV",
+      "wordCount": 5550
+    },
+    {
+      "id": "ch-13",
+      "title": "V",
+      "wordCount": 7755
+    },
+    {
+      "id": "ch-14",
+      "title": "VI",
+      "wordCount": 10394
+    },
+    {
+      "id": "ch-15",
+      "title": "VII",
+      "wordCount": 5971
+    },
+    {
+      "id": "ch-16",
+      "title": "VIII",
+      "wordCount": 8841
+    },
+    {
+      "id": "ch-17",
+      "title": "IX",
+      "wordCount": 10563
+    },
+    {
+      "id": "ch-18",
+      "title": "X",
+      "wordCount": 8058
+    },
+    {
+      "id": "ch-19",
+      "title": "XI",
+      "wordCount": 6149
+    },
+    {
+      "id": "ch-20",
+      "title": "XII",
+      "wordCount": 9093
+    },
+    {
+      "id": "ch-21",
+      "title": "XIII",
+      "wordCount": 6835
+    },
+    {
+      "id": "ch-22",
+      "title": "XIV",
+      "wordCount": 13402
+    },
+    {
+      "id": "ch-23",
+      "title": "XV",
+      "wordCount": 5544
+    },
+    {
+      "id": "ch-24",
+      "title": "XVI",
+      "wordCount": 13089
+    },
+    {
+      "id": "ch-25",
+      "title": "XVII",
+      "wordCount": 3055
+    },
+    {
+      "id": "ch-26",
+      "title": "XVIII",
+      "wordCount": 7787
+    },
+    {
+      "id": "ch-27",
+      "title": "XIX",
+      "wordCount": 6885
+    },
+    {
+      "id": "ch-28",
+      "title": "XX",
+      "wordCount": 10543
+    },
+    {
+      "id": "ch-29",
+      "title": "XXI",
+      "wordCount": 9438
+    },
+    {
+      "id": "ch-30",
+      "title": "XXII",
+      "wordCount": 2490
+    },
+    {
+      "id": "ch-31",
+      "title": "XXIII",
+      "wordCount": 9858
+    },
+    {
+      "id": "ch-32",
+      "title": "XXIV",
+      "wordCount": 8634
+    },
+    {
+      "id": "ch-33",
+      "title": "XXV",
+      "wordCount": 8226
+    },
+    {
+      "id": "ch-34",
+      "title": "XXVI",
+      "wordCount": 7635
+    },
+    {
+      "id": "ch-35",
+      "title": "Plans",
+      "wordCount": 12
+    }
+  ]
+}

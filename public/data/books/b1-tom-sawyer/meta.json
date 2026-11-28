@@ -1,0 +1,199 @@
+{
+  "id": "b1-tom-sawyer",
+  "title": "The Adventures of Tom Sawyer (Complete)",
+  "author": "Mark Twain",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 210,
+  "estimatedTime": "9 - 11 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-tom-sawyer/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "American youth classic with colloquial dialogue and narrative humor.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 2539
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 2003
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 2307
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 3539
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 1954
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 3687
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2007
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 1791
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 2261
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 2115
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 1529
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 1731
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 2545
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 2117
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 1730
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 3283
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1156
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 3020
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 838
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 1741
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 2155
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 1033
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 2026
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 424
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 2250
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 2733
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 1027
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 1153
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 2694
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 3174
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 3100
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 1056
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 3517
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 924
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 1903
+    },
+    {
+      "id": "ch-36",
+      "title": "Conclusion",
+      "wordCount": 125
+    }
+  ]
+}

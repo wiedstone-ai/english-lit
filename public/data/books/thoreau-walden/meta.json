@@ -1,0 +1,109 @@
+{
+  "id": "thoreau-walden",
+  "title": "Walden; or, Life in the Woods",
+  "author": "Henry David Thoreau",
+  "cefr": "C1",
+  "toeflIbt": "95 - 112",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 280,
+  "estimatedTime": "14 - 17 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/thoreau-walden/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Essays & Thought",
+  "canonSource": "Harvard Classics",
+  "description": "Reflective classic on simple living, nature, and self-reliance.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Baker Farm",
+      "wordCount": 2586
+    },
+    {
+      "id": "ch-2",
+      "title": "Brute Neighbors",
+      "wordCount": 4843
+    },
+    {
+      "id": "ch-3",
+      "title": "Conclusion",
+      "wordCount": 4677
+    },
+    {
+      "id": "ch-4",
+      "title": "Economy",
+      "wordCount": 25576
+    },
+    {
+      "id": "ch-5",
+      "title": "Former Inhabitants and Winter Visitors",
+      "wordCount": 4763
+    },
+    {
+      "id": "ch-6",
+      "title": "Higher Laws",
+      "wordCount": 4235
+    },
+    {
+      "id": "ch-7",
+      "title": "House-Warming",
+      "wordCount": 5743
+    },
+    {
+      "id": "ch-8",
+      "title": "Reading",
+      "wordCount": 3803
+    },
+    {
+      "id": "ch-9",
+      "title": "Solitude",
+      "wordCount": 3459
+    },
+    {
+      "id": "ch-10",
+      "title": "Sounds",
+      "wordCount": 5814
+    },
+    {
+      "id": "ch-11",
+      "title": "Spring",
+      "wordCount": 6676
+    },
+    {
+      "id": "ch-12",
+      "title": "The Bean-Field",
+      "wordCount": 3844
+    },
+    {
+      "id": "ch-13",
+      "title": "The Pond in Winter",
+      "wordCount": 5226
+    },
+    {
+      "id": "ch-14",
+      "title": "The Ponds",
+      "wordCount": 9225
+    },
+    {
+      "id": "ch-15",
+      "title": "The Village",
+      "wordCount": 2036
+    },
+    {
+      "id": "ch-16",
+      "title": "Visitors",
+      "wordCount": 4804
+    },
+    {
+      "id": "ch-17",
+      "title": "Where I Lived, and What I Lived For",
+      "wordCount": 6138
+    },
+    {
+      "id": "ch-18",
+      "title": "Winter Animals",
+      "wordCount": 3669
+    }
+  ]
+}

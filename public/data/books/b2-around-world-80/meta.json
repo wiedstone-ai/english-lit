@@ -1,0 +1,204 @@
+{
+  "id": "b2-around-world-80",
+  "title": "Around the World in 80 Days (Complete)",
+  "author": "Jules Verne",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 195,
+  "estimatedTime": "9 - 10 hours",
+  "coverColor": "amber",
+  "coverImage": "images/b2-around-world-80/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Fast-paced global race featuring chronological complexity and Third Conditionals.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 1491
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 1158
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 2020
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 975
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 952
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 1338
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 784
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 1109
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 1587
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 1586
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 2571
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 2116
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 2064
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 1964
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 1866
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 1642
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1765
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 1368
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 2117
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 1775
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 2607
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 2117
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 1963
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 1996
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 2039
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 1633
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 1978
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 2480
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 2167
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 2154
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 1872
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 1079
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 2519
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 986
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 1600
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 1086
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 984
+    }
+  ]
+}

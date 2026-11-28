@@ -1,0 +1,59 @@
+{
+  "id": "a1-everyday-stories",
+  "title": "Simple Everyday Stories for Beginners (8 Stories)",
+  "author": "Litera Vocab Editorial",
+  "cefr": "A1",
+  "toeflIbt": "< 20",
+  "toeflItp": "< 337",
+  "estimatedPages": 28,
+  "estimatedTime": "1 - 1.5 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/a1-everyday-stories/ch-1.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Eight simple everyday stories for A1 beginners (Present Simple, no direct speech) with Indonesian translation.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. Morning at Home",
+      "wordCount": 71
+    },
+    {
+      "id": "ch-2",
+      "title": "2. The New Bicycle",
+      "wordCount": 72
+    },
+    {
+      "id": "ch-3",
+      "title": "3. At the Fruit Market",
+      "wordCount": 68
+    },
+    {
+      "id": "ch-4",
+      "title": "4. A Rainy Afternoon",
+      "wordCount": 71
+    },
+    {
+      "id": "ch-5",
+      "title": "5. The School Library",
+      "wordCount": 75
+    },
+    {
+      "id": "ch-6",
+      "title": "6. Cooking Dinner Together",
+      "wordCount": 68
+    },
+    {
+      "id": "ch-7",
+      "title": "7. A Day at the Beach",
+      "wordCount": 70
+    },
+    {
+      "id": "ch-8",
+      "title": "8. Planting a Small Tree",
+      "wordCount": 75
+    }
+  ]
+}

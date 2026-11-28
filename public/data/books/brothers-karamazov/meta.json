@@ -1,0 +1,559 @@
+{
+  "id": "brothers-karamazov",
+  "title": "The Brothers Karamazov",
+  "author": "Fyodor Dostoevsky",
+  "cefr": "C1 - C2",
+  "toeflIbt": "105 - 120",
+  "toeflItp": "645 - 677",
+  "estimatedPages": 720,
+  "estimatedTime": "36 - 44 hours",
+  "coverColor": "rose",
+  "coverImage": "images/brothers-karamazov/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "Great Books; World Canon",
+  "description": "Philosophical novel on faith, doubt, free will, and family drama.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 5
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 3
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 2
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 1
+    },
+    {
+      "id": "ch-5",
+      "title": "Book V",
+      "wordCount": 3
+    },
+    {
+      "id": "ch-6",
+      "title": "Book VI",
+      "wordCount": 3
+    },
+    {
+      "id": "ch-7",
+      "title": "Book VII",
+      "wordCount": 1
+    },
+    {
+      "id": "ch-8",
+      "title": "Book VIII",
+      "wordCount": 1
+    },
+    {
+      "id": "ch-9",
+      "title": "Book IX",
+      "wordCount": 3
+    },
+    {
+      "id": "ch-10",
+      "title": "Book X",
+      "wordCount": 2
+    },
+    {
+      "id": "ch-11",
+      "title": "Book XI",
+      "wordCount": 1
+    },
+    {
+      "id": "ch-12",
+      "title": "Book XII",
+      "wordCount": 3
+    },
+    {
+      "id": "ch-13",
+      "title": "Chapter 1 1 1",
+      "wordCount": 1365
+    },
+    {
+      "id": "ch-14",
+      "title": "Chapter 1 1 2",
+      "wordCount": 1325
+    },
+    {
+      "id": "ch-15",
+      "title": "Chapter 1 1 3",
+      "wordCount": 2618
+    },
+    {
+      "id": "ch-16",
+      "title": "Chapter 1 1 4",
+      "wordCount": 3586
+    },
+    {
+      "id": "ch-17",
+      "title": "Chapter 1 1 5",
+      "wordCount": 3671
+    },
+    {
+      "id": "ch-18",
+      "title": "Chapter 1 2 1",
+      "wordCount": 1858
+    },
+    {
+      "id": "ch-19",
+      "title": "Chapter 1 2 2",
+      "wordCount": 3647
+    },
+    {
+      "id": "ch-20",
+      "title": "Chapter 1 2 3",
+      "wordCount": 3292
+    },
+    {
+      "id": "ch-21",
+      "title": "Chapter 1 2 4",
+      "wordCount": 3093
+    },
+    {
+      "id": "ch-22",
+      "title": "Chapter 1 2 5",
+      "wordCount": 3728
+    },
+    {
+      "id": "ch-23",
+      "title": "Chapter 1 2 6",
+      "wordCount": 4013
+    },
+    {
+      "id": "ch-24",
+      "title": "Chapter 1 2 7",
+      "wordCount": 3651
+    },
+    {
+      "id": "ch-25",
+      "title": "Chapter 1 2 8",
+      "wordCount": 3580
+    },
+    {
+      "id": "ch-26",
+      "title": "Chapter 1 3 1",
+      "wordCount": 2278
+    },
+    {
+      "id": "ch-27",
+      "title": "Chapter 1 3 2",
+      "wordCount": 1665
+    },
+    {
+      "id": "ch-28",
+      "title": "Chapter 1 3 3",
+      "wordCount": 3442
+    },
+    {
+      "id": "ch-29",
+      "title": "Chapter 1 3 4",
+      "wordCount": 3491
+    },
+    {
+      "id": "ch-30",
+      "title": "Chapter 1 3 5",
+      "wordCount": 3536
+    },
+    {
+      "id": "ch-31",
+      "title": "Chapter 1 3 6",
+      "wordCount": 2197
+    },
+    {
+      "id": "ch-32",
+      "title": "Chapter 1 3 7",
+      "wordCount": 2249
+    },
+    {
+      "id": "ch-33",
+      "title": "Chapter 1 3 8",
+      "wordCount": 3029
+    },
+    {
+      "id": "ch-34",
+      "title": "Chapter 1 3 9",
+      "wordCount": 2152
+    },
+    {
+      "id": "ch-35",
+      "title": "Chapter 1 3 10",
+      "wordCount": 4575
+    },
+    {
+      "id": "ch-36",
+      "title": "Chapter 1 3 11",
+      "wordCount": 3242
+    },
+    {
+      "id": "ch-37",
+      "title": "Chapter 2 4 1",
+      "wordCount": 4183
+    },
+    {
+      "id": "ch-38",
+      "title": "Chapter 2 4 2",
+      "wordCount": 2038
+    },
+    {
+      "id": "ch-39",
+      "title": "Chapter 2 4 3",
+      "wordCount": 1868
+    },
+    {
+      "id": "ch-40",
+      "title": "Chapter 2 4 4",
+      "wordCount": 2429
+    },
+    {
+      "id": "ch-41",
+      "title": "Chapter 2 4 5",
+      "wordCount": 4635
+    },
+    {
+      "id": "ch-42",
+      "title": "Chapter 2 4 6",
+      "wordCount": 3387
+    },
+    {
+      "id": "ch-43",
+      "title": "Chapter 2 4 7",
+      "wordCount": 4497
+    },
+    {
+      "id": "ch-44",
+      "title": "Chapter 2 5 1",
+      "wordCount": 4558
+    },
+    {
+      "id": "ch-45",
+      "title": "Chapter 2 5 2",
+      "wordCount": 2618
+    },
+    {
+      "id": "ch-46",
+      "title": "Chapter 2 5 3",
+      "wordCount": 3983
+    },
+    {
+      "id": "ch-47",
+      "title": "Chapter 2 5 4",
+      "wordCount": 5056
+    },
+    {
+      "id": "ch-48",
+      "title": "Chapter 2 5 5",
+      "wordCount": 9371
+    },
+    {
+      "id": "ch-49",
+      "title": "Chapter 2 5 6",
+      "wordCount": 4446
+    },
+    {
+      "id": "ch-50",
+      "title": "Chapter 2 5 7",
+      "wordCount": 3504
+    },
+    {
+      "id": "ch-51",
+      "title": "Chapter 2 6 1",
+      "wordCount": 6442
+    },
+    {
+      "id": "ch-52",
+      "title": "Chapter 2 6 2",
+      "wordCount": 9225
+    },
+    {
+      "id": "ch-53",
+      "title": "Chapter 2 6 3",
+      "wordCount": 6290
+    },
+    {
+      "id": "ch-54",
+      "title": "Chapter 3 7 1",
+      "wordCount": 5250
+    },
+    {
+      "id": "ch-55",
+      "title": "Chapter 3 7 2",
+      "wordCount": 2464
+    },
+    {
+      "id": "ch-56",
+      "title": "Chapter 3 7 3",
+      "wordCount": 8056
+    },
+    {
+      "id": "ch-57",
+      "title": "Chapter 3 7 4",
+      "wordCount": 2062
+    },
+    {
+      "id": "ch-58",
+      "title": "Chapter 3 8 1",
+      "wordCount": 4858
+    },
+    {
+      "id": "ch-59",
+      "title": "Chapter 3 8 2",
+      "wordCount": 3036
+    },
+    {
+      "id": "ch-60",
+      "title": "Chapter 3 8 3",
+      "wordCount": 4831
+    },
+    {
+      "id": "ch-61",
+      "title": "Chapter 3 8 4",
+      "wordCount": 2447
+    },
+    {
+      "id": "ch-62",
+      "title": "Chapter 3 8 5",
+      "wordCount": 6529
+    },
+    {
+      "id": "ch-63",
+      "title": "Chapter 3 8 6",
+      "wordCount": 3192
+    },
+    {
+      "id": "ch-64",
+      "title": "Chapter 3 8 7",
+      "wordCount": 6543
+    },
+    {
+      "id": "ch-65",
+      "title": "Chapter 3 8 8",
+      "wordCount": 5714
+    },
+    {
+      "id": "ch-66",
+      "title": "Chapter 3 9 1",
+      "wordCount": 2863
+    },
+    {
+      "id": "ch-67",
+      "title": "Chapter 3 9 2",
+      "wordCount": 2734
+    },
+    {
+      "id": "ch-68",
+      "title": "Chapter 3 9 3",
+      "wordCount": 3675
+    },
+    {
+      "id": "ch-69",
+      "title": "Chapter 3 9 4",
+      "wordCount": 3104
+    },
+    {
+      "id": "ch-70",
+      "title": "Chapter 3 9 5",
+      "wordCount": 4581
+    },
+    {
+      "id": "ch-71",
+      "title": "Chapter 3 9 6",
+      "wordCount": 3256
+    },
+    {
+      "id": "ch-72",
+      "title": "Chapter 3 9 7",
+      "wordCount": 4901
+    },
+    {
+      "id": "ch-73",
+      "title": "Chapter 3 9 8",
+      "wordCount": 3995
+    },
+    {
+      "id": "ch-74",
+      "title": "Chapter 3 9 9",
+      "wordCount": 1569
+    },
+    {
+      "id": "ch-75",
+      "title": "Chapter 4 10 1",
+      "wordCount": 2275
+    },
+    {
+      "id": "ch-76",
+      "title": "Chapter 4 10 2",
+      "wordCount": 2321
+    },
+    {
+      "id": "ch-77",
+      "title": "Chapter 4 10 3",
+      "wordCount": 3047
+    },
+    {
+      "id": "ch-78",
+      "title": "Chapter 4 10 4",
+      "wordCount": 3383
+    },
+    {
+      "id": "ch-79",
+      "title": "Chapter 4 10 5",
+      "wordCount": 6822
+    },
+    {
+      "id": "ch-80",
+      "title": "Chapter 4 10 6",
+      "wordCount": 2703
+    },
+    {
+      "id": "ch-81",
+      "title": "Chapter 4 10 7",
+      "wordCount": 1406
+    },
+    {
+      "id": "ch-82",
+      "title": "Chapter 4 11 1",
+      "wordCount": 4082
+    },
+    {
+      "id": "ch-83",
+      "title": "Chapter 4 11 2",
+      "wordCount": 4524
+    },
+    {
+      "id": "ch-84",
+      "title": "Chapter 4 11 3",
+      "wordCount": 2631
+    },
+    {
+      "id": "ch-85",
+      "title": "Chapter 4 11 4",
+      "wordCount": 6062
+    },
+    {
+      "id": "ch-86",
+      "title": "Chapter 4 11 5",
+      "wordCount": 2309
+    },
+    {
+      "id": "ch-87",
+      "title": "Chapter 4 11 6",
+      "wordCount": 4070
+    },
+    {
+      "id": "ch-88",
+      "title": "Chapter 4 11 7",
+      "wordCount": 3953
+    },
+    {
+      "id": "ch-89",
+      "title": "Chapter 4 11 8",
+      "wordCount": 6594
+    },
+    {
+      "id": "ch-90",
+      "title": "Chapter 4 11 9",
+      "wordCount": 8166
+    },
+    {
+      "id": "ch-91",
+      "title": "Chapter 4 11 10",
+      "wordCount": 2322
+    },
+    {
+      "id": "ch-92",
+      "title": "Chapter 4 12 1",
+      "wordCount": 2854
+    },
+    {
+      "id": "ch-93",
+      "title": "Chapter 4 12 2",
+      "wordCount": 3851
+    },
+    {
+      "id": "ch-94",
+      "title": "Chapter 4 12 3",
+      "wordCount": 2312
+    },
+    {
+      "id": "ch-95",
+      "title": "Chapter 4 12 4",
+      "wordCount": 4040
+    },
+    {
+      "id": "ch-96",
+      "title": "Chapter 4 12 5",
+      "wordCount": 4196
+    },
+    {
+      "id": "ch-97",
+      "title": "Chapter 4 12 6",
+      "wordCount": 4102
+    },
+    {
+      "id": "ch-98",
+      "title": "Chapter 4 12 7",
+      "wordCount": 2089
+    },
+    {
+      "id": "ch-99",
+      "title": "Chapter 4 12 8",
+      "wordCount": 4156
+    },
+    {
+      "id": "ch-100",
+      "title": "Chapter 4 12 9",
+      "wordCount": 4666
+    },
+    {
+      "id": "ch-101",
+      "title": "Chapter 4 12 10",
+      "wordCount": 1736
+    },
+    {
+      "id": "ch-102",
+      "title": "Chapter 4 12 11",
+      "wordCount": 2866
+    },
+    {
+      "id": "ch-103",
+      "title": "Chapter 4 12 12",
+      "wordCount": 3478
+    },
+    {
+      "id": "ch-104",
+      "title": "Chapter 4 12 13",
+      "wordCount": 3477
+    },
+    {
+      "id": "ch-105",
+      "title": "Chapter 4 12 14",
+      "wordCount": 2619
+    },
+    {
+      "id": "ch-106",
+      "title": "I",
+      "wordCount": 2255
+    },
+    {
+      "id": "ch-107",
+      "title": "II",
+      "wordCount": 3170
+    },
+    {
+      "id": "ch-108",
+      "title": "III",
+      "wordCount": 4101
+    }
+  ]
+}

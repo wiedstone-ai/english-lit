@@ -1,0 +1,79 @@
+{
+  "id": "b2-sherlock-holmes",
+  "title": "The Adventures of Sherlock Holmes (12 Stories)",
+  "author": "Arthur Conan Doyle",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 260,
+  "estimatedTime": "12 - 14 hours",
+  "coverColor": "amber",
+  "coverImage": "images/b2-sherlock-holmes/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Twelve classic detective stories rich in modals of deduction and layered dialogue.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "A Case of Identity",
+      "wordCount": 7056
+    },
+    {
+      "id": "ch-2",
+      "title": "A Scandal in Bohemia",
+      "wordCount": 8627
+    },
+    {
+      "id": "ch-3",
+      "title": "The Adventure of the Beryl Coronet",
+      "wordCount": 9747
+    },
+    {
+      "id": "ch-4",
+      "title": "The Adventure of the Blue Carbuncle",
+      "wordCount": 7937
+    },
+    {
+      "id": "ch-5",
+      "title": "The Adventure of the Copper Beeches",
+      "wordCount": 10032
+    },
+    {
+      "id": "ch-6",
+      "title": "The Adventure of the Engineer’s Thumb",
+      "wordCount": 8365
+    },
+    {
+      "id": "ch-7",
+      "title": "The Adventure of the Noble Bachelor",
+      "wordCount": 8210
+    },
+    {
+      "id": "ch-8",
+      "title": "The Adventure of the Speckled Band",
+      "wordCount": 9912
+    },
+    {
+      "id": "ch-9",
+      "title": "The Boscombe Valley Mystery",
+      "wordCount": 9704
+    },
+    {
+      "id": "ch-10",
+      "title": "The Five Orange Pips",
+      "wordCount": 7402
+    },
+    {
+      "id": "ch-11",
+      "title": "The Man with the Twisted Lip",
+      "wordCount": 9310
+    },
+    {
+      "id": "ch-12",
+      "title": "The Redheaded League",
+      "wordCount": 9224
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "id": "aristotle-politics",
+  "title": "Politics",
+  "author": "Aristotle",
+  "cefr": "C1",
+  "toeflIbt": "95 - 112",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 310,
+  "estimatedTime": "16 - 20 hours",
+  "coverColor": "indigo",
+  "coverImage": "images/aristotle-politics/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Politics & Economics",
+  "canonSource": "Great Books",
+  "description": "Classical treatise on citizenship, constitutional forms, and the polis.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "CHAPTER VI",
+      "wordCount": 753
+    },
+    {
+      "id": "ch-2",
+      "title": "CHAPTER VIII",
+      "wordCount": 1022
+    },
+    {
+      "id": "ch-3",
+      "title": "CHAPTER IX",
+      "wordCount": 1325
+    },
+    {
+      "id": "ch-4",
+      "title": "CHAPTER X",
+      "wordCount": 403
+    },
+    {
+      "id": "ch-5",
+      "title": "CHAPTER XI",
+      "wordCount": 873
+    },
+    {
+      "id": "ch-6",
+      "title": "CHAPTER XIII",
+      "wordCount": 1192
+    },
+    {
+      "id": "ch-7",
+      "title": "CHAPTER V",
+      "wordCount": 2098
+    },
+    {
+      "id": "ch-8",
+      "title": "CHAPTER VI",
+      "wordCount": 1712
+    },
+    {
+      "id": "ch-9",
+      "title": "CHAPTER VII",
+      "wordCount": 1537
+    },
+    {
+      "id": "ch-10",
+      "title": "CHAPTER VIII",
+      "wordCount": 1756
+    },
+    {
+      "id": "ch-11",
+      "title": "CHAPTER IX",
+      "wordCount": 2361
+    },
+    {
+      "id": "ch-12",
+      "title": "CHAPTER X",
+      "wordCount": 1048
+    },
+    {
+      "id": "ch-13",
+      "title": "CHAPTER XI",
+      "wordCount": 1189
+    },
+    {
+      "id": "ch-14",
+      "title": "CHAPTER XII",
+      "wordCount": 1001
+    },
+    {
+      "id": "ch-15",
+      "title": "CHAPTER I",
+      "wordCount": 978
+    },
+    {
+      "id": "ch-16",
+      "title": "CHAPTER III",
+      "wordCount": 577
+    },
+    {
+      "id": "ch-17",
+      "title": "CHAPTER IV",
+      "wordCount": 1376
+    },
+    {
+      "id": "ch-18",
+      "title": "CHAPTER V",
+      "wordCount": 690
+    },
+    {
+      "id": "ch-19",
+      "title": "CHAPTER VI",
+      "wordCount": 736
+    },
+    {
+      "id": "ch-20",
+      "title": "CHAPTER VII",
+      "wordCount": 380
+    },
+    {
+      "id": "ch-21",
+      "title": "CHAPTER IX",
+      "wordCount": 1136
+    },
+    {
+      "id": "ch-22",
+      "title": "CHAPTER XI",
+      "wordCount": 1366
+    },
+    {
+      "id": "ch-23",
+      "title": "CHAPTER XII",
+      "wordCount": 635
+    },
+    {
+      "id": "ch-24",
+      "title": "CHAPTER XIII",
+      "wordCount": 1833
+    },
+    {
+      "id": "ch-25",
+      "title": "CHAPTER XIV",
+      "wordCount": 978
+    },
+    {
+      "id": "ch-26",
+      "title": "CHAPTER XV",
+      "wordCount": 1219
+    },
+    {
+      "id": "ch-27",
+      "title": "CHAPTER XVI",
+      "wordCount": 1066
+    },
+    {
+      "id": "ch-28",
+      "title": "CHAPTER XVIII",
+      "wordCount": 209
+    },
+    {
+      "id": "ch-29",
+      "title": "CHAPTER II",
+      "wordCount": 531
+    },
+    {
+      "id": "ch-30",
+      "title": "CHAPTER III",
+      "wordCount": 592
+    },
+    {
+      "id": "ch-31",
+      "title": "CHAPTER IV",
+      "wordCount": 2149
+    },
+    {
+      "id": "ch-32",
+      "title": "CHAPTER V",
+      "wordCount": 313
+    },
+    {
+      "id": "ch-33",
+      "title": "CHAPTER VI",
+      "wordCount": 728
+    },
+    {
+      "id": "ch-34",
+      "title": "CHAPTER VII",
+      "wordCount": 328
+    },
+    {
+      "id": "ch-35",
+      "title": "CHAPTER VIII",
+      "wordCount": 656
+    },
+    {
+      "id": "ch-36",
+      "title": "CHAPTER IX",
+      "wordCount": 731
+    },
+    {
+      "id": "ch-37",
+      "title": "CHAPTER XI",
+      "wordCount": 1379
+    },
+    {
+      "id": "ch-38",
+      "title": "CHAPTER XII",
+      "wordCount": 506
+    },
+    {
+      "id": "ch-39",
+      "title": "CHAPTER XIII",
+      "wordCount": 768
+    },
+    {
+      "id": "ch-40",
+      "title": "CHAPTER XIV",
+      "wordCount": 1195
+    },
+    {
+      "id": "ch-41",
+      "title": "CHAPTER XV",
+      "wordCount": 1763
+    },
+    {
+      "id": "ch-42",
+      "title": "CHAPTER XVI",
+      "wordCount": 644
+    },
+    {
+      "id": "ch-43",
+      "title": "CHAPTER X",
+      "wordCount": 2313
+    },
+    {
+      "id": "ch-44",
+      "title": "CHAPTER XI",
+      "wordCount": 2462
+    },
+    {
+      "id": "ch-45",
+      "title": "CHAPTER XII",
+      "wordCount": 1155
+    },
+    {
+      "id": "ch-46",
+      "title": "CHAPTER I",
+      "wordCount": 597
+    },
+    {
+      "id": "ch-47",
+      "title": "CHAPTER VI",
+      "wordCount": 328
+    },
+    {
+      "id": "ch-48",
+      "title": "CHAPTER I",
+      "wordCount": 822
+    },
+    {
+      "id": "ch-49",
+      "title": "CHAPTER II",
+      "wordCount": 1141
+    },
+    {
+      "id": "ch-50",
+      "title": "CHAPTER IX",
+      "wordCount": 735
+    },
+    {
+      "id": "ch-51",
+      "title": "CHAPTER XIV",
+      "wordCount": 1491
+    },
+    {
+      "id": "ch-52",
+      "title": "CHAPTER III",
+      "wordCount": 806
+    },
+    {
+      "id": "ch-53",
+      "title": "CHAPTER VII",
+      "wordCount": 6754
+    }
+  ]
+}

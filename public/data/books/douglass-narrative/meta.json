@@ -1,0 +1,79 @@
+{
+  "id": "douglass-narrative",
+  "title": "Narrative of the Life of Frederick Douglass",
+  "author": "Frederick Douglass",
+  "cefr": "B2 - C1",
+  "toeflIbt": "82 - 100",
+  "toeflItp": "560 - 627",
+  "estimatedPages": 120,
+  "estimatedTime": "5.5 - 7 hours",
+  "coverColor": "slate",
+  "coverImage": "images/douglass-narrative/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Essays & Thought",
+  "canonSource": "American Literary Canon",
+  "description": "Powerful memoir on literacy, human dignity, and the struggle for freedom.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 2065
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 2035
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 1474
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 1590
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 1668
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 1290
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2471
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 1821
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 2055
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 12818
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 5286
+    },
+    {
+      "id": "ch-12",
+      "title": "Letter from Wendell Phillips, Esq.",
+      "wordCount": 1078
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "b2-war-worlds",
+  "title": "The War of the Worlds (Complete)",
+  "author": "H. G. Wells",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 175,
+  "estimatedTime": "8 - 9 hours",
+  "coverColor": "amber",
+  "coverImage": "images/b2-war-worlds/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Dramatic journalistic narrative of Martian invasion in rich B2 English.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 5
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 5
+    },
+    {
+      "id": "ch-3",
+      "title": "I",
+      "wordCount": 2231
+    },
+    {
+      "id": "ch-4",
+      "title": "II",
+      "wordCount": 1354
+    },
+    {
+      "id": "ch-5",
+      "title": "III",
+      "wordCount": 1024
+    },
+    {
+      "id": "ch-6",
+      "title": "IV",
+      "wordCount": 1133
+    },
+    {
+      "id": "ch-7",
+      "title": "V",
+      "wordCount": 1490
+    },
+    {
+      "id": "ch-8",
+      "title": "VI",
+      "wordCount": 841
+    },
+    {
+      "id": "ch-9",
+      "title": "VII",
+      "wordCount": 1326
+    },
+    {
+      "id": "ch-10",
+      "title": "VIII",
+      "wordCount": 985
+    },
+    {
+      "id": "ch-11",
+      "title": "IX",
+      "wordCount": 2159
+    },
+    {
+      "id": "ch-12",
+      "title": "X",
+      "wordCount": 2264
+    },
+    {
+      "id": "ch-13",
+      "title": "XI",
+      "wordCount": 2040
+    },
+    {
+      "id": "ch-14",
+      "title": "XII",
+      "wordCount": 3892
+    },
+    {
+      "id": "ch-15",
+      "title": "XIII",
+      "wordCount": 1790
+    },
+    {
+      "id": "ch-16",
+      "title": "XIV",
+      "wordCount": 3777
+    },
+    {
+      "id": "ch-17",
+      "title": "XV",
+      "wordCount": 2831
+    },
+    {
+      "id": "ch-18",
+      "title": "XVI",
+      "wordCount": 4440
+    },
+    {
+      "id": "ch-19",
+      "title": "XVII",
+      "wordCount": 3301
+    },
+    {
+      "id": "ch-20",
+      "title": "I",
+      "wordCount": 2618
+    },
+    {
+      "id": "ch-21",
+      "title": "II",
+      "wordCount": 3323
+    },
+    {
+      "id": "ch-22",
+      "title": "III",
+      "wordCount": 1962
+    },
+    {
+      "id": "ch-23",
+      "title": "IV",
+      "wordCount": 1620
+    },
+    {
+      "id": "ch-24",
+      "title": "V",
+      "wordCount": 968
+    },
+    {
+      "id": "ch-25",
+      "title": "VI",
+      "wordCount": 1258
+    },
+    {
+      "id": "ch-26",
+      "title": "VII",
+      "wordCount": 5756
+    },
+    {
+      "id": "ch-27",
+      "title": "VIII",
+      "wordCount": 3118
+    },
+    {
+      "id": "ch-28",
+      "title": "IX",
+      "wordCount": 1853
+    },
+    {
+      "id": "ch-29",
+      "title": "X",
+      "wordCount": 1382
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": "b1-anne-green-gables",
+  "title": "Anne of Green Gables (Complete)",
+  "author": "L. M. Montgomery",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 240,
+  "estimatedTime": "10 - 12 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-anne-green-gables/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Expressive B1 classic with rich dialogue, relative clauses, and vivid imagination.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 2962
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 5155
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 2265
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 2398
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 2202
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2023
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 1266
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 3062
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 2491
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 2600
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 1862
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 2131
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 1932
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 3201
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 5469
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 4147
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 2089
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 3566
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 4206
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 2318
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 3791
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 1532
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 2402
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 1599
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 3617
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 2755
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 2623
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 2920
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 3334
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 4446
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 2380
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 2794
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 3424
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 2626
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 1671
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 2007
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 2428
+    },
+    {
+      "id": "ch-38",
+      "title": "XXXVIII",
+      "wordCount": 3074
+    }
+  ]
+}

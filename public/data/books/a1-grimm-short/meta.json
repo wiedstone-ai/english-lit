@@ -1,0 +1,49 @@
+{
+  "id": "a1-grimm-short",
+  "title": "Grimm's Shortest Tales for Beginners (6 Tales)",
+  "author": "Brothers Grimm",
+  "cefr": "A1",
+  "toeflIbt": "< 20",
+  "toeflItp": "< 337",
+  "estimatedPages": 32,
+  "estimatedTime": "1.5 hours",
+  "coverColor": "emerald",
+  "coverImage": "images/a1-grimm-short/ch-1.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Six classic Brothers Grimm tales retold in simple A1 English (Present Simple, no direct speech) with Indonesian translation.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "1. The Elves and the Shoemaker",
+      "wordCount": 78
+    },
+    {
+      "id": "ch-2",
+      "title": "2. The Frog Prince",
+      "wordCount": 83
+    },
+    {
+      "id": "ch-3",
+      "title": "3. The Bremen Town Musicians",
+      "wordCount": 80
+    },
+    {
+      "id": "ch-4",
+      "title": "4. The Golden Goose",
+      "wordCount": 84
+    },
+    {
+      "id": "ch-5",
+      "title": "5. The Sweet Porridge",
+      "wordCount": 75
+    },
+    {
+      "id": "ch-6",
+      "title": "6. The Star Money",
+      "wordCount": 74
+    }
+  ]
+}

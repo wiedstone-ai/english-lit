@@ -1,0 +1,104 @@
+{
+  "id": "washington-up-from-slavery",
+  "title": "Up from Slavery",
+  "author": "Booker T. Washington",
+  "cefr": "B2",
+  "toeflIbt": "75 - 92",
+  "toeflItp": "550 - 620",
+  "estimatedPages": 210,
+  "estimatedTime": "9 - 11 hours",
+  "coverColor": "amber",
+  "coverImage": "images/washington-up-from-slavery/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Essays & Thought",
+  "canonSource": "American Canon",
+  "description": "Inspiring autobiography of education, perseverance, and community building.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 5231
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 4417
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 5051
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 3920
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 2652
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 3242
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 2739
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 3501
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 3367
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 3475
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 3188
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 4396
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 4748
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 4756
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 7082
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 5888
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 6302
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "sun-tzu-art-of-war",
+  "title": "The Art of War",
+  "author": "Sun Tzu",
+  "cefr": "B2",
+  "toeflIbt": "75 - 95",
+  "toeflItp": "550 - 626",
+  "estimatedPages": 75,
+  "estimatedTime": "3.5 - 4.5 hours",
+  "coverColor": "rose",
+  "coverImage": "images/sun-tzu-art-of-war/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Politics & Economics",
+  "canonSource": "World Classic",
+  "description": "Timeless treatise on strategy, foresight, and leadership.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Bibliography",
+      "wordCount": 818
+    },
+    {
+      "id": "ch-2",
+      "title": "I",
+      "wordCount": 601
+    },
+    {
+      "id": "ch-3",
+      "title": "II",
+      "wordCount": 592
+    },
+    {
+      "id": "ch-4",
+      "title": "III",
+      "wordCount": 676
+    },
+    {
+      "id": "ch-5",
+      "title": "IV",
+      "wordCount": 465
+    },
+    {
+      "id": "ch-6",
+      "title": "V",
+      "wordCount": 636
+    },
+    {
+      "id": "ch-7",
+      "title": "VI",
+      "wordCount": 1023
+    },
+    {
+      "id": "ch-8",
+      "title": "VII",
+      "wordCount": 887
+    },
+    {
+      "id": "ch-9",
+      "title": "VIII",
+      "wordCount": 412
+    },
+    {
+      "id": "ch-10",
+      "title": "IX",
+      "wordCount": 1192
+    },
+    {
+      "id": "ch-11",
+      "title": "X",
+      "wordCount": 963
+    },
+    {
+      "id": "ch-12",
+      "title": "XI",
+      "wordCount": 1848
+    },
+    {
+      "id": "ch-13",
+      "title": "XII",
+      "wordCount": 522
+    },
+    {
+      "id": "ch-14",
+      "title": "XIII",
+      "wordCount": 726
+    },
+    {
+      "id": "ch-15",
+      "title": "Sun Wu and His Book",
+      "wordCount": 5475
+    },
+    {
+      "id": "ch-16",
+      "title": "The Text of Sun Tzǔ",
+      "wordCount": 1098
+    },
+    {
+      "id": "ch-17",
+      "title": "The Commentators",
+      "wordCount": 2081
+    },
+    {
+      "id": "ch-18",
+      "title": "Appreciations of Sun Tzǔ",
+      "wordCount": 363
+    },
+    {
+      "id": "ch-19",
+      "title": "Apologies for War",
+      "wordCount": 1800
+    },
+    {
+      "id": "ch-20",
+      "title": "Preface by Lionel Giles",
+      "wordCount": 1015
+    }
+  ]
+}

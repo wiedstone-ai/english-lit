@@ -1,0 +1,199 @@
+{
+  "id": "b1-pinocchio",
+  "title": "The Adventures of Pinocchio (Complete)",
+  "author": "Carlo Collodi",
+  "cefr": "B1",
+  "toeflIbt": "42 - 71",
+  "toeflItp": "460 - 542",
+  "estimatedPages": 150,
+  "estimatedTime": "6 - 7 hours",
+  "coverColor": "sky",
+  "coverImage": "images/b1-pinocchio/cover.png",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Classic moral adventure with cause-and-effect dialogue and modals.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 599
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 651
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 1076
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 608
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 664
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 399
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 991
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 714
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 729
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 632
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 842
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 1264
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 937
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 1010
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 755
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 938
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 1427
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 1369
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 1020
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 806
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 702
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 880
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 1418
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 1747
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 818
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 765
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 1565
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 1405
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 1987
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 1240
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 1602
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 1503
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 2299
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 2088
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 1511
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 2872
+    }
+  ]
+}

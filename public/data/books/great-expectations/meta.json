@@ -1,0 +1,314 @@
+{
+  "id": "great-expectations",
+  "title": "Great Expectations",
+  "author": "Charles Dickens",
+  "cefr": "C1",
+  "toeflIbt": "95 - 110",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 440,
+  "estimatedTime": "21 - 24 hours",
+  "coverColor": "amber",
+  "coverImage": "images/great-expectations/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "English Literary Canon",
+  "description": "Iconic Victorian tale of ambition, social class, and redemption.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 1852
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 3511
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 2003
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 3446
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 4268
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 787
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 4107
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 4810
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 2704
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 2562
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 5395
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 2258
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 2891
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 841
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 4350
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 1944
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 3400
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 5107
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 5824
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 3214
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 1804
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 5015
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 3231
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 2355
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 3039
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 2886
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 3067
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 2477
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 4967
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 3394
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 2172
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 2274
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 2731
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 2362
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 3102
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 2562
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 2869
+    },
+    {
+      "id": "ch-38",
+      "title": "XXXVIII",
+      "wordCount": 4911
+    },
+    {
+      "id": "ch-39",
+      "title": "XXXIX",
+      "wordCount": 4987
+    },
+    {
+      "id": "ch-40",
+      "title": "XL",
+      "wordCount": 5318
+    },
+    {
+      "id": "ch-41",
+      "title": "XLI",
+      "wordCount": 2189
+    },
+    {
+      "id": "ch-42",
+      "title": "XLII",
+      "wordCount": 3133
+    },
+    {
+      "id": "ch-43",
+      "title": "XLIII",
+      "wordCount": 1991
+    },
+    {
+      "id": "ch-44",
+      "title": "XLIV",
+      "wordCount": 2913
+    },
+    {
+      "id": "ch-45",
+      "title": "XLV",
+      "wordCount": 3009
+    },
+    {
+      "id": "ch-46",
+      "title": "XLVI",
+      "wordCount": 3033
+    },
+    {
+      "id": "ch-47",
+      "title": "XLVII",
+      "wordCount": 2596
+    },
+    {
+      "id": "ch-48",
+      "title": "XLVIII",
+      "wordCount": 2762
+    },
+    {
+      "id": "ch-49",
+      "title": "XLIX",
+      "wordCount": 3618
+    },
+    {
+      "id": "ch-50",
+      "title": "L",
+      "wordCount": 1530
+    },
+    {
+      "id": "ch-51",
+      "title": "LI",
+      "wordCount": 3017
+    },
+    {
+      "id": "ch-52",
+      "title": "LII",
+      "wordCount": 2052
+    },
+    {
+      "id": "ch-53",
+      "title": "LIII",
+      "wordCount": 5328
+    },
+    {
+      "id": "ch-54",
+      "title": "LIV",
+      "wordCount": 5797
+    },
+    {
+      "id": "ch-55",
+      "title": "LV",
+      "wordCount": 2887
+    },
+    {
+      "id": "ch-56",
+      "title": "LVI",
+      "wordCount": 2210
+    },
+    {
+      "id": "ch-57",
+      "title": "LVII",
+      "wordCount": 4955
+    },
+    {
+      "id": "ch-58",
+      "title": "LVIII",
+      "wordCount": 3113
+    },
+    {
+      "id": "ch-59",
+      "title": "LIX",
+      "wordCount": 1479
+    }
+  ]
+}

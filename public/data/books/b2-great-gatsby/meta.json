@@ -1,0 +1,64 @@
+{
+  "id": "b2-great-gatsby",
+  "title": "The Great Gatsby (Complete)",
+  "author": "F. Scott Fitzgerald",
+  "cefr": "B2",
+  "toeflIbt": "72 - 94",
+  "toeflItp": "543 - 626",
+  "estimatedPages": 165,
+  "estimatedTime": "7 - 8.5 hours",
+  "coverColor": "amber",
+  "coverImage": "images/b2-great-gatsby/cover.jpg",
+  "isUnabridged": false,
+  "unabridgedType": null,
+  "category": null,
+  "canonSource": null,
+  "description": "Jazz Age classic rich in metaphor, irony, and retrospective Past Perfect.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 6096
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 4422
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 5915
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 5646
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 4414
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 4186
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 9151
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 4693
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 5384
+    }
+  ]
+}

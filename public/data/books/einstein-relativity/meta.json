@@ -1,0 +1,34 @@
+{
+  "id": "einstein-relativity",
+  "title": "Relativity: The Special and General Theory",
+  "author": "Albert Einstein",
+  "cefr": "C1",
+  "toeflIbt": "95 - 110",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 130,
+  "estimatedTime": "7 - 9 hours",
+  "coverColor": "sky",
+  "coverImage": "images/einstein-relativity/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Science & Nature",
+  "canonSource": "Modern Science Canon",
+  "description": "Einstein's accessible explanation of space, time, and gravitation.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "PART I",
+      "wordCount": 12636
+    },
+    {
+      "id": "ch-2",
+      "title": "PART II",
+      "wordCount": 11068
+    },
+    {
+      "id": "ch-3",
+      "title": "PART III",
+      "wordCount": 6981
+    }
+  ]
+}

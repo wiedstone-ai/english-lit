@@ -1,0 +1,214 @@
+{
+  "id": "jane-eyre",
+  "title": "Jane Eyre",
+  "author": "Charlotte Brontë",
+  "cefr": "C1",
+  "toeflIbt": "95 - 110",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 450,
+  "estimatedTime": "22 - 25 hours",
+  "coverColor": "rose",
+  "coverImage": "images/jane-eyre/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "English Literary Canon",
+  "description": "Passionate first-person Bildungsroman on moral integrity and independence.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "I",
+      "wordCount": 1965
+    },
+    {
+      "id": "ch-2",
+      "title": "II",
+      "wordCount": 2788
+    },
+    {
+      "id": "ch-3",
+      "title": "III",
+      "wordCount": 3240
+    },
+    {
+      "id": "ch-4",
+      "title": "IV",
+      "wordCount": 5881
+    },
+    {
+      "id": "ch-5",
+      "title": "V",
+      "wordCount": 5048
+    },
+    {
+      "id": "ch-6",
+      "title": "VI",
+      "wordCount": 2927
+    },
+    {
+      "id": "ch-7",
+      "title": "VII",
+      "wordCount": 3607
+    },
+    {
+      "id": "ch-8",
+      "title": "VIII",
+      "wordCount": 3022
+    },
+    {
+      "id": "ch-9",
+      "title": "IX",
+      "wordCount": 3283
+    },
+    {
+      "id": "ch-10",
+      "title": "X",
+      "wordCount": 4417
+    },
+    {
+      "id": "ch-11",
+      "title": "XI",
+      "wordCount": 6565
+    },
+    {
+      "id": "ch-12",
+      "title": "XII",
+      "wordCount": 4228
+    },
+    {
+      "id": "ch-13",
+      "title": "XIII",
+      "wordCount": 4097
+    },
+    {
+      "id": "ch-14",
+      "title": "XIV",
+      "wordCount": 5020
+    },
+    {
+      "id": "ch-15",
+      "title": "XV",
+      "wordCount": 5095
+    },
+    {
+      "id": "ch-16",
+      "title": "XVI",
+      "wordCount": 3813
+    },
+    {
+      "id": "ch-17",
+      "title": "XVII",
+      "wordCount": 8235
+    },
+    {
+      "id": "ch-18",
+      "title": "XVIII",
+      "wordCount": 5960
+    },
+    {
+      "id": "ch-19",
+      "title": "XIX",
+      "wordCount": 3828
+    },
+    {
+      "id": "ch-20",
+      "title": "XX",
+      "wordCount": 5919
+    },
+    {
+      "id": "ch-21",
+      "title": "XXI",
+      "wordCount": 8920
+    },
+    {
+      "id": "ch-22",
+      "title": "XXII",
+      "wordCount": 2937
+    },
+    {
+      "id": "ch-23",
+      "title": "XXIII",
+      "wordCount": 4024
+    },
+    {
+      "id": "ch-24",
+      "title": "XXIV",
+      "wordCount": 7311
+    },
+    {
+      "id": "ch-25",
+      "title": "XXV",
+      "wordCount": 5070
+    },
+    {
+      "id": "ch-26",
+      "title": "XXVI",
+      "wordCount": 4326
+    },
+    {
+      "id": "ch-27",
+      "title": "XXVII",
+      "wordCount": 11324
+    },
+    {
+      "id": "ch-28",
+      "title": "XXVIII",
+      "wordCount": 6992
+    },
+    {
+      "id": "ch-29",
+      "title": "XXIX",
+      "wordCount": 4607
+    },
+    {
+      "id": "ch-30",
+      "title": "XXX",
+      "wordCount": 3776
+    },
+    {
+      "id": "ch-31",
+      "title": "XXXI",
+      "wordCount": 3152
+    },
+    {
+      "id": "ch-32",
+      "title": "XXXII",
+      "wordCount": 4653
+    },
+    {
+      "id": "ch-33",
+      "title": "XXXIII",
+      "wordCount": 4872
+    },
+    {
+      "id": "ch-34",
+      "title": "XXXIV",
+      "wordCount": 9385
+    },
+    {
+      "id": "ch-35",
+      "title": "XXXV",
+      "wordCount": 4383
+    },
+    {
+      "id": "ch-36",
+      "title": "XXXVI",
+      "wordCount": 3989
+    },
+    {
+      "id": "ch-37",
+      "title": "XXXVII",
+      "wordCount": 7552
+    },
+    {
+      "id": "ch-38",
+      "title": "XXXVIII",
+      "wordCount": 1847
+    },
+    {
+      "id": "ch-39",
+      "title": "Note to the Third Edition",
+      "wordCount": 92
+    }
+  ]
+}

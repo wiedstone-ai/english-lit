@@ -1,0 +1,259 @@
+{
+  "id": "tale-of-two-cities",
+  "title": "A Tale of Two Cities",
+  "author": "Charles Dickens",
+  "cefr": "C1",
+  "toeflIbt": "95 - 110",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 360,
+  "estimatedTime": "17 - 20 hours",
+  "coverColor": "rose",
+  "coverImage": "images/tale-of-two-cities/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Novel",
+  "canonSource": "English Literary Canon",
+  "description": "Historical drama of London and Paris during the French Revolution.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book the First",
+      "wordCount": 3
+    },
+    {
+      "id": "ch-2",
+      "title": "Book the Second",
+      "wordCount": 3
+    },
+    {
+      "id": "ch-3",
+      "title": "Book the Third",
+      "wordCount": 5
+    },
+    {
+      "id": "ch-4",
+      "title": "I",
+      "wordCount": 1015
+    },
+    {
+      "id": "ch-5",
+      "title": "II",
+      "wordCount": 2067
+    },
+    {
+      "id": "ch-6",
+      "title": "III",
+      "wordCount": 1646
+    },
+    {
+      "id": "ch-7",
+      "title": "IV",
+      "wordCount": 4466
+    },
+    {
+      "id": "ch-8",
+      "title": "V",
+      "wordCount": 4228
+    },
+    {
+      "id": "ch-9",
+      "title": "VI",
+      "wordCount": 4174
+    },
+    {
+      "id": "ch-10",
+      "title": "I",
+      "wordCount": 2494
+    },
+    {
+      "id": "ch-11",
+      "title": "II",
+      "wordCount": 2432
+    },
+    {
+      "id": "ch-12",
+      "title": "III",
+      "wordCount": 4942
+    },
+    {
+      "id": "ch-13",
+      "title": "IV",
+      "wordCount": 2288
+    },
+    {
+      "id": "ch-14",
+      "title": "V",
+      "wordCount": 2175
+    },
+    {
+      "id": "ch-15",
+      "title": "VI",
+      "wordCount": 4651
+    },
+    {
+      "id": "ch-16",
+      "title": "VII",
+      "wordCount": 3356
+    },
+    {
+      "id": "ch-17",
+      "title": "VIII",
+      "wordCount": 1869
+    },
+    {
+      "id": "ch-18",
+      "title": "IX",
+      "wordCount": 4124
+    },
+    {
+      "id": "ch-19",
+      "title": "X",
+      "wordCount": 2982
+    },
+    {
+      "id": "ch-20",
+      "title": "XI",
+      "wordCount": 1428
+    },
+    {
+      "id": "ch-21",
+      "title": "XII",
+      "wordCount": 2615
+    },
+    {
+      "id": "ch-22",
+      "title": "XIII",
+      "wordCount": 1851
+    },
+    {
+      "id": "ch-23",
+      "title": "XIV",
+      "wordCount": 3977
+    },
+    {
+      "id": "ch-24",
+      "title": "XV",
+      "wordCount": 4259
+    },
+    {
+      "id": "ch-25",
+      "title": "XVI",
+      "wordCount": 3898
+    },
+    {
+      "id": "ch-26",
+      "title": "XVII",
+      "wordCount": 1923
+    },
+    {
+      "id": "ch-27",
+      "title": "XVIII",
+      "wordCount": 2453
+    },
+    {
+      "id": "ch-28",
+      "title": "XIX",
+      "wordCount": 2810
+    },
+    {
+      "id": "ch-29",
+      "title": "XX",
+      "wordCount": 1352
+    },
+    {
+      "id": "ch-30",
+      "title": "XXI",
+      "wordCount": 4341
+    },
+    {
+      "id": "ch-31",
+      "title": "XXII",
+      "wordCount": 2062
+    },
+    {
+      "id": "ch-32",
+      "title": "XXIII",
+      "wordCount": 2653
+    },
+    {
+      "id": "ch-33",
+      "title": "XXIV",
+      "wordCount": 4466
+    },
+    {
+      "id": "ch-34",
+      "title": "I",
+      "wordCount": 4278
+    },
+    {
+      "id": "ch-35",
+      "title": "II",
+      "wordCount": 2525
+    },
+    {
+      "id": "ch-36",
+      "title": "III",
+      "wordCount": 1747
+    },
+    {
+      "id": "ch-37",
+      "title": "IV",
+      "wordCount": 2160
+    },
+    {
+      "id": "ch-38",
+      "title": "V",
+      "wordCount": 2307
+    },
+    {
+      "id": "ch-39",
+      "title": "VI",
+      "wordCount": 2527
+    },
+    {
+      "id": "ch-40",
+      "title": "VII",
+      "wordCount": 1879
+    },
+    {
+      "id": "ch-41",
+      "title": "VIII",
+      "wordCount": 4765
+    },
+    {
+      "id": "ch-42",
+      "title": "IX",
+      "wordCount": 4733
+    },
+    {
+      "id": "ch-43",
+      "title": "X",
+      "wordCount": 5840
+    },
+    {
+      "id": "ch-44",
+      "title": "XI",
+      "wordCount": 1475
+    },
+    {
+      "id": "ch-45",
+      "title": "XII",
+      "wordCount": 3237
+    },
+    {
+      "id": "ch-46",
+      "title": "XIII",
+      "wordCount": 4441
+    },
+    {
+      "id": "ch-47",
+      "title": "XIV",
+      "wordCount": 4702
+    },
+    {
+      "id": "ch-48",
+      "title": "XV",
+      "wordCount": 2258
+    }
+  ]
+}

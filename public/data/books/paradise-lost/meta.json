@@ -1,0 +1,79 @@
+{
+  "id": "paradise-lost",
+  "title": "Paradise Lost",
+  "author": "John Milton",
+  "cefr": "C2",
+  "toeflIbt": "110 - 120",
+  "toeflItp": "655 - 677",
+  "estimatedPages": 310,
+  "estimatedTime": "18 - 22 hours",
+  "coverColor": "indigo",
+  "coverImage": "images/paradise-lost/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "fiction",
+  "category": "Fiction & Epic",
+  "canonSource": "Great Books; Harvard Classics",
+  "description": "Grand English blank-verse epic of the Fall of Man.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Book I",
+      "wordCount": 6350
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 8182
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 5968
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 8158
+    },
+    {
+      "id": "ch-5",
+      "title": "Book V",
+      "wordCount": 7091
+    },
+    {
+      "id": "ch-6",
+      "title": "Book VI",
+      "wordCount": 6984
+    },
+    {
+      "id": "ch-7",
+      "title": "Book VII",
+      "wordCount": 4898
+    },
+    {
+      "id": "ch-8",
+      "title": "Book VIII",
+      "wordCount": 5030
+    },
+    {
+      "id": "ch-9",
+      "title": "Book IX",
+      "wordCount": 9373
+    },
+    {
+      "id": "ch-10",
+      "title": "Book X",
+      "wordCount": 8748
+    },
+    {
+      "id": "ch-11",
+      "title": "Book XI",
+      "wordCount": 7093
+    },
+    {
+      "id": "ch-12",
+      "title": "Book XII",
+      "wordCount": 5092
+    }
+  ]
+}

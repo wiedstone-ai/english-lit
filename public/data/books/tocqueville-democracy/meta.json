@@ -1,0 +1,269 @@
+{
+  "id": "tocqueville-democracy",
+  "title": "Democracy in America",
+  "author": "Alexis de Tocqueville",
+  "cefr": "C1",
+  "toeflIbt": "95 - 112",
+  "toeflItp": "627 - 660",
+  "estimatedPages": 580,
+  "estimatedTime": "30 - 36 hours",
+  "coverColor": "slate",
+  "coverImage": "images/tocqueville-democracy/cover.jpg",
+  "isUnabridged": true,
+  "unabridgedType": "nonfiction",
+  "category": "Politics & Economics",
+  "canonSource": "Great Books",
+  "description": "Classic sociological study of equality, civil society, and democracy.",
+  "chapters": [
+    {
+      "id": "ch-1",
+      "title": "Section 1",
+      "wordCount": 2567
+    },
+    {
+      "id": "ch-2",
+      "title": "Section 2",
+      "wordCount": 5434
+    },
+    {
+      "id": "ch-3",
+      "title": "Section 3",
+      "wordCount": 4669
+    },
+    {
+      "id": "ch-4",
+      "title": "Section 4",
+      "wordCount": 3899
+    },
+    {
+      "id": "ch-5",
+      "title": "Section 5",
+      "wordCount": 2839
+    },
+    {
+      "id": "ch-6",
+      "title": "Section 6",
+      "wordCount": 3611
+    },
+    {
+      "id": "ch-7",
+      "title": "Section 7",
+      "wordCount": 3028
+    },
+    {
+      "id": "ch-8",
+      "title": "Section 8",
+      "wordCount": 3816
+    },
+    {
+      "id": "ch-9",
+      "title": "Section 9",
+      "wordCount": 3227
+    },
+    {
+      "id": "ch-10",
+      "title": "Section 10",
+      "wordCount": 3488
+    },
+    {
+      "id": "ch-11",
+      "title": "Section 11",
+      "wordCount": 5741
+    },
+    {
+      "id": "ch-12",
+      "title": "Section 12",
+      "wordCount": 5428
+    },
+    {
+      "id": "ch-13",
+      "title": "Section 13",
+      "wordCount": 2716
+    },
+    {
+      "id": "ch-14",
+      "title": "Section 14",
+      "wordCount": 3654
+    },
+    {
+      "id": "ch-15",
+      "title": "Section 15",
+      "wordCount": 4374
+    },
+    {
+      "id": "ch-16",
+      "title": "Section 16",
+      "wordCount": 3876
+    },
+    {
+      "id": "ch-17",
+      "title": "Section 17",
+      "wordCount": 3555
+    },
+    {
+      "id": "ch-18",
+      "title": "Section 18",
+      "wordCount": 4388
+    },
+    {
+      "id": "ch-19",
+      "title": "Section 19",
+      "wordCount": 4668
+    },
+    {
+      "id": "ch-20",
+      "title": "Section 20",
+      "wordCount": 4574
+    },
+    {
+      "id": "ch-21",
+      "title": "Section 21",
+      "wordCount": 3726
+    },
+    {
+      "id": "ch-22",
+      "title": "Section 22",
+      "wordCount": 4055
+    },
+    {
+      "id": "ch-23",
+      "title": "Section 23",
+      "wordCount": 3596
+    },
+    {
+      "id": "ch-24",
+      "title": "Section 24",
+      "wordCount": 2917
+    },
+    {
+      "id": "ch-25",
+      "title": "Section 25",
+      "wordCount": 3725
+    },
+    {
+      "id": "ch-26",
+      "title": "Section 26",
+      "wordCount": 3575
+    },
+    {
+      "id": "ch-27",
+      "title": "Section 27",
+      "wordCount": 3942
+    },
+    {
+      "id": "ch-28",
+      "title": "Section 28",
+      "wordCount": 4213
+    },
+    {
+      "id": "ch-29",
+      "title": "Section 29",
+      "wordCount": 3068
+    },
+    {
+      "id": "ch-30",
+      "title": "Section 30",
+      "wordCount": 3259
+    },
+    {
+      "id": "ch-31",
+      "title": "Section 31",
+      "wordCount": 3872
+    },
+    {
+      "id": "ch-32",
+      "title": "Section 32",
+      "wordCount": 4109
+    },
+    {
+      "id": "ch-33",
+      "title": "Section 33",
+      "wordCount": 4847
+    },
+    {
+      "id": "ch-34",
+      "title": "Section 34",
+      "wordCount": 3280
+    },
+    {
+      "id": "ch-35",
+      "title": "Section 35",
+      "wordCount": 3923
+    },
+    {
+      "id": "ch-36",
+      "title": "Section 36",
+      "wordCount": 3552
+    },
+    {
+      "id": "ch-37",
+      "title": "Section 37",
+      "wordCount": 4545
+    },
+    {
+      "id": "ch-38",
+      "title": "Section 38",
+      "wordCount": 4310
+    },
+    {
+      "id": "ch-39",
+      "title": "Section 39",
+      "wordCount": 4206
+    },
+    {
+      "id": "ch-40",
+      "title": "Section 40",
+      "wordCount": 4234
+    },
+    {
+      "id": "ch-41",
+      "title": "Section 41",
+      "wordCount": 4012
+    },
+    {
+      "id": "ch-42",
+      "title": "Section 42",
+      "wordCount": 4493
+    },
+    {
+      "id": "ch-43",
+      "title": "Section 43",
+      "wordCount": 4636
+    },
+    {
+      "id": "ch-44",
+      "title": "Section 44",
+      "wordCount": 4168
+    },
+    {
+      "id": "ch-45",
+      "title": "Section 45",
+      "wordCount": 4214
+    },
+    {
+      "id": "ch-46",
+      "title": "Section 46",
+      "wordCount": 3845
+    },
+    {
+      "id": "ch-47",
+      "title": "Section 47",
+      "wordCount": 3809
+    },
+    {
+      "id": "ch-48",
+      "title": "Section 48",
+      "wordCount": 4296
+    },
+    {
+      "id": "ch-49",
+      "title": "Section 49",
+      "wordCount": 2392
+    },
+    {
+      "id": "ch-50",
+      "title": "Section 50",
+      "wordCount": 1213
+    }
+  ]
+}
