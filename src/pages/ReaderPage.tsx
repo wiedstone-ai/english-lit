@@ -80,7 +80,7 @@ export const ReaderPage: React.FC = () => {
     setLoadingBook(true);
     setBook(null);
     setChapter(null);
-    fetch(`${base}data/books/${bookId}/meta.json`)
+    fetch(`${base}data/books/${bookId}/meta.json`, { cache: 'no-cache' })
       .then((r) => (r.ok ? r.json() : null))
       .then((data: BookManifest | null) => {
         setBook(data);

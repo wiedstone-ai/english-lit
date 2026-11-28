@@ -51,7 +51,7 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
   const base = import.meta.env.BASE_URL;
 
   useEffect(() => {
-    fetch(`${base}data/books.json`)
+    fetch(`${base}data/books.json`, { cache: 'no-cache' })
       .then((r) => r.json())
       .then((data: BookMeta[]) => {
         setBooks(data);
