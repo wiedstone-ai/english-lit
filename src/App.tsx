@@ -2,6 +2,7 @@ import React from 'react';
 import { VocabProvider } from './store/vocabStore';
 import { Navbar } from './components/Navbar';
 import { LibraryPage } from './pages/LibraryPage';
+import { BookDetailPage } from './pages/BookDetailPage';
 import { ReaderPage } from './pages/ReaderPage';
 import { VocabBankPage } from './pages/VocabBankPage';
 import { ReviewPage } from './pages/ReviewPage';
@@ -14,6 +15,7 @@ export type PageKind =
   | 'unabridged'
   | 'unabridged-fiction'
   | 'unabridged-nonfiction'
+  | 'book'
   | 'reader'
   | 'vocab'
   | 'review';
@@ -30,6 +32,7 @@ export const App: React.FC<{ page: PageKind }> = ({ page }) => {
         {page === 'unabridged' && <LibraryPage mode="unabridged" />}
         {page === 'unabridged-fiction' && <LibraryPage mode="unabridged-fiction" />}
         {page === 'unabridged-nonfiction' && <LibraryPage mode="unabridged-nonfiction" />}
+        {page === 'book' && <BookDetailPage />}
         {page === 'reader' && <ReaderPage />}
         {page === 'vocab' && <VocabBankPage />}
         {page === 'review' && <ReviewPage />}

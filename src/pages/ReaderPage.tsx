@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronUp,
   Eye,
+  ListOrdered,
   Minus,
   Plus,
   Volume2,
@@ -202,6 +203,14 @@ export const ReaderPage: React.FC = () => {
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               {backLabel}
+            </a>
+            <a
+              href={`${base}book.html?book=${book.id}`}
+              className={`inline-flex items-center gap-1 text-xs font-semibold hover:underline ${theme.muted}`}
+              title="Buka Daftar Isi & Bibliografi"
+            >
+              <ListOrdered className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Daftar Isi</span>
             </a>
             <select
               value={currentChapterId || ''}

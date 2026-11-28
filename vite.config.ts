@@ -16,6 +16,7 @@ export default defineConfig({
         unabridged: resolve(__dirname, 'unabridged.html'),
         unabridgedFiction: resolve(__dirname, 'unabridged-fiction.html'),
         unabridgedNonFiction: resolve(__dirname, 'unabridged-nonfiction.html'),
+        book: resolve(__dirname, 'book.html'),
         reader: resolve(__dirname, 'reader.html'),
         vocab: resolve(__dirname, 'vocab.html'),
         review: resolve(__dirname, 'review.html'),
