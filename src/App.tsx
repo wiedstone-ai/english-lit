@@ -1,5 +1,6 @@
 import React from 'react';
 import { VocabProvider } from './store/vocabStore';
+import { AuthProvider } from './store/authStore';
 import { Navbar } from './components/Navbar';
 import { LibraryPage } from './pages/LibraryPage';
 import { BookDetailPage } from './pages/BookDetailPage';
@@ -23,20 +24,22 @@ export type PageKind =
 export const App: React.FC<{ page: PageKind }> = ({ page }) => {
   return (
     <VocabProvider>
-      <div className="min-h-screen bg-slate-50 text-slate-900">
-        <Navbar currentPage={page} />
-        {page === 'home' && <LibraryPage mode="home" />}
-        {page === 'level-a2' && <LibraryPage mode="level" level="A2" />}
-        {page === 'level-b1' && <LibraryPage mode="level" level="B1" />}
-        {page === 'level-b2' && <LibraryPage mode="level" level="B2" />}
-        {page === 'unabridged' && <LibraryPage mode="unabridged" />}
-        {page === 'unabridged-fiction' && <LibraryPage mode="unabridged-fiction" />}
-        {page === 'unabridged-nonfiction' && <LibraryPage mode="unabridged-nonfiction" />}
-        {page === 'book' && <BookDetailPage />}
-        {page === 'reader' && <ReaderPage />}
-        {page === 'vocab' && <VocabBankPage />}
-        {page === 'review' && <ReviewPage />}
-      </div>
+      <AuthProvider>
+        <div className="min-h-screen bg-slate-50 text-slate-900">
+          <Navbar currentPage={page} />
+          {page === 'home' && <LibraryPage mode="home" />}
+          {page === 'level-a2' && <LibraryPage mode="level" level="A2" />}
+          {page === 'level-b1' && <LibraryPage mode="level" level="B1" />}
+          {page === 'level-b2' && <LibraryPage mode="level" level="B2" />}
+          {page === 'unabridged' && <LibraryPage mode="unabridged" />}
+          {page === 'unabridged-fiction' && <LibraryPage mode="unabridged-fiction" />}
+          {page === 'unabridged-nonfiction' && <LibraryPage mode="unabridged-nonfiction" />}
+          {page === 'book' && <BookDetailPage />}
+          {page === 'reader' && <ReaderPage />}
+          {page === 'vocab' && <VocabBankPage />}
+          {page === 'review' && <ReviewPage />}
+        </div>
+      </AuthProvider>
     </VocabProvider>
   );
 };

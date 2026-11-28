@@ -20,6 +20,8 @@ import { useVocab } from '../store/vocabStore';
 import { speakText } from '../utils/tts';
 import { tokenizeParagraph } from '../utils/tokenizer';
 import { summarizeParagraph } from '../utils/summarizer';
+import { getTrackForBook } from '../utils/gamification';
+import { ChapterQuiz } from '../components/ChapterQuiz';
 
 interface ActiveWord {
   surface: string;
@@ -452,6 +454,18 @@ export const ReaderPage: React.FC = () => {
                 );
               })}
             </article>
+
+            <ChapterQuiz
+              bookId={book.id}
+              chapterId={chapter.id}
+              totalChaptersInBook={book.chapters.length}
+              track={getTrackForBook(book.cefr, book.isUnabridged)}
+              paragraphsRaw={chapter.paragraphs.map((p) => (typeof p === 'string' ? p : p.raw))}
+              uniqueLemmas={chapter.uniqueLemmas}
+              localDict={localDict}
+              cardClass={theme.card}
+              mutedClass={theme.muted}
+            />
           </>
         )}
 

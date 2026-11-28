@@ -97,3 +97,21 @@ export interface ReadingProgress {
   chapterId: string;
   updatedAt: number;
 }
+
+export type LevelTrack = 'A2' | 'B1' | 'B2' | 'Unabridged';
+
+export interface MemberProfile {
+  email: string;
+  emailVerified: boolean;
+  name: string;
+  dob: string;
+  city: string;
+  country: string;
+  totalXp: number;
+  xpByLevel: Record<LevelTrack, number>;
+  ranksByLevel: Record<LevelTrack, string>;
+  completedBooks: string[];
+  completedChapters: string[]; // format: `${bookId}::${chapterId}`
+  difficultVocab: string[];
+  masteredVocab: string[];
+}

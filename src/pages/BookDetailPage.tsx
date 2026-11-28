@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ArrowLeft, ArrowRight, BookOpen, Clock, FileText, ListOrdered } from 'lucide-react';
 import { BookManifest } from '../types';
 import { useVocab } from '../store/vocabStore';
+import { useAuth } from '../store/authStore';
 
 export const BookDetailPage: React.FC = () => {
   const params = new URLSearchParams(window.location.search);
@@ -9,6 +10,7 @@ export const BookDetailPage: React.FC = () => {
   const [book, setBook] = useState<BookManifest | null>(null);
   const [loading, setLoading] = useState(true);
   const { progress } = useVocab();
+  const { member } = useAuth();
   const base = import.meta.env.BASE_URL;
 
   useEffect(() => {
@@ -186,6 +188,7 @@ export const BookDetailPage: React.FC = () => {
           {book.chapters.map((ch, idx) => {
             const estMinutes = Math.max(1, Math.round(ch.wordCount / 160));
             const isLastRead = lastRead?.chapterId === ch.id;
+            const isMastered = member?.completedChapters.includes(`${book.id}::${ch.id}`);
             return (
               <a
                 key={ch.id}
@@ -193,7 +196,13 @@ export const BookDetailPage: React.FC = () => {
                 className="group flex items-center justify-between gap-4 py-3.5 px-3 -mx-3 rounded-xl hover:bg-slate-50 transition-colors"
               >
                 <div className="flex items-center gap-3 min-w-0">
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-slate-100 text-xs font-bold text-slate-600 group-hover:bg-slate-900 group-hover:text-white transition-colors">
+                  <span
+                    className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-bold transition-colors ${
+                      isMastered
+                        ? 'bg-emerald-600 text-white'
+                        : 'bg-slate-100 text-slate-600 group-hover:bg-slate-900 group-hover:text-white'
+                    }`}
+                  >
                     {idx + 1}
                   </span>
                   <div className="min-w-0">
@@ -201,6 +210,11 @@ export const BookDetailPage: React.FC = () => {
                       <span className="font-medium text-sm text-slate-900 truncate group-hover:underline">
                         {ch.title}
                       </span>
+                      {isMastered && (
+                        <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
+                          Mastered
+                        </span>
+                      )}
                       {isLastRead && (
                         <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-800">
                           {isA2 ? 'Terakhir Dibaca' : 'Last Read'}
