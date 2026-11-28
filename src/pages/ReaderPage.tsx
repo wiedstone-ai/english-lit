@@ -9,6 +9,8 @@ import {
   Eye,
   ListOrdered,
   Minus,
+  PanelRightClose,
+  PanelRightOpen,
   Plus,
   Volume2,
   X,
@@ -17,6 +19,7 @@ import { BookManifest, ChapterData, DictEntry, ReaderTheme, WordStatus } from '.
 import { useVocab } from '../store/vocabStore';
 import { speakText } from '../utils/tts';
 import { tokenizeParagraph } from '../utils/tokenizer';
+import { summarizeParagraph } from '../utils/summarizer';
 
 interface ActiveWord {
   surface: string;
@@ -56,6 +59,7 @@ export const ReaderPage: React.FC = () => {
   const [loadingBook, setLoadingBook] = useState(true);
   const [loadingChapter, setLoadingChapter] = useState(false);
   const [showPreview, setShowPreview] = useState(false);
+  const [showSummaries, setShowSummaries] = useState(false);
   const [activeWord, setActiveWord] = useState<ActiveWord | null>(null);
   const [dictResult, setDictResult] = useState<DictEntry | null>(null);
   const [dictLoading, setDictLoading] = useState(false);
@@ -267,11 +271,36 @@ export const ReaderPage: React.FC = () => {
             >
               <Eye className="h-4 w-4" />
             </button>
+
+            {book.isUnabridged && (
+              <button
+                onClick={() => setShowSummaries((v) => !v)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-semibold cursor-pointer transition-colors ${
+                  showSummaries
+                    ? 'border-amber-500 bg-amber-500/15 text-amber-700 dark:text-amber-300'
+                    : `border-slate-300/50 ${theme.muted} hover:bg-slate-500/10`
+                }`}
+                title="Buka / tutup kolom ringkasan tiap paragraf"
+              >
+                {showSummaries ? (
+                  <PanelRightClose className="h-3.5 w-3.5" />
+                ) : (
+                  <PanelRightOpen className="h-3.5 w-3.5" />
+                )}
+                <span className="hidden sm:inline">
+                  {showSummaries ? 'Tutup Ringkasan' : 'Ringkasan'}
+                </span>
+              </button>
+            )}
           </div>
         </div>
       </div>
 
-      <div className="mx-auto max-w-3xl px-4 py-8 pb-44">
+      <div
+        className={`mx-auto px-4 py-8 pb-44 transition-all ${
+          book.isUnabridged && showSummaries ? 'max-w-5xl' : 'max-w-3xl'
+        }`}
+      >
         <div className="mb-6">
           <div className={`text-xs font-semibold uppercase tracking-wider ${theme.muted}`}>
             {book.title} • CEFR {book.cefr}
@@ -337,50 +366,81 @@ export const ReaderPage: React.FC = () => {
               {chapter.paragraphs.map((para, pIdx) => {
                 const raw = typeof para === 'string' ? para : para.raw;
                 const tokens = typeof para === 'string' ? tokenizeParagraph(para) : para.tokens;
+                const summary =
+                  book.isUnabridged && showSummaries ? summarizeParagraph(raw) : '';
                 return (
-                <p key={pIdx}>
-                  {tokens.map((tok, tIdx) => {
-                    if (!tok.w || !tok.l) {
-                      return <React.Fragment key={tIdx}>{tok.t}</React.Fragment>;
+                  <div
+                    key={pIdx}
+                    className={
+                      book.isUnabridged && showSummaries
+                        ? 'grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_260px] gap-3 lg:gap-6 items-start'
+                        : ''
                     }
-                    const status = getWordStatus(tok.l, tok.c);
-                    const isSelected =
-                      activeWord?.lemma === tok.l && activeWord?.surface === tok.t;
+                  >
+                    <p>
+                      {tokens.map((tok, tIdx) => {
+                        if (!tok.w || !tok.l) {
+                          return <React.Fragment key={tIdx}>{tok.t}</React.Fragment>;
+                        }
+                        const status = getWordStatus(tok.l, tok.c);
+                        const isSelected =
+                          activeWord?.lemma === tok.l && activeWord?.surface === tok.t;
 
-                    let highlightClass =
-                      'hover:bg-slate-400/20 rounded px-0.5 -mx-0.5 transition-colors';
-                    if (settings.highlightLearning) {
-                      if (status === 'learning') {
-                        highlightClass +=
-                          ' underline decoration-amber-500/80 decoration-2 underline-offset-4 bg-amber-500/10';
-                      } else if (status === 'new' && !tok.c) {
-                        highlightClass +=
-                          ' underline decoration-sky-400/50 decoration-dotted underline-offset-4';
-                      }
-                    }
-                    if (isSelected) {
-                      highlightClass += ' ring-2 ring-slate-500 bg-slate-500/15';
-                    }
-
-                    return (
-                      <span
-                        key={tIdx}
-                        role="button"
-                        tabIndex={0}
-                        onClick={() => handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c))}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Enter' || e.key === ' ') {
-                            e.preventDefault();
-                            handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c));
+                        let highlightClass =
+                          'hover:bg-slate-400/20 rounded px-0.5 -mx-0.5 transition-colors';
+                        if (settings.highlightLearning) {
+                          if (status === 'learning') {
+                            highlightClass +=
+                              ' underline decoration-amber-500/80 decoration-2 underline-offset-4 bg-amber-500/10';
+                          } else if (status === 'new' && !tok.c) {
+                            highlightClass +=
+                              ' underline decoration-sky-400/50 decoration-dotted underline-offset-4';
                           }
-                        }}
-                        className={`cursor-pointer ${highlightClass}`}
+                        }
+                        if (isSelected) {
+                          highlightClass += ' ring-2 ring-slate-500 bg-slate-500/15';
+                        }
+
+                        return (
+                          <span
+                            key={tIdx}
+                            role="button"
+                            tabIndex={0}
+                            onClick={() => handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c))}
+                            onKeyDown={(e) => {
+                              if (e.key === 'Enter' || e.key === ' ') {
+                                e.preventDefault();
+                                handleWordClick(tok.t, tok.l!, raw, Boolean(tok.c));
+                              }
+                            }}
+                            className={`cursor-pointer ${highlightClass}`}
+                          >
+                            {tok.t}
+                          </span>
+                        );
+                      })}
+                    </p>
+
+                    {book.isUnabridged && showSummaries && summary && (
+                      <aside
+                        className={`font-sans rounded-xl border p-3 text-xs leading-relaxed ${theme.card}`}
                       >
-                        {tok.t}
-                      </span>
-                    );
-                  })}
-                </p>
+                        <div className="flex items-center justify-between gap-2 mb-1">
+                          <span className={`font-bold uppercase tracking-wider text-[10px] ${theme.muted}`}>
+                            Ringkasan §{pIdx + 1}
+                          </span>
+                          <button
+                            onClick={() => setShowSummaries(false)}
+                            className={`p-0.5 rounded hover:bg-slate-500/10 cursor-pointer ${theme.muted}`}
+                            title="Tutup kolom ringkasan"
+                          >
+                            <X className="h-3 w-3" />
+                          </button>
+                        </div>
+                        <p className={theme.muted}>{summary}</p>
+                      </aside>
+                    )}
+                  </div>
                 );
               })}
             </article>
