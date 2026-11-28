@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#sky)"/>
+  <circle cx="550" cy="70" r="34" fill="#FDE047" stroke="#FACC15" stroke-width="4"/><ellipse cx="130" cy="65" rx="45" ry="18" fill="#FFFFFF" opacity="0.85"/><ellipse cx="160" cy="60" rx="32" ry="15" fill="#FFFFFF" opacity="0.85"/><ellipse cx="360" cy="52" rx="40" ry="15" fill="#FFFFFF" opacity="0.8"/>
+  <path d="M0 245 Q160 220 320 242 T640 235 L640 360 L0 360 Z" fill="url(#ground)"/>
+  <ellipse cx="170" cy="255" rx="24" ry="16" fill="#FFFFFF" stroke="#64748B" stroke-width="2.5"/><circle cx="192" cy="248" r="9" fill="#1E293B"/><ellipse cx="240" cy="260" rx="24" ry="16" fill="#FFFFFF" stroke="#64748B" stroke-width="2.5"/><circle cx="262" cy="253" r="9" fill="#1E293B"/><g transform="translate(480,240) scale(1.15)"><ellipse cx="0" cy="18" rx="24" ry="16" fill="#64748B" stroke="#1E293B" stroke-width="2.5"/><circle cx="0" cy="-6" r="19" fill="#94A3B8" stroke="#1E293B" stroke-width="2.5"/><polygon points="-14,-18 -6,-34 0,-18" fill="#64748B" stroke="#1E293B" stroke-width="2"/><polygon points="14,-18 6,-34 0,-18" fill="#64748B" stroke="#1E293B" stroke-width="2"/><ellipse cx="8" cy="-2" rx="11" ry="7" fill="#CBD5E1" stroke="#1E293B" stroke-width="2"/><circle cx="16" cy="-4" r="3" fill="#0F172A"/><circle cx="-4" cy="-10" r="2.5" fill="#FEF08A"/><circle cx="5" cy="-10" r="2.5" fill="#FEF08A"/></g>
+  <rect x="16" y="314" width="608" height="32" rx="10" fill="#0F172A" opacity="0.72"/>
+  <text x="320" y="335" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3. The Boy Who Cried Wolf</text>
+</svg>

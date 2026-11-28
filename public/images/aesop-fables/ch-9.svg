@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#86EFAC"/>
+      <stop offset="100%" stop-color="#4ADE80"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#sky)"/>
+  <circle cx="550" cy="70" r="34" fill="#FDE047" stroke="#FACC15" stroke-width="4"/><ellipse cx="130" cy="65" rx="45" ry="18" fill="#FFFFFF" opacity="0.85"/><ellipse cx="160" cy="60" rx="32" ry="15" fill="#FFFFFF" opacity="0.85"/><ellipse cx="360" cy="52" rx="40" ry="15" fill="#FFFFFF" opacity="0.8"/>
+  <path d="M0 245 Q160 220 320 242 T640 235 L640 360 L0 360 Z" fill="url(#ground)"/>
+  <g transform="translate(270,235) scale(1.5)"><ellipse cx="0" cy="0" rx="18" ry="13" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/><circle cx="14" cy="-8" r="10" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/><polygon points="22,-10 34,-6 22,-2" fill="#F59E0B" stroke="#78350F" stroke-width="2"/><circle cx="17" cy="-10" r="2" fill="#FFFFFF"/></g><ellipse cx="410" cy="255" rx="22" ry="28" fill="#FACC15" stroke="#A16207" stroke-width="3"/><ellipse cx="465" cy="258" rx="20" ry="25" fill="#FDE047" stroke="#A16207" stroke-width="3"/>
+  <rect x="16" y="314" width="608" height="32" rx="10" fill="#0F172A" opacity="0.72"/>
+  <text x="320" y="335" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">9. The Goose with the Golden Eggs</text>
+</svg>

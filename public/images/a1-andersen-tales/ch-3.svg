@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BBF7D0"/>
+      <stop offset="100%" stop-color="#86EFAC"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#sky)"/>
+  <circle cx="550" cy="70" r="34" fill="#FDE047" stroke="#FACC15" stroke-width="4"/><ellipse cx="130" cy="65" rx="45" ry="18" fill="#FFFFFF" opacity="0.85"/><ellipse cx="160" cy="60" rx="32" ry="15" fill="#FFFFFF" opacity="0.85"/><ellipse cx="360" cy="52" rx="40" ry="15" fill="#FFFFFF" opacity="0.8"/>
+  <path d="M0 245 Q160 220 320 242 T640 235 L640 360 L0 360 Z" fill="url(#ground)"/>
+  <circle cx="320" cy="140" r="24" fill="#FED7AA" stroke="#78350F" stroke-width="2.5"/><polygon points="298,120 308,98 320,112 332,98 342,120" fill="#FACC15" stroke="#A16207" stroke-width="2.5"/><rect x="292" y="166" width="56" height="74" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="170" cy="240" r="16" fill="#FED7AA" stroke="#78350F" stroke-width="2"/><rect x="155" y="256" width="30" height="35" rx="6" fill="#3B82F6"/><circle cx="470" cy="240" r="16" fill="#FED7AA" stroke="#78350F" stroke-width="2"/><rect x="455" y="256" width="30" height="35" rx="6" fill="#10B981"/>
+  <rect x="16" y="314" width="608" height="32" rx="10" fill="#0F172A" opacity="0.72"/>
+  <text x="320" y="335" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3. The Emperor's New Clothes</text>
+</svg>
