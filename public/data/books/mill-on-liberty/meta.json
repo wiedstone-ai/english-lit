@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 130,
-  "estimatedTime": "8 - 11 jam",
+  "estimatedTime": "8 - 11 hours",
   "coverColor": "amber",
   "coverImage": "images/mill-on-liberty/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Esai & Pemikiran",
+  "category": "Essays & Thought",
   "canonSource": "Great Books; Harvard Classics",
-  "description": "Argumen klasik tentang kebebasan berpikir & berpendapat; sangat relevan untuk esai akademik.",
+  "description": "Classic defense of freedom of thought and expression; highly relevant for academic essays.",
   "chapters": [
     {
       "id": "ch-1",

@@ -6,14 +6,14 @@
   "toeflIbt": "105 - 120",
   "toeflItp": "645 - 677",
   "estimatedPages": 120,
-  "estimatedTime": "7 - 10 jam",
+  "estimatedTime": "7 - 10 hours",
   "coverColor": "rose",
   "coverImage": "images/shakespeare-hamlet/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "fiction",
-  "category": "Sastra & Drama",
+  "category": "Fiction & Drama",
   "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
-  "description": "Tragedi puncak bahasa Inggris klasik; sangat kaya idiom, metafora, & psikologi karakter.",
+  "description": "Pinnacle of English tragedy, rich in metaphor, idiom, and psychological depth.",
   "chapters": [
     {
       "id": "ch-1",

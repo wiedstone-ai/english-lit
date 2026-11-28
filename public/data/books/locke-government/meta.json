@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 140,
-  "estimatedTime": "8 - 11 jam",
+  "estimatedTime": "8 - 11 hours",
   "coverColor": "slate",
   "coverImage": "images/locke-government/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Politik & Ekonomi",
+  "category": "Politics & Economics",
   "canonSource": "Great Books",
-  "description": "Konsep hak asasi alamiah, kontrak sosial, dan pemerintahan konstitusional.",
+  "description": "Foundational ideas on natural rights, social contract, and constitutional government.",
   "chapters": [
     {
       "id": "ch-1",

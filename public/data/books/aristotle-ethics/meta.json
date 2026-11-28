@@ -6,14 +6,14 @@
   "toeflIbt": "105 - 120",
   "toeflItp": "645 - 677",
   "estimatedPages": 260,
-  "estimatedTime": "16 - 22 jam",
+  "estimatedTime": "16 - 22 hours",
   "coverColor": "indigo",
   "coverImage": "images/aristotle-ethics/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Filsafat & Etika",
+  "category": "Philosophy & Ethics",
   "canonSource": "Great Books; Lubbock's 100",
-  "description": "Etika kebajikan (virtue), eudaimonia, dan terminologi analitis klasik.",
+  "description": "Classical treatise on virtue ethics, eudaimonia, and analytical moral terminology.",
   "chapters": [
     {
       "id": "ch-1",

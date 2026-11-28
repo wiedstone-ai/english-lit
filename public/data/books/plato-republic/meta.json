@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 320,
-  "estimatedTime": "18 - 25 jam",
+  "estimatedTime": "18 - 25 hours",
   "coverColor": "indigo",
   "coverImage": "images/plato-republic/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Filsafat & Etika",
+  "category": "Philosophy & Ethics",
   "canonSource": "Great Books; Lubbock's 100",
-  "description": "Karya induk tentang keadilan, negara ideal, alegori gua, dan filsafat politik.",
+  "description": "Foundational work on justice, the ideal state, the Allegory of the Cave, and political philosophy.",
   "chapters": [
     {
       "id": "ch-1",

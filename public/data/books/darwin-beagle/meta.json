@@ -6,14 +6,14 @@
   "toeflIbt": "85 - 105",
   "toeflItp": "580 - 635",
   "estimatedPages": 420,
-  "estimatedTime": "22 - 28 jam",
+  "estimatedTime": "22 - 28 hours",
   "coverColor": "emerald",
   "coverImage": "images/darwin-beagle/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Sains & Alam",
+  "category": "Science & Nature",
   "canonSource": "Harvard Classics; Lubbock's 100",
-  "description": "Catatan perjalanan ilmiah yang naratif dan ramah pembaca sebelum Origin of Species.",
+  "description": "Narrative scientific travelogue—an accessible prelude to Origin of Species.",
   "chapters": [
     {
       "id": "ch-1",

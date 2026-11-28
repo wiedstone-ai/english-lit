@@ -6,14 +6,14 @@
   "toeflIbt": "85 - 105",
   "toeflItp": "580 - 635",
   "estimatedPages": 100,
-  "estimatedTime": "5 - 7 jam",
+  "estimatedTime": "5 - 7 hours",
   "coverColor": "rose",
   "coverImage": "images/machiavelli-prince/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Politik & Ekonomi",
+  "category": "Politics & Economics",
   "canonSource": "Great Books; Harvard Classics",
-  "description": "Analisis realpolitik klasik; ringkas, lugas, dan kaya kosakata kenegaraan.",
+  "description": "Crisp, direct treatise on political realism and statecraft vocabulary.",
   "chapters": [
     {
       "id": "ch-1",

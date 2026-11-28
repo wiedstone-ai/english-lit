@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 160,
-  "estimatedTime": "9 - 12 jam",
+  "estimatedTime": "9 - 12 hours",
   "coverColor": "amber",
   "coverImage": "images/emerson-essays/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Esai & Pemikiran",
+  "category": "Essays & Thought",
   "canonSource": "Harvard Classics",
-  "description": "Pemikiran kemandirian intelektual Amerika dengan retorika yang kuat.",
+  "description": "American intellectual self-reliance expressed with vivid rhetorical force.",
   "chapters": [
     {
       "id": "ch-1",

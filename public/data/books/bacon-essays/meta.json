@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 140,
-  "estimatedTime": "8 - 11 jam",
+  "estimatedTime": "8 - 11 hours",
   "coverColor": "amber",
   "coverImage": "images/bacon-essays/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Esai & Pemikiran",
+  "category": "Essays & Thought",
   "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
-  "description": "Aforisme padat tentang kebijaksanaan, ilmu pengetahuan, dan kepemimpinan.",
+  "description": "Dense aphorisms on wisdom, knowledge, governance, and human nature.",
   "chapters": [
     {
       "id": "ch-1",

@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 180,
-  "estimatedTime": "11 - 15 jam",
+  "estimatedTime": "11 - 15 hours",
   "coverColor": "emerald",
   "coverImage": "images/galileo-two-new-sciences/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Sains & Alam",
+  "category": "Science & Nature",
   "canonSource": "Great Books",
-  "description": "Dasar metode eksperimen fisika dan mekanika modern dalam bentuk dialog.",
+  "description": "Foundations of modern experimental physics and mechanics in dialogue form.",
   "chapters": [
     {
       "id": "ch-1",

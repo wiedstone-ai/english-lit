@@ -6,7 +6,7 @@
     },
     "interior": {
       "src": "images/plato-apology/interior.jpg",
-      "caption": "Patung Dada Sokrates (Museum Louvre, Public Domain)"
+      "caption": "Bust of Sokrates (Museum Louvre, Public Domain)"
     }
   },
   "plato-republic": {
@@ -16,7 +16,7 @@
     },
     "interior": {
       "src": "images/plato-republic/interior.jpg",
-      "caption": "Patung Dada Plato (Public Domain)"
+      "caption": "Bust of Plato (Public Domain)"
     }
   },
   "aristotle-ethics": {
@@ -26,27 +26,27 @@
     },
     "interior": {
       "src": "images/aristotle-ethics/interior.jpg",
-      "caption": "Patung Dada Aristoteles (Public Domain)"
+      "caption": "Bust of Aristoteles (Public Domain)"
     }
   },
   "marcus-aurelius-meditations": {
     "cover": {
       "src": "images/marcus-aurelius-meditations/cover.jpg",
-      "caption": "Patung Dada Marcus Aurelius (Public Domain)"
+      "caption": "Bust of Marcus Aurelius (Public Domain)"
     },
     "interior": {
       "src": "images/marcus-aurelius-meditations/interior.jpg",
-      "caption": "Patung Berkuda Marcus Aurelius di Roma (Public Domain)"
+      "caption": "Equestrian Statue of Marcus Aurelius in Rome (Public Domain)"
     }
   },
   "epictetus-discourses": {
     "cover": {
       "src": "images/epictetus-discourses/cover.jpg",
-      "caption": "Ilustrasi Klasik Epictetus (Public Domain)"
+      "caption": "Classic Illustration of Epictetus (Public Domain)"
     },
     "interior": {
       "src": "images/epictetus-discourses/interior.jpg",
-      "caption": "Halaman Judul Edisi Klasik Epictetus (Public Domain)"
+      "caption": "Classic Edition Title Page of Epictetus (Public Domain)"
     }
   },
   "augustine-confessions": {
@@ -66,7 +66,7 @@
     },
     "interior": {
       "src": "images/descartes-method/interior.jpg",
-      "caption": "Halaman Judul Edisi Pertama Discours de la Méthode (1637)"
+      "caption": "First Edition Title Page of Discours de la Méthode (1637)"
     }
   },
   "hume-enquiry": {
@@ -76,7 +76,7 @@
     },
     "interior": {
       "src": "images/hume-enquiry/interior.jpg",
-      "caption": "Edisi Klasik Enquiry Concerning Human Understanding (Public Domain)"
+      "caption": "Classic Edition of Enquiry Concerning Human Understanding (Public Domain)"
     }
   },
   "bacon-essays": {
@@ -92,11 +92,11 @@
   "montaigne-essays": {
     "cover": {
       "src": "images/montaigne-essays/cover.jpg",
-      "caption": "Potret Klasik Michel de Montaigne (Public Domain)"
+      "caption": "Classic Portrait of Michel de Montaigne (Public Domain)"
     },
     "interior": {
       "src": "images/montaigne-essays/interior.jpg",
-      "caption": "Halaman Judul Edisi Klasik Essais de Montaigne (Public Domain)"
+      "caption": "Classic Edition Title Page of Essais de Montaigne (Public Domain)"
     }
   },
   "mill-on-liberty": {
@@ -106,7 +106,7 @@
     },
     "interior": {
       "src": "images/mill-on-liberty/interior.jpg",
-      "caption": "Halaman Judul Edisi Pertama On Liberty (1859)"
+      "caption": "First Edition Title Page of On Liberty (1859)"
     }
   },
   "machiavelli-prince": {
@@ -116,7 +116,7 @@
     },
     "interior": {
       "src": "images/machiavelli-prince/interior.jpg",
-      "caption": "Edisi Klasik Il Principe (The Prince, Public Domain)"
+      "caption": "Classic Edition of Il Principe (The Prince, Public Domain)"
     }
   },
   "locke-government": {
@@ -126,23 +126,23 @@
     },
     "interior": {
       "src": "images/locke-government/interior.jpg",
-      "caption": "Halaman Judul Two Treatises of Government (1690)"
+      "caption": "Title Page of Two Treatises of Government (1690)"
     }
   },
   "smith-wealth-of-nations": {
     "cover": {
       "src": "images/smith-wealth-of-nations/cover.jpg",
-      "caption": "Potret Adam Smith (Public Domain)"
+      "caption": "Portrait of Adam Smith (Public Domain)"
     },
     "interior": {
       "src": "images/smith-wealth-of-nations/interior.jpg",
-      "caption": "Halaman Judul Edisi Pertama The Wealth of Nations (1776)"
+      "caption": "First Edition Title Page of The Wealth of Nations (1776)"
     }
   },
   "federalist-papers": {
     "cover": {
       "src": "images/federalist-papers/cover.jpg",
-      "caption": "Halaman Judul Edisi Pertama The Federalist (1788)"
+      "caption": "First Edition Title Page of The Federalist (1788)"
     },
     "interior": {
       "src": "images/federalist-papers/interior.jpg",
@@ -162,11 +162,11 @@
   "darwin-origin": {
     "cover": {
       "src": "images/darwin-origin/cover.jpg",
-      "caption": "Halaman Judul Edisi Pertama On the Origin of Species (1859)"
+      "caption": "First Edition Title Page of On the Origin of Species (1859)"
     },
     "interior": {
       "src": "images/darwin-origin/interior.jpg",
-      "caption": "Sketsa 'Tree of Life' oleh Charles Darwin (1837)"
+      "caption": "Sketch of 'Tree of Life' by Charles Darwin (1837)"
     }
   },
   "homer-odyssey": {
@@ -176,7 +176,7 @@
     },
     "interior": {
       "src": "images/homer-odyssey/interior.jpg",
-      "caption": "Ilustrasi Klasik The Odyssey oleh John Flaxman (Public Domain)"
+      "caption": "Classic Illustration of The Odyssey by John Flaxman (Public Domain)"
     }
   },
   "galileo-two-new-sciences": {
@@ -186,7 +186,7 @@
     },
     "interior": {
       "src": "images/galileo-two-new-sciences/interior.jpg",
-      "caption": "Halaman Judul Discorsi (Two New Sciences, 1638)"
+      "caption": "Title Page of Discorsi (Two New Sciences, 1638)"
     }
   },
   "homer-iliad": {
@@ -196,17 +196,17 @@
     },
     "interior": {
       "src": "images/homer-iliad/interior.jpg",
-      "caption": "Ilustrasi Klasik The Iliad oleh John Flaxman (Public Domain)"
+      "caption": "Classic Illustration of The Iliad by John Flaxman (Public Domain)"
     }
   },
   "dante-divine-comedy": {
     "cover": {
       "src": "images/dante-divine-comedy/cover.jpg",
-      "caption": "Ilustrasi Dante's Inferno oleh Gustave Doré (Public Domain)"
+      "caption": "Illustration of Dante's Inferno by Gustave Doré (Public Domain)"
     },
     "interior": {
       "src": "images/dante-divine-comedy/interior.jpg",
-      "caption": "Ilustrasi Dante's Paradiso oleh Gustave Doré (Public Domain)"
+      "caption": "Illustration of Dante's Paradiso by Gustave Doré (Public Domain)"
     }
   },
   "shakespeare-hamlet": {
@@ -232,11 +232,11 @@
   "austen-pride-prejudice": {
     "cover": {
       "src": "images/austen-pride-prejudice/cover.jpg",
-      "caption": "Sampul Edisi Klasik 1894 oleh Hugh Thomson (Public Domain)"
+      "caption": "Sampul Classic Edition of 1894 by Hugh Thomson (Public Domain)"
     },
     "interior": {
       "src": "images/austen-pride-prejudice/interior.jpg",
-      "caption": "Ilustrasi Pride and Prejudice oleh Hugh Thomson (1894)"
+      "caption": "Illustration of Pride and Prejudice by Hugh Thomson (1894)"
     }
   },
   "swift-gulliver": {
@@ -246,17 +246,17 @@
     },
     "interior": {
       "src": "images/swift-gulliver/interior.jpg",
-      "caption": "Ilustrasi Klasik Gulliver's Travels oleh J. J. Grandville (Public Domain)"
+      "caption": "Classic Illustration of Gulliver's Travels by J. J. Grandville (Public Domain)"
     }
   },
   "emerson-essays": {
     "cover": {
       "src": "images/emerson-essays/cover.jpg",
-      "caption": "Potret Ralph Waldo Emerson (Public Domain)"
+      "caption": "Portrait of Ralph Waldo Emerson (Public Domain)"
     },
     "interior": {
       "src": "images/emerson-essays/interior.jpg",
-      "caption": "Ruang Kerja Ralph Waldo Emerson di Concord (Public Domain)"
+      "caption": "Study of Ralph Waldo Emerson in Concord (Public Domain)"
     }
   }
 }

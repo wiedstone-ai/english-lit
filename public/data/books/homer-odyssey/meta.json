@@ -6,14 +6,14 @@
   "toeflIbt": "80 - 105",
   "toeflItp": "550 - 635",
   "estimatedPages": 300,
-  "estimatedTime": "16 - 22 jam",
+  "estimatedTime": "16 - 22 hours",
   "coverColor": "sky",
   "coverImage": "images/homer-odyssey/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "fiction",
-  "category": "Sastra & Epik",
+  "category": "Fiction & Epic",
   "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
-  "description": "Epik petualangan klasik kepulangan Odysseus menuju Ithaca.",
+  "description": "Classical epic of Odysseus's perilous journey home to Ithaca.",
   "chapters": [
     {
       "id": "ch-1",

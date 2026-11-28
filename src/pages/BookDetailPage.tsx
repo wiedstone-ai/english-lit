@@ -51,6 +51,7 @@ export const BookDetailPage: React.FC = () => {
       : 'Unabridged Non-Fiction'
     : `Level ${book.cefr}`;
 
+  const isA2 = book.cefr === 'A2' && !book.isUnabridged;
   const totalWords = book.chapters.reduce((sum, ch) => sum + ch.wordCount, 0);
   const lastRead = progress[book.id];
   const continueChapter = lastRead
@@ -66,7 +67,7 @@ export const BookDetailPage: React.FC = () => {
           className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-slate-900"
         >
           <ArrowLeft className="h-4 w-4" />
-          Kembali ke {backLabel}
+          {isA2 ? `Kembali ke ${backLabel}` : `Back to ${backLabel}`}
         </a>
       </div>
 
@@ -76,7 +77,7 @@ export const BookDetailPage: React.FC = () => {
           {book.coverImage && (
             <img
               src={`${base}${book.coverImage}`}
-              alt={`Sampul ${book.title}`}
+              alt={isA2 ? `Sampul ${book.title}` : `Cover of ${book.title}`}
               className="h-56 w-40 shrink-0 rounded-xl object-cover shadow-md ring-1 ring-slate-200 self-center sm:self-start"
             />
           )}
@@ -101,7 +102,9 @@ export const BookDetailPage: React.FC = () => {
             <h1 className="font-serif-reader text-2xl sm:text-3xl font-bold text-slate-900">
               {book.title}
             </h1>
-            <p className="mt-1 text-sm font-medium text-slate-600">oleh {book.author}</p>
+            <p className="mt-1 text-sm font-medium text-slate-600">
+              {isA2 ? `oleh ${book.author}` : `by ${book.author}`}
+            </p>
 
             <p className="mt-3 text-sm text-slate-600 leading-relaxed">{book.description}</p>
 
@@ -114,24 +117,28 @@ export const BookDetailPage: React.FC = () => {
                 </dd>
               </div>
               <div>
-                <dt className="text-slate-400">Jumlah Bagian / Bab</dt>
+                <dt className="text-slate-400">{isA2 ? 'Jumlah Bagian / Bab' : 'Chapters / Sections'}</dt>
                 <dd className="font-semibold text-slate-800 mt-0.5">
-                  {book.chapters.length} bagian
+                  {isA2 ? `${book.chapters.length} bagian` : `${book.chapters.length} sections`}
                 </dd>
               </div>
               <div>
-                <dt className="text-slate-400">Total Kata &amp; Halaman</dt>
+                <dt className="text-slate-400">{isA2 ? 'Total Kata & Halaman' : 'Total Words & Pages'}</dt>
                 <dd className="font-semibold text-slate-800 mt-0.5">
-                  {totalWords.toLocaleString()} kata (~{book.estimatedPages} hal)
+                  {isA2
+                    ? `${totalWords.toLocaleString()} kata (~${book.estimatedPages} hal)`
+                    : `${totalWords.toLocaleString()} words (~${book.estimatedPages} pages)`}
                 </dd>
               </div>
               <div>
-                <dt className="text-slate-400">Estimasi Waktu</dt>
+                <dt className="text-slate-400">{isA2 ? 'Estimasi Waktu' : 'Estimated Time'}</dt>
                 <dd className="font-semibold text-slate-800 mt-0.5">{book.estimatedTime}</dd>
               </div>
               {book.canonSource && (
                 <div className="col-span-2">
-                  <dt className="text-slate-400">Sumber Kanon / Bibliografi</dt>
+                  <dt className="text-slate-400">
+                    {isA2 ? 'Sumber Kanon / Bibliografi' : 'Canon / Bibliography Source'}
+                  </dt>
                   <dd className="font-semibold text-amber-800 mt-0.5">{book.canonSource}</dd>
                 </div>
               )}
@@ -145,8 +152,12 @@ export const BookDetailPage: React.FC = () => {
                 >
                   <BookOpen className="h-4 w-4" />
                   {continueChapter
-                    ? `Lanjutkan: ${continueChapter.title}`
-                    : `Mulai Baca: ${startChapter.title}`}
+                    ? isA2
+                      ? `Lanjutkan: ${continueChapter.title}`
+                      : `Continue: ${continueChapter.title}`
+                    : isA2
+                    ? `Mulai Baca: ${startChapter.title}`
+                    : `Start Reading: ${startChapter.title}`}
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </div>
@@ -161,10 +172,14 @@ export const BookDetailPage: React.FC = () => {
           <div className="flex items-center gap-2">
             <ListOrdered className="h-5 w-5 text-slate-700" />
             <h2 className="text-lg font-bold text-slate-900">
-              Daftar Isi ({book.chapters.length} Bagian)
+              {isA2
+                ? `Daftar Isi (${book.chapters.length} Bagian)`
+                : `Table of Contents (${book.chapters.length} Sections)`}
             </h2>
           </div>
-          <span className="text-xs text-slate-500">Pilih bab untuk membaca terpisah</span>
+          <span className="text-xs text-slate-500">
+            {isA2 ? 'Pilih bab untuk membaca terpisah' : 'Select any section to read independently'}
+          </span>
         </div>
 
         <div className="divide-y divide-slate-100">
@@ -188,25 +203,25 @@ export const BookDetailPage: React.FC = () => {
                       </span>
                       {isLastRead && (
                         <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-800">
-                          Terakhir Dibaca
+                          {isA2 ? 'Terakhir Dibaca' : 'Last Read'}
                         </span>
                       )}
                     </div>
                     <div className="mt-0.5 flex items-center gap-3 text-xs text-slate-400">
                       <span className="inline-flex items-center gap-1">
                         <FileText className="h-3 w-3" />
-                        {ch.wordCount.toLocaleString()} kata
+                        {isA2 ? `${ch.wordCount.toLocaleString()} kata` : `${ch.wordCount.toLocaleString()} words`}
                       </span>
                       <span className="inline-flex items-center gap-1">
                         <Clock className="h-3 w-3" />
-                        ~{estMinutes} menit
+                        {isA2 ? `~${estMinutes} menit` : `~${estMinutes} min`}
                       </span>
                     </div>
                   </div>
                 </div>
 
                 <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 group-hover:text-slate-900 shrink-0">
-                  Baca
+                  {isA2 ? 'Baca' : 'Read'}
                   <ArrowRight className="h-3.5 w-3.5" />
                 </span>
               </a>

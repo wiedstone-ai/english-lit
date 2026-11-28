@@ -6,14 +6,14 @@
   "toeflIbt": "80 - 105",
   "toeflItp": "550 - 635",
   "estimatedPages": 95,
-  "estimatedTime": "5 - 7 jam",
+  "estimatedTime": "5 - 7 hours",
   "coverColor": "indigo",
   "coverImage": "images/plato-apology/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Filsafat & Etika",
+  "category": "Philosophy & Ethics",
   "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
-  "description": "Dialog Sokrates tentang keadilan, kebenaran, dan metode bertanya kritis.",
+  "description": "Socratic dialogues on justice, truth, and the method of critical inquiry.",
   "chapters": [
     {
       "id": "ch-1",

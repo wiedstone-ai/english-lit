@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 130,
-  "estimatedTime": "8 - 11 jam",
+  "estimatedTime": "8 - 11 hours",
   "coverColor": "indigo",
   "coverImage": "images/descartes-method/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Filsafat & Etika",
+  "category": "Philosophy & Ethics",
   "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
-  "description": "Dasar rasionalisme modern dan argumen deduktif.",
+  "description": "Foundations of modern rationalism and deductive philosophical argument.",
   "chapters": [
     {
       "id": "ch-1",

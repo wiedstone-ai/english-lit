@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 400,
-  "estimatedTime": "22 - 30 jam",
+  "estimatedTime": "22 - 30 hours",
   "coverColor": "emerald",
   "coverImage": "images/darwin-origin/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Sains & Alam",
+  "category": "Science & Nature",
   "canonSource": "Great Books; Harvard Classics; Lubbock's 100",
-  "description": "Argumen ilmiah paling berpengaruh abad ke-19; melatih kosakata biologi & penalaran bukti.",
+  "description": "Landmark 19th-century scientific argument rich in biological and evidential vocabulary.",
   "chapters": [
     {
       "id": "ch-1",

@@ -215,11 +215,11 @@ def load_frankenstein_chapters():
     illustrations = {
         "letter-1": {
             "src": "images/frankenstein/cover.jpg",
-            "caption": "Frontispiece Edisi 1831 oleh Theodor von Holst (Public Domain)",
+            "caption": "1831 Edition Frontispiece by Theodor von Holst (Public Domain)",
         },
         "chapter-5": {
             "src": "images/frankenstein/creature-1831.jpg",
-            "caption": "Ilustrasi Edisi 1831: Penciptaan Sang Makhluk (Public Domain)",
+            "caption": "1831 Edition Illustration: Creation of the Creature (Public Domain)",
         },
     }
     chapters = []
@@ -250,20 +250,20 @@ def load_frankenstein_chapters():
 
 def load_telltale_heart():
     specs = [
-        ("story-1", "the-telltale-heart.xhtml", "The Tell-Tale Heart", "images/telltale-heart/redon-1883.jpg", "Ilustrasi oleh Odilon Redon, 1883 — 'The Tell-Tale Heart' (Public Domain)"),
-        ("story-2", "the-black-cat.xhtml", "The Black Cat", "images/telltale-heart/black-cat.jpg", "Ilustrasi The Black Cat oleh Aubrey Beardsley (Public Domain)"),
-        ("story-3", "the-cask-of-amontillado.xhtml", "The Cask of Amontillado", "images/telltale-heart/amontillado.jpg", "Ilustrasi The Cask of Amontillado oleh Harry Clarke (Public Domain)"),
-        ("story-4", "the-fall-of-the-house-of-usher.xhtml", "The Fall of the House of Usher", "images/telltale-heart/usher.jpg", "Ilustrasi The Fall of the House of Usher oleh Harry Clarke (Public Domain)"),
-        ("story-5", "the-masque-of-the-red-death.xhtml", "The Masque of the Red Death", "images/telltale-heart/masque.jpg", "Ilustrasi The Masque of the Red Death oleh Harry Clarke (Public Domain)"),
-        ("story-6", "the-pit-and-the-pendulum.xhtml", "The Pit and the Pendulum", "images/telltale-heart/pit.jpg", "Ilustrasi The Pit and the Pendulum oleh Harry Clarke (Public Domain)"),
-        ("story-7", "the-murders-in-the-rue-morgue.xhtml", "The Murders in the Rue Morgue", "images/telltale-heart/morgue.jpg", "Ilustrasi The Murders in the Rue Morgue oleh Harry Clarke (Public Domain)"),
+        ("story-1", "the-telltale-heart.xhtml", "The Tell-Tale Heart", "images/telltale-heart/redon-1883.jpg", "Illustration by Odilon Redon, 1883 — 'The Tell-Tale Heart' (Public Domain)"),
+        ("story-2", "the-black-cat.xhtml", "The Black Cat", "images/telltale-heart/black-cat.jpg", "Illustration for The Black Cat by Aubrey Beardsley (Public Domain)"),
+        ("story-3", "the-cask-of-amontillado.xhtml", "The Cask of Amontillado", "images/telltale-heart/amontillado.jpg", "Illustration for The Cask of Amontillado by Harry Clarke (Public Domain)"),
+        ("story-4", "the-fall-of-the-house-of-usher.xhtml", "The Fall of the House of Usher", "images/telltale-heart/usher.jpg", "Illustration for The Fall of the House of Usher by Harry Clarke (Public Domain)"),
+        ("story-5", "the-masque-of-the-red-death.xhtml", "The Masque of the Red Death", "images/telltale-heart/masque.jpg", "Illustration for The Masque of the Red Death by Harry Clarke (Public Domain)"),
+        ("story-6", "the-pit-and-the-pendulum.xhtml", "The Pit and the Pendulum", "images/telltale-heart/pit.jpg", "Illustration for The Pit and the Pendulum by Harry Clarke (Public Domain)"),
+        ("story-7", "the-murders-in-the-rue-morgue.xhtml", "The Murders in the Rue Morgue", "images/telltale-heart/morgue.jpg", "Illustration for The Murders in the Rue Morgue by Harry Clarke (Public Domain)"),
         ("story-8", "the-purloined-letter.xhtml", "The Purloined Letter", None, None),
-        ("story-9", "the-gold-bug.xhtml", "The Gold-Bug", "images/telltale-heart/gold-bug.jpg", "Ilustrasi The Gold-Bug oleh Harry Clarke (Public Domain)"),
+        ("story-9", "the-gold-bug.xhtml", "The Gold-Bug", "images/telltale-heart/gold-bug.jpg", "Illustration for The Gold-Bug by Harry Clarke (Public Domain)"),
         ("story-10", "the-oval-portrait.xhtml", "The Oval Portrait", None, None),
-        ("story-11", "ligeia.xhtml", "Ligeia", "images/telltale-heart/ligeia.jpg", "Ilustrasi Ligeia oleh Harry Clarke (Public Domain)"),
-        ("story-12", "a-descent-into-the-maelstrom.xhtml", "A Descent into the Maelström", "images/telltale-heart/maelstrom.jpg", "Ilustrasi A Descent into the Maelström oleh Harry Clarke (Public Domain)"),
-        ("story-13", "ms-found-in-a-bottle.xhtml", "MS. Found in a Bottle", "images/telltale-heart/ms-bottle.jpg", "Ilustrasi MS. Found in a Bottle oleh Harry Clarke (Public Domain)"),
-        ("story-14", "the-mystery-of-marie-roget.xhtml", "The Mystery of Marie Rogêt", "images/telltale-heart/marie-roget.jpg", "Ilustrasi The Mystery of Marie Rogêt (Public Domain)"),
+        ("story-11", "ligeia.xhtml", "Ligeia", "images/telltale-heart/ligeia.jpg", "Illustration for Ligeia by Harry Clarke (Public Domain)"),
+        ("story-12", "a-descent-into-the-maelstrom.xhtml", "A Descent into the Maelström", "images/telltale-heart/maelstrom.jpg", "Illustration for A Descent into the Maelström by Harry Clarke (Public Domain)"),
+        ("story-13", "ms-found-in-a-bottle.xhtml", "MS. Found in a Bottle", "images/telltale-heart/ms-bottle.jpg", "Illustration for MS. Found in a Bottle by Harry Clarke (Public Domain)"),
+        ("story-14", "the-mystery-of-marie-roget.xhtml", "The Mystery of Marie Rogêt", "images/telltale-heart/marie-roget.jpg", "Classic Illustration for The Mystery of Marie Rogêt (Public Domain)"),
     ]
     chapters = []
     for ch_id, fname, title, img_src, img_cap in specs:
@@ -354,10 +354,10 @@ BOOKS_DATA = [
         "toeflIbt": "42 - 71",
         "toeflItp": "460 - 542",
         "estimatedPages": 110,
-        "estimatedTime": "5 - 7 jam",
+        "estimatedTime": "5 - 7 hours",
         "coverColor": "sky",
         "isUnabridged": False,
-        "description": "Kisah klasik penuh imajinasi dan dialog aktif. Sangat bagus untuk memperkaya kosakata percakapan, ekspresi heran, dan deskripsi.",
+        "description": "An imaginative classic rich in lively dialogue, wordplay, and descriptive conversational vocabulary.",
         "chapters": [
             {
                 "id": "ch-1",
@@ -391,10 +391,10 @@ BOOKS_DATA = [
         "toeflIbt": "72 - 94",
         "toeflItp": "543 - 626",
         "estimatedPages": 90,
-        "estimatedTime": "5 - 6 jam",
+        "estimatedTime": "5 - 6 hours",
         "coverColor": "amber",
         "isUnabridged": False,
-        "description": "Thriller psikologis klasik dengan gaya bahasa analitis dan formal. Cocok untuk meningkatkan penguasaan kosakata tingkat B2 dan persiapan TOEFL.",
+        "description": "A classic psychological thriller with analytical, formal prose—ideal for building B2 vocabulary and TOEFL reading readiness.",
         "chapters": [
             {
                 "id": "ch-1",
@@ -429,14 +429,14 @@ BOOKS_DATA = [
         "toeflIbt": "72 - 94",
         "toeflItp": "543 - 626",
         "estimatedPages": 180,
-        "estimatedTime": "9 - 12 jam",
+        "estimatedTime": "9 - 12 hours",
         "coverColor": "amber",
         "coverImage": "images/telltale-heart/cover.jpg",
         "isUnabridged": True,
         "unabridgedType": "fiction",
-        "category": "Sastra & Horor Psikologis",
-        "canonSource": "Kanon Sastra Klasik Amerika",
-        "description": "Kumpulan 14 cerpen klasik lengkap (unabridged) karya Edgar Allan Poe: The Tell-Tale Heart, The Black Cat, MS. Found in a Bottle, The Mystery of Marie Rogêt, The Fall of the House of Usher, dan lainnya.",
+        "category": "Fiction & Psychological Horror",
+        "canonSource": "American Literary Canon",
+        "description": "Unabridged collection of 14 classic tales by Edgar Allan Poe, including The Tell-Tale Heart, The Black Cat, MS. Found in a Bottle, The Mystery of Marie Rogêt, and The Fall of the House of Usher.",
         "chapters": load_telltale_heart(),
     },
     {
@@ -447,46 +447,46 @@ BOOKS_DATA = [
         "toeflIbt": "95 - 120",
         "toeflItp": "627 - 677",
         "estimatedPages": 240,
-        "estimatedTime": "13 - 17 jam",
+        "estimatedTime": "13 - 17 hours",
         "coverColor": "rose",
         "coverImage": "images/frankenstein/cover.jpg",
         "isUnabridged": True,
         "unabridgedType": "fiction",
-        "category": "Sastra & Novel Gotik",
-        "canonSource": "Kanon Sastra Klasik Inggris",
-        "description": "Versi lengkap (unabridged: 4 Surat + 24 Bab). Kaya kosakata emosional mendalam, filsafat moral, dan sains awal.",
+        "category": "Fiction & Gothic Novel",
+        "canonSource": "English Literary Canon",
+        "description": "Complete unabridged edition (4 Letters + 24 Chapters), rich in deep emotional vocabulary, moral philosophy, and early scientific prose.",
         "chapters": load_frankenstein_chapters(),
     },
 ]
 
-# Append all 25 Liberal Arts Canon works fetched into scripts/raw/
+# Append all 26 Liberal Arts Canon works fetched into scripts/raw/
 CANON_SPECS = [
-    ("plato-apology", "Apology, Crito & Phaedo", "Plato", "B2 - C1", "80 - 105", "550 - 635", 95, "5 - 7 jam", "indigo", "Filsafat & Etika", "Great Books; Harvard Classics; Lubbock's 100", "Dialog Sokrates tentang keadilan, kebenaran, dan metode bertanya kritis."),
-    ("plato-republic", "The Republic", "Plato", "C1", "95 - 120", "627 - 677", 320, "18 - 25 jam", "indigo", "Filsafat & Etika", "Great Books; Lubbock's 100", "Karya induk tentang keadilan, negara ideal, alegori gua, dan filsafat politik."),
-    ("aristotle-ethics", "Nicomachean Ethics", "Aristotle", "C1 - C2", "105 - 120", "645 - 677", 260, "16 - 22 jam", "indigo", "Filsafat & Etika", "Great Books; Lubbock's 100", "Etika kebajikan (virtue), eudaimonia, dan terminologi analitis klasik."),
-    ("marcus-aurelius-meditations", "Meditations", "Marcus Aurelius", "B2 - C1", "80 - 105", "550 - 635", 130, "7 - 10 jam", "slate", "Filsafat & Etika", "Great Books; Harvard Classics; Lubbock's 100", "Refleksi Stoikisme dalam paragraf singkat; kuat untuk kosakata ketenangan & karakter."),
-    ("epictetus-discourses", "Discourses", "Epictetus", "B2 - C1", "80 - 105", "550 - 635", 180, "10 - 14 jam", "slate", "Filsafat & Etika", "Great Books; Harvard Classics; Lubbock's 100", "Filsafat Stoik praktis tentang kendali diri dan logika kehidupan sehari-hari."),
-    ("augustine-confessions", "Confessions", "Augustine of Hippo", "C1", "95 - 120", "627 - 677", 300, "17 - 23 jam", "slate", "Filsafat & Etika", "Great Books; Harvard Classics", "Otobiografi filosofis klasik pertama di Barat; kaya kosakata introspeksi."),
-    ("descartes-method", "Discourse on Method & Meditations", "René Descartes", "C1", "95 - 120", "627 - 677", 130, "8 - 11 jam", "indigo", "Filsafat & Etika", "Great Books; Harvard Classics; Lubbock's 100", "Dasar rasionalisme modern dan argumen deduktif."),
-    ("hume-enquiry", "An Enquiry Concerning Human Understanding", "David Hume", "C1 - C2", "105 - 120", "645 - 677", 150, "9 - 13 jam", "indigo", "Filsafat & Etika", "Great Books; Harvard Classics; Lubbock's 100", "Empirisme Inggris dengan prosa abad ke-18 yang presisi dan elegan."),
-    ("bacon-essays", "Essays (Civil and Moral)", "Francis Bacon", "C1", "95 - 120", "627 - 677", 140, "8 - 11 jam", "amber", "Esai & Pemikiran", "Great Books; Harvard Classics; Lubbock's 100", "Aforisme padat tentang kebijaksanaan, ilmu pengetahuan, dan kepemimpinan."),
-    ("montaigne-essays", "Essays (Book I)", "Michel de Montaigne", "C1", "95 - 120", "627 - 677", 220, "13 - 17 jam", "amber", "Esai & Pemikiran", "Great Books; Harvard Classics; Lubbock's 100", "Pelopor genre esai modern dengan gaya reflektif, skeptis, dan humanis."),
-    ("emerson-essays", "Essays & Self-Reliance", "Ralph Waldo Emerson", "C1", "95 - 120", "627 - 677", 160, "9 - 12 jam", "amber", "Esai & Pemikiran", "Harvard Classics", "Pemikiran kemandirian intelektual Amerika dengan retorika yang kuat."),
-    ("mill-on-liberty", "On Liberty", "John Stuart Mill", "C1", "95 - 120", "627 - 677", 130, "8 - 11 jam", "amber", "Esai & Pemikiran", "Great Books; Harvard Classics", "Argumen klasik tentang kebebasan berpikir & berpendapat; sangat relevan untuk esai akademik."),
-    ("machiavelli-prince", "The Prince", "Niccolò Machiavelli", "B2 - C1", "85 - 105", "580 - 635", 100, "5 - 7 jam", "rose", "Politik & Ekonomi", "Great Books; Harvard Classics", "Analisis realpolitik klasik; ringkas, lugas, dan kaya kosakata kenegaraan."),
-    ("locke-government", "Two Treatises of Government", "John Locke", "C1", "95 - 120", "627 - 677", 140, "8 - 11 jam", "slate", "Politik & Ekonomi", "Great Books", "Konsep hak asasi alamiah, kontrak sosial, dan pemerintahan konstitusional."),
-    ("smith-wealth-of-nations", "The Wealth of Nations", "Adam Smith", "C1 - C2", "105 - 120", "645 - 677", 450, "25 - 35 jam", "slate", "Politik & Ekonomi", "Great Books; Harvard Classics; Lubbock's 100", "Fondasi ilmu ekonomi modern, pembagian kerja, dan mekanisme pasar."),
-    ("federalist-papers", "The Federalist Papers", "Hamilton, Madison & Jay", "C1 - C2", "105 - 120", "645 - 677", 420, "24 - 32 jam", "slate", "Politik & Ekonomi", "Great Books; Harvard Classics", "Esai argumen politik dan hukum tata negara tingkat tinggi."),
-    ("darwin-beagle", "The Voyage of the Beagle", "Charles Darwin", "B2 - C1", "85 - 105", "580 - 635", 420, "22 - 28 jam", "emerald", "Sains & Alam", "Harvard Classics; Lubbock's 100", "Catatan perjalanan ilmiah yang naratif dan ramah pembaca sebelum Origin of Species."),
-    ("darwin-origin", "On the Origin of Species", "Charles Darwin", "C1", "95 - 120", "627 - 677", 400, "22 - 30 jam", "emerald", "Sains & Alam", "Great Books; Harvard Classics; Lubbock's 100", "Argumen ilmiah paling berpengaruh abad ke-19; melatih kosakata biologi & penalaran bukti."),
-    ("galileo-two-new-sciences", "Dialogues Concerning Two New Sciences", "Galileo Galilei", "C1", "95 - 120", "627 - 677", 180, "11 - 15 jam", "emerald", "Sains & Alam", "Great Books", "Dasar metode eksperimen fisika dan mekanika modern dalam bentuk dialog."),
-    ("homer-odyssey", "The Odyssey", "Homer", "B2 - C1", "80 - 105", "550 - 635", 300, "16 - 22 jam", "sky", "Sastra & Epik", "Great Books; Harvard Classics; Lubbock's 100", "Epik petualangan klasik kepulangan Odysseus menuju Ithaca."),
-    ("homer-iliad", "The Iliad", "Homer", "C1", "95 - 120", "627 - 677", 380, "20 - 28 jam", "sky", "Sastra & Epik", "Great Books; Lubbock's 100", "Epik perang Troya tentang kehormatan, amarah, dan tragedi manusia."),
-    ("dante-divine-comedy", "The Divine Comedy", "Dante Alighieri", "C1 - C2", "105 - 120", "645 - 677", 360, "20 - 28 jam", "rose", "Sastra & Epik", "Great Books; Harvard Classics; Lubbock's 100", "Simbolisme moral, teologi, dan imaji sastra Abad Pertengahan (Inferno, Purgatorio, Paradiso)."),
-    ("shakespeare-hamlet", "Hamlet", "William Shakespeare", "C1 - C2", "105 - 120", "645 - 677", 120, "7 - 10 jam", "rose", "Sastra & Drama", "Great Books; Harvard Classics; Lubbock's 100", "Tragedi puncak bahasa Inggris klasik; sangat kaya idiom, metafora, & psikologi karakter."),
-    ("shakespeare-macbeth", "Macbeth", "William Shakespeare", "C1 - C2", "105 - 120", "645 - 677", 95, "5 - 8 jam", "rose", "Sastra & Drama", "Great Books; Harvard Classics; Lubbock's 100", "Tragedi ambisi dan rasa bersalah; salah satu drama Shakespeare yang paling padat & intens."),
-    ("swift-gulliver", "Gulliver's Travels", "Jonathan Swift", "B2 - C1", "85 - 105", "580 - 635", 260, "14 - 19 jam", "amber", "Sastra & Novel", "Great Books; Lubbock's 100", "Satir sosial & politik yang tajam dengan gaya bahasa narasi petualangan."),
-    ("austen-pride-prejudice", "Pride and Prejudice", "Jane Austen", "C1", "95 - 120", "627 - 677", 340, "18 - 24 jam", "rose", "Sastra & Novel", "Lubbock's 100", "Ironi halus, struktur kalimat kompleks, dan kosakata tata krama sosial abad ke-19."),
+    ("plato-apology", "Apology, Crito & Phaedo", "Plato", "B2 - C1", "80 - 105", "550 - 635", 95, "5 - 7 hours", "indigo", "Philosophy & Ethics", "Great Books; Harvard Classics; Lubbock's 100", "Socratic dialogues on justice, truth, and the method of critical inquiry."),
+    ("plato-republic", "The Republic", "Plato", "C1", "95 - 120", "627 - 677", 320, "18 - 25 hours", "indigo", "Philosophy & Ethics", "Great Books; Lubbock's 100", "Foundational work on justice, the ideal state, the Allegory of the Cave, and political philosophy."),
+    ("aristotle-ethics", "Nicomachean Ethics", "Aristotle", "C1 - C2", "105 - 120", "645 - 677", 260, "16 - 22 hours", "indigo", "Philosophy & Ethics", "Great Books; Lubbock's 100", "Classical treatise on virtue ethics, eudaimonia, and analytical moral terminology."),
+    ("marcus-aurelius-meditations", "Meditations", "Marcus Aurelius", "B2 - C1", "80 - 105", "550 - 635", 130, "7 - 10 hours", "slate", "Philosophy & Ethics", "Great Books; Harvard Classics; Lubbock's 100", "Concise Stoic reflections on composure, duty, and moral character."),
+    ("epictetus-discourses", "Discourses", "Epictetus", "B2 - C1", "80 - 105", "550 - 635", 180, "10 - 14 hours", "slate", "Philosophy & Ethics", "Great Books; Harvard Classics; Lubbock's 100", "Practical Stoic philosophy on self-mastery and everyday reasoning."),
+    ("augustine-confessions", "Confessions", "Augustine of Hippo", "C1", "95 - 120", "627 - 677", 300, "17 - 23 hours", "slate", "Philosophy & Ethics", "Great Books; Harvard Classics", "The first Western philosophical autobiography, rich in introspective and theological vocabulary."),
+    ("descartes-method", "Discourse on Method & Meditations", "René Descartes", "C1", "95 - 120", "627 - 677", 130, "8 - 11 hours", "indigo", "Philosophy & Ethics", "Great Books; Harvard Classics; Lubbock's 100", "Foundations of modern rationalism and deductive philosophical argument."),
+    ("hume-enquiry", "An Enquiry Concerning Human Understanding", "David Hume", "C1 - C2", "105 - 120", "645 - 677", 150, "9 - 13 hours", "indigo", "Philosophy & Ethics", "Great Books; Harvard Classics; Lubbock's 100", "British empiricism written in precise, elegant 18th-century prose."),
+    ("bacon-essays", "Essays (Civil and Moral)", "Francis Bacon", "C1", "95 - 120", "627 - 677", 140, "8 - 11 hours", "amber", "Essays & Thought", "Great Books; Harvard Classics; Lubbock's 100", "Dense aphorisms on wisdom, knowledge, governance, and human nature."),
+    ("montaigne-essays", "Essays (Book I)", "Michel de Montaigne", "C1", "95 - 120", "627 - 677", 220, "13 - 17 hours", "amber", "Essays & Thought", "Great Books; Harvard Classics; Lubbock's 100", "Pioneer of the modern essay in a reflective, skeptical, and humanist style."),
+    ("emerson-essays", "Essays & Self-Reliance", "Ralph Waldo Emerson", "C1", "95 - 120", "627 - 677", 160, "9 - 12 hours", "amber", "Essays & Thought", "Harvard Classics", "American intellectual self-reliance expressed with vivid rhetorical force."),
+    ("mill-on-liberty", "On Liberty", "John Stuart Mill", "C1", "95 - 120", "627 - 677", 130, "8 - 11 hours", "amber", "Essays & Thought", "Great Books; Harvard Classics", "Classic defense of freedom of thought and expression; highly relevant for academic essays."),
+    ("machiavelli-prince", "The Prince", "Niccolò Machiavelli", "B2 - C1", "85 - 105", "580 - 635", 100, "5 - 7 hours", "rose", "Politics & Economics", "Great Books; Harvard Classics", "Crisp, direct treatise on political realism and statecraft vocabulary."),
+    ("locke-government", "Two Treatises of Government", "John Locke", "C1", "95 - 120", "627 - 677", 140, "8 - 11 hours", "slate", "Politics & Economics", "Great Books", "Foundational ideas on natural rights, social contract, and constitutional government."),
+    ("smith-wealth-of-nations", "The Wealth of Nations", "Adam Smith", "C1 - C2", "105 - 120", "645 - 677", 450, "25 - 35 hours", "slate", "Politics & Economics", "Great Books; Harvard Classics; Lubbock's 100", "Founding text of modern economics, division of labor, and market mechanisms."),
+    ("federalist-papers", "The Federalist Papers", "Hamilton, Madison & Jay", "C1 - C2", "105 - 120", "645 - 677", 420, "24 - 32 hours", "slate", "Politics & Economics", "Great Books; Harvard Classics", "High-level essays on constitutional law, federalism, and political argumentation."),
+    ("darwin-beagle", "The Voyage of the Beagle", "Charles Darwin", "B2 - C1", "85 - 105", "580 - 635", 420, "22 - 28 hours", "emerald", "Science & Nature", "Harvard Classics; Lubbock's 100", "Narrative scientific travelogue—an accessible prelude to Origin of Species."),
+    ("darwin-origin", "On the Origin of Species", "Charles Darwin", "C1", "95 - 120", "627 - 677", 400, "22 - 30 hours", "emerald", "Science & Nature", "Great Books; Harvard Classics; Lubbock's 100", "Landmark 19th-century scientific argument rich in biological and evidential vocabulary."),
+    ("galileo-two-new-sciences", "Dialogues Concerning Two New Sciences", "Galileo Galilei", "C1", "95 - 120", "627 - 677", 180, "11 - 15 hours", "emerald", "Science & Nature", "Great Books", "Foundations of modern experimental physics and mechanics in dialogue form."),
+    ("homer-odyssey", "The Odyssey", "Homer", "B2 - C1", "80 - 105", "550 - 635", 300, "16 - 22 hours", "sky", "Fiction & Epic", "Great Books; Harvard Classics; Lubbock's 100", "Classical epic of Odysseus's perilous journey home to Ithaca."),
+    ("homer-iliad", "The Iliad", "Homer", "C1", "95 - 120", "627 - 677", 380, "20 - 28 hours", "sky", "Fiction & Epic", "Great Books; Lubbock's 100", "Epic of the Trojan War exploring honor, wrath, and human tragedy."),
+    ("dante-divine-comedy", "The Divine Comedy", "Dante Alighieri", "C1 - C2", "105 - 120", "645 - 677", 360, "20 - 28 hours", "rose", "Fiction & Epic", "Great Books; Harvard Classics; Lubbock's 100", "Medieval poetic masterpiece across Inferno, Purgatorio, and Paradiso."),
+    ("shakespeare-hamlet", "Hamlet", "William Shakespeare", "C1 - C2", "105 - 120", "645 - 677", 120, "7 - 10 hours", "rose", "Fiction & Drama", "Great Books; Harvard Classics; Lubbock's 100", "Pinnacle of English tragedy, rich in metaphor, idiom, and psychological depth."),
+    ("shakespeare-macbeth", "Macbeth", "William Shakespeare", "C1 - C2", "105 - 120", "645 - 677", 95, "5 - 8 hours", "rose", "Fiction & Drama", "Great Books; Harvard Classics; Lubbock's 100", "Intense tragedy of ambition and guilt in Shakespeare's most compact play."),
+    ("swift-gulliver", "Gulliver's Travels", "Jonathan Swift", "B2 - C1", "85 - 105", "580 - 635", 260, "14 - 19 hours", "amber", "Fiction & Novel", "Great Books; Lubbock's 100", "Sharp social and political satire told through imaginative travel narrative."),
+    ("austen-pride-prejudice", "Pride and Prejudice", "Jane Austen", "C1", "95 - 120", "627 - 677", 340, "18 - 24 hours", "rose", "Fiction & Novel", "Lubbock's 100", "Subtle irony, complex syntax, and 19th-century social manners vocabulary."),
 ]
 
 ILLUST_MANIFEST_PATH = ROOT / "scripts" / "illustrations_manifest.json"
@@ -507,7 +507,7 @@ for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc
             if not chapters[target_idx].get("illustration"):
                 chapters[target_idx]["illustration"] = art["interior"]
 
-        FICTION_CATS = ("Sastra & Epik", "Sastra & Drama", "Sastra & Novel")
+        FICTION_CATS = ("Fiction & Epic", "Fiction & Drama", "Fiction & Novel")
         BOOKS_DATA.append({
             "id": bid,
             "title": title,

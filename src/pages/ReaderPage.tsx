@@ -175,6 +175,7 @@ export const ReaderPage: React.FC = () => {
     );
   }
 
+  const isA2 = book.cefr === 'A2' && !book.isUnabridged;
   const backHref = book.isUnabridged
     ? book.unabridgedType === 'fiction'
       ? `${base}unabridged-fiction.html`
@@ -211,10 +212,10 @@ export const ReaderPage: React.FC = () => {
             <a
               href={`${base}book.html?book=${book.id}`}
               className={`inline-flex items-center gap-1 text-xs font-semibold hover:underline ${theme.muted}`}
-              title="Buka Daftar Isi & Bibliografi"
+              title={isA2 ? 'Buka Daftar Isi & Bibliografi' : 'Open Table of Contents & Bibliography'}
             >
               <ListOrdered className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">Daftar Isi</span>
+              <span className="hidden sm:inline">{isA2 ? 'Daftar Isi' : 'Contents'}</span>
             </a>
             <select
               value={currentChapterId || ''}
@@ -223,7 +224,7 @@ export const ReaderPage: React.FC = () => {
             >
               {book.chapters.map((ch) => (
                 <option key={ch.id} value={ch.id} className="text-slate-900">
-                  {ch.title} ({ch.wordCount.toLocaleString()} kata)
+                  {ch.title} ({ch.wordCount.toLocaleString()} {isA2 ? 'kata' : 'words'})
                 </option>
               ))}
             </select>
@@ -288,7 +289,7 @@ export const ReaderPage: React.FC = () => {
                   <PanelRightOpen className="h-3.5 w-3.5" />
                 )}
                 <span className="hidden sm:inline">
-                  {showSummaries ? 'Tutup Ringkasan' : 'Ringkasan'}
+                  {showSummaries ? 'Close Summary' : 'Summary'}
                 </span>
               </button>
             )}
@@ -307,11 +308,13 @@ export const ReaderPage: React.FC = () => {
             {book.isUnabridged ? ' • Unabridged' : ''}
           </div>
           <h1 className="mt-1 font-serif-reader text-2xl sm:text-3xl font-bold">
-            {chapter?.title || 'Memuat bab...'}
+            {chapter?.title || (isA2 ? 'Memuat bab...' : 'Loading chapter...')}
           </h1>
           {chapter && (
             <p className={`mt-1 text-xs ${theme.muted}`}>
-              {chapter.wordCount.toLocaleString()} kata • {chapter.uniqueLemmas.length.toLocaleString()} kosakata unik
+              {chapter.wordCount.toLocaleString()} {isA2 ? 'kata' : 'words'} •{' '}
+              {chapter.uniqueLemmas.length.toLocaleString()}{' '}
+              {isA2 ? 'kosakata unik' : 'unique words'}
             </p>
           )}
         </div>
@@ -324,7 +327,10 @@ export const ReaderPage: React.FC = () => {
             >
               <div className="flex items-center gap-2 text-sm font-semibold">
                 <BookOpen className="h-4 w-4 text-amber-600" />
-                <span>Pre-Reading Vocabulary Preview ({previewWords.length} kata kunci)</span>
+                <span>
+                  Pre-Reading Vocabulary Preview ({previewWords.length}{' '}
+                  {isA2 ? 'kata kunci' : 'key words'})
+                </span>
               </div>
               {showPreview ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
             </button>
@@ -427,7 +433,7 @@ export const ReaderPage: React.FC = () => {
                       >
                         <div className="flex items-center justify-between gap-2 mb-1">
                           <span className={`font-bold uppercase tracking-wider text-[10px] ${theme.muted}`}>
-                            Ringkasan §{pIdx + 1}
+                            Summary §{pIdx + 1}
                           </span>
                           <button
                             onClick={() => setShowSummaries(false)}
@@ -465,7 +471,7 @@ export const ReaderPage: React.FC = () => {
               onClick={() => goToChapter(nextChapter.id)}
               className="inline-flex items-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white hover:bg-slate-800 cursor-pointer"
             >
-              <span>Lanjut: {nextChapter.title}</span>
+              <span>{isA2 ? `Lanjut: ${nextChapter.title}` : `Next: ${nextChapter.title}`}</span>
               <ArrowRight className="h-4 w-4" />
             </button>
           )}

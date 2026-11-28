@@ -6,14 +6,14 @@
   "toeflIbt": "95 - 120",
   "toeflItp": "627 - 677",
   "estimatedPages": 340,
-  "estimatedTime": "18 - 24 jam",
+  "estimatedTime": "18 - 24 hours",
   "coverColor": "rose",
   "coverImage": "images/austen-pride-prejudice/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "fiction",
-  "category": "Sastra & Novel",
+  "category": "Fiction & Novel",
   "canonSource": "Lubbock's 100",
-  "description": "Ironi halus, struktur kalimat kompleks, dan kosakata tata krama sosial abad ke-19.",
+  "description": "Subtle irony, complex syntax, and 19th-century social manners vocabulary.",
   "chapters": [
     {
       "id": "ch-1",

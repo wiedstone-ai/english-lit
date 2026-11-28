@@ -29,12 +29,12 @@ const LEVEL_DESCRIPTIONS: Record<string, { title: string; subtitle: string; toef
   },
   B1: {
     title: 'Level B1 — Intermediate',
-    subtitle: 'Dialog aktif dan narasi cerita yang jelas untuk memperkaya kosakata percakapan.',
+    subtitle: 'Lively dialogue and clear storytelling to expand conversational and narrative vocabulary.',
     toefl: 'TOEFL iBT 42–71 • TOEFL ITP 460–542',
   },
   B2: {
     title: 'Level B2 — Upper-Intermediate',
-    subtitle: 'Struktur kalimat lebih variatif, mulai banyak idiom, nuansa emosi, dan istilah analitis.',
+    subtitle: 'Varied sentence structures, idioms, emotional nuance, and analytical prose.',
     toefl: 'TOEFL iBT 72–94 • TOEFL ITP 543–626',
   },
 };
@@ -96,6 +96,7 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
           lastRead ? `&ch=${lastRead.chapterId}` : ''
         }`;
 
+        const isA2 = book.cefr === 'A2' && !book.isUnabridged;
         return (
           <article
             key={book.id}
@@ -117,7 +118,9 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                   <a href={bookDetailUrl} className="hover:underline">
                     <h2 className="font-serif-reader text-xl font-bold leading-snug">{book.title}</h2>
                   </a>
-                  <p className="mt-1 text-xs text-white/80">oleh {book.author}</p>
+                  <p className="mt-1 text-xs text-white/80">
+                    {isA2 ? `oleh ${book.author}` : `by ${book.author}`}
+                  </p>
                   <p className="mt-2 text-[11px] font-medium text-white/90">
                     TOEFL iBT {book.toeflIbt} • ITP {book.toeflItp}
                   </p>
@@ -126,7 +129,7 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                 {book.coverImage && (
                   <img
                     src={`${base}${book.coverImage}`}
-                    alt={`Sampul ${book.title}`}
+                    alt={isA2 ? `Sampul ${book.title}` : `Cover of ${book.title}`}
                     className="h-24 w-17 shrink-0 rounded-lg object-cover shadow-md ring-1 ring-white/30"
                     loading="lazy"
                   />
@@ -140,7 +143,7 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                   <div className="mb-3 flex flex-wrap gap-1.5">
                     {book.category && (
                       <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-700">
-                        Kategori: {book.category}
+                        {isA2 ? `Kategori: ${book.category}` : `Category: ${book.category}`}
                       </span>
                     )}
                     {book.canonSource && (
@@ -156,7 +159,9 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                 <div className="mt-4 flex flex-wrap gap-3 text-xs text-slate-500">
                   <span className="inline-flex items-center gap-1">
                     <FileText className="h-3.5 w-3.5" />
-                    ~{book.estimatedPages} hal ({book.chapterCount} bagian)
+                    {isA2
+                      ? `~${book.estimatedPages} hal (${book.chapterCount} bagian)`
+                      : `~${book.estimatedPages} pages (${book.chapterCount} sections)`}
                   </span>
                   <span className="inline-flex items-center gap-1">
                     <Clock className="h-3.5 w-3.5" />
@@ -166,7 +171,9 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
 
                 <div className="mt-4">
                   <div className="flex justify-between text-xs mb-1">
-                    <span className="text-slate-500">Kosakata unik ditandai dikuasai</span>
+                    <span className="text-slate-500">
+                      {isA2 ? 'Kosakata unik ditandai dikuasai' : 'Unique words marked known'}
+                    </span>
                     <span className="font-semibold text-slate-700">{explicitKnownPct}%</span>
                   </div>
                   <div className="h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
@@ -183,13 +190,21 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
                   href={bookDetailUrl}
                   className="text-xs font-semibold text-slate-600 hover:text-slate-900 hover:underline"
                 >
-                  Daftar Isi ({book.chapterCount})
+                  {isA2 ? `Daftar Isi (${book.chapterCount})` : `Contents (${book.chapterCount})`}
                 </a>
                 <a
                   href={book.isUnabridged && !lastRead ? bookDetailUrl : readerUrl}
                   className="inline-flex items-center gap-1.5 rounded-lg bg-slate-900 px-3.5 py-2 text-xs font-semibold text-white hover:bg-slate-800 transition-colors"
                 >
-                  {lastRead ? 'Lanjutkan Baca' : book.isUnabridged ? 'Pilih Bab' : 'Mulai Baca'}
+                  {isA2
+                    ? lastRead
+                      ? 'Lanjutkan Baca'
+                      : 'Mulai Baca'
+                    : lastRead
+                    ? 'Continue Reading'
+                    : book.isUnabridged
+                    ? 'Select Chapter'
+                    : 'Start Reading'}
                   <ArrowRight className="h-3.5 w-3.5" />
                 </a>
               </div>
@@ -355,25 +370,25 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
       ? {
           badge: 'Unabridged Fiction',
           badgeClass: 'bg-rose-700 text-white',
-          title: 'Koleksi Unabridged — Fiction (Fiksi Klasik)',
+          title: 'Unabridged Collection — Classic Fiction',
           subtitle:
-            'Novel, cerpen, epik, dan drama klasik dalam teks utuh beserta ilustrasi serta keterangan kategori & level CEFR/TOEFL.',
+            'Complete, unadapted novels, short stories, epics, and plays with classic illustrations and CEFR/TOEFL level indicators.',
         }
       : mode === 'unabridged-nonfiction'
       ? {
           badge: 'Unabridged Non-Fiction',
           badgeClass: 'bg-indigo-700 text-white',
-          title: 'Koleksi Unabridged — Non-Fiction (Liberal Arts)',
+          title: 'Unabridged Collection — Non-Fiction (Liberal Arts)',
           subtitle:
-            'Karya filsafat, esai, sejarah pemikiran, politik, ekonomi, dan sains klasik dalam teks utuh beserta keterangan kategori & level CEFR/TOEFL.',
+            'Complete works in philosophy, essays, politics, economics, and science from Great Books, Harvard Classics, and Lubbock\'s 100.',
         }
       : mode === 'unabridged'
       ? {
           badge: 'Unabridged Collection',
           badgeClass: 'bg-rose-700 text-white',
-          title: 'Koleksi Bacaan Unabridged (Teks Utuh)',
+          title: 'Unabridged Classics Collection',
           subtitle:
-            'Disajikan terpisah dari kategori level bertingkat. Setiap judul tetap mencantumkan level CEFR dan rentang TOEFL secara jelas.',
+            'Presented separately from graded levels, with each title clearly labeled with its CEFR level and TOEFL range.',
         }
       : {
           badge: `CEFR ${level}`,
@@ -381,6 +396,8 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
           title: LEVEL_DESCRIPTIONS[level || 'A2'].title,
           subtitle: `${LEVEL_DESCRIPTIONS[level || 'A2'].subtitle} (${LEVEL_DESCRIPTIONS[level || 'A2'].toefl})`,
         };
+
+  const isA2Page = mode === 'level' && level === 'A2';
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8">
@@ -393,10 +410,12 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
       </div>
 
       {loading ? (
-        <div className="py-12 text-center text-slate-500">Memuat daftar bacaan...</div>
+        <div className="py-12 text-center text-slate-500">
+          {isA2Page ? 'Memuat daftar bacaan...' : 'Loading reading list...'}
+        </div>
       ) : displayedBooks.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center text-slate-500">
-          Belum ada bacaan di halaman ini.
+          {isA2Page ? 'Belum ada bacaan di halaman ini.' : 'No books available on this page yet.'}
         </div>
       ) : (
         renderBookGrid(displayedBooks)

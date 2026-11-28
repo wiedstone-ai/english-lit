@@ -6,14 +6,14 @@
   "toeflIbt": "85 - 105",
   "toeflItp": "580 - 635",
   "estimatedPages": 260,
-  "estimatedTime": "14 - 19 jam",
+  "estimatedTime": "14 - 19 hours",
   "coverColor": "amber",
   "coverImage": "images/swift-gulliver/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "fiction",
-  "category": "Sastra & Novel",
+  "category": "Fiction & Novel",
   "canonSource": "Great Books; Lubbock's 100",
-  "description": "Satir sosial & politik yang tajam dengan gaya bahasa narasi petualangan.",
+  "description": "Sharp social and political satire told through imaginative travel narrative.",
   "chapters": [
     {
       "id": "ch-1",

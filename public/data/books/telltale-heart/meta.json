@@ -6,14 +6,14 @@
   "toeflIbt": "72 - 94",
   "toeflItp": "543 - 626",
   "estimatedPages": 180,
-  "estimatedTime": "9 - 12 jam",
+  "estimatedTime": "9 - 12 hours",
   "coverColor": "amber",
   "coverImage": "images/telltale-heart/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "fiction",
-  "category": "Sastra & Horor Psikologis",
-  "canonSource": "Kanon Sastra Klasik Amerika",
-  "description": "Kumpulan 14 cerpen klasik lengkap (unabridged) karya Edgar Allan Poe: The Tell-Tale Heart, The Black Cat, MS. Found in a Bottle, The Mystery of Marie Rogêt, The Fall of the House of Usher, dan lainnya.",
+  "category": "Fiction & Psychological Horror",
+  "canonSource": "American Literary Canon",
+  "description": "Unabridged collection of 14 classic tales by Edgar Allan Poe, including The Tell-Tale Heart, The Black Cat, MS. Found in a Bottle, The Mystery of Marie Rogêt, and The Fall of the House of Usher.",
   "chapters": [
     {
       "id": "story-1",

@@ -6,14 +6,14 @@
   "toeflIbt": "105 - 120",
   "toeflItp": "645 - 677",
   "estimatedPages": 420,
-  "estimatedTime": "24 - 32 jam",
+  "estimatedTime": "24 - 32 hours",
   "coverColor": "slate",
   "coverImage": "images/federalist-papers/cover.jpg",
   "isUnabridged": true,
   "unabridgedType": "nonfiction",
-  "category": "Politik & Ekonomi",
+  "category": "Politics & Economics",
   "canonSource": "Great Books; Harvard Classics",
-  "description": "Esai argumen politik dan hukum tata negara tingkat tinggi.",
+  "description": "High-level essays on constitutional law, federalism, and political argumentation.",
   "chapters": [
     {
       "id": "ch-1",
