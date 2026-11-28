@@ -17,8 +17,53 @@
   "chapters": [
     {
       "id": "ch-1",
-      "title": "Republic",
-      "wordCount": 216314
+      "title": "Book I",
+      "wordCount": 12363
+    },
+    {
+      "id": "ch-2",
+      "title": "Book II",
+      "wordCount": 11602
+    },
+    {
+      "id": "ch-3",
+      "title": "Book III",
+      "wordCount": 13877
+    },
+    {
+      "id": "ch-4",
+      "title": "Book IV",
+      "wordCount": 11467
+    },
+    {
+      "id": "ch-5",
+      "title": "Book V",
+      "wordCount": 14009
+    },
+    {
+      "id": "ch-6",
+      "title": "Book VI",
+      "wordCount": 11881
+    },
+    {
+      "id": "ch-7",
+      "title": "Book VII",
+      "wordCount": 11481
+    },
+    {
+      "id": "ch-8",
+      "title": "Book VIII",
+      "wordCount": 11199
+    },
+    {
+      "id": "ch-9",
+      "title": "Book IX",
+      "wordCount": 8962
+    },
+    {
+      "id": "ch-10",
+      "title": "Book X",
+      "wordCount": 11688
     }
   ]
 }

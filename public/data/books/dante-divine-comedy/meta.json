@@ -17,18 +17,503 @@
   "chapters": [
     {
       "id": "ch-1",
-      "title": "Inferno1",
-      "wordCount": 38226
+      "title": "Inferno — Canto I",
+      "wordCount": 1116
     },
     {
       "id": "ch-2",
-      "title": "Paradiso",
-      "wordCount": 37214
+      "title": "Inferno — Canto II",
+      "wordCount": 1140
     },
     {
       "id": "ch-3",
-      "title": "Purgatorio",
-      "wordCount": 37999
+      "title": "Inferno — Canto III",
+      "wordCount": 1072
+    },
+    {
+      "id": "ch-4",
+      "title": "Inferno — Canto IV",
+      "wordCount": 1172
+    },
+    {
+      "id": "ch-5",
+      "title": "Inferno — Canto V",
+      "wordCount": 1135
+    },
+    {
+      "id": "ch-6",
+      "title": "Inferno — Canto VI",
+      "wordCount": 923
+    },
+    {
+      "id": "ch-7",
+      "title": "Inferno — Canto VII",
+      "wordCount": 1033
+    },
+    {
+      "id": "ch-8",
+      "title": "Inferno — Canto VIII",
+      "wordCount": 1055
+    },
+    {
+      "id": "ch-9",
+      "title": "Inferno — Canto IX",
+      "wordCount": 1051
+    },
+    {
+      "id": "ch-10",
+      "title": "Inferno — Canto X",
+      "wordCount": 1089
+    },
+    {
+      "id": "ch-11",
+      "title": "Inferno — Canto XI",
+      "wordCount": 873
+    },
+    {
+      "id": "ch-12",
+      "title": "Inferno — Canto XII",
+      "wordCount": 1117
+    },
+    {
+      "id": "ch-13",
+      "title": "Inferno — Canto XIII",
+      "wordCount": 1237
+    },
+    {
+      "id": "ch-14",
+      "title": "Inferno — Canto XIV",
+      "wordCount": 1167
+    },
+    {
+      "id": "ch-15",
+      "title": "Inferno — Canto XV",
+      "wordCount": 1015
+    },
+    {
+      "id": "ch-16",
+      "title": "Inferno — Canto XVI",
+      "wordCount": 1087
+    },
+    {
+      "id": "ch-17",
+      "title": "Inferno — Canto XVII",
+      "wordCount": 1097
+    },
+    {
+      "id": "ch-18",
+      "title": "Inferno — Canto XVIII",
+      "wordCount": 1100
+    },
+    {
+      "id": "ch-19",
+      "title": "Inferno — Canto XIX",
+      "wordCount": 1096
+    },
+    {
+      "id": "ch-20",
+      "title": "Inferno — Canto XX",
+      "wordCount": 1021
+    },
+    {
+      "id": "ch-21",
+      "title": "Inferno — Canto XXI",
+      "wordCount": 1126
+    },
+    {
+      "id": "ch-22",
+      "title": "Inferno — Canto XXII",
+      "wordCount": 1193
+    },
+    {
+      "id": "ch-23",
+      "title": "Inferno — Canto XXIII",
+      "wordCount": 1200
+    },
+    {
+      "id": "ch-24",
+      "title": "Inferno — Canto XXIV",
+      "wordCount": 1215
+    },
+    {
+      "id": "ch-25",
+      "title": "Inferno — Canto XXV",
+      "wordCount": 1214
+    },
+    {
+      "id": "ch-26",
+      "title": "Inferno — Canto XXVI",
+      "wordCount": 1149
+    },
+    {
+      "id": "ch-27",
+      "title": "Inferno — Canto XXVII",
+      "wordCount": 1085
+    },
+    {
+      "id": "ch-28",
+      "title": "Inferno — Canto XXVIII",
+      "wordCount": 1135
+    },
+    {
+      "id": "ch-29",
+      "title": "Inferno — Canto XXIX",
+      "wordCount": 1094
+    },
+    {
+      "id": "ch-30",
+      "title": "Inferno — Canto XXX",
+      "wordCount": 1217
+    },
+    {
+      "id": "ch-31",
+      "title": "Inferno — Canto XXXI",
+      "wordCount": 1162
+    },
+    {
+      "id": "ch-32",
+      "title": "Inferno — Canto XXXII",
+      "wordCount": 1173
+    },
+    {
+      "id": "ch-33",
+      "title": "Inferno — Canto XXXIII",
+      "wordCount": 1308
+    },
+    {
+      "id": "ch-34",
+      "title": "Inferno — Canto XXXIV",
+      "wordCount": 1155
+    },
+    {
+      "id": "ch-35",
+      "title": "Purgatorio — Canto I",
+      "wordCount": 1099
+    },
+    {
+      "id": "ch-36",
+      "title": "Purgatorio — Canto II",
+      "wordCount": 1054
+    },
+    {
+      "id": "ch-37",
+      "title": "Purgatorio — Canto III",
+      "wordCount": 1171
+    },
+    {
+      "id": "ch-38",
+      "title": "Purgatorio — Canto IV",
+      "wordCount": 1132
+    },
+    {
+      "id": "ch-39",
+      "title": "Purgatorio — Canto V",
+      "wordCount": 1115
+    },
+    {
+      "id": "ch-40",
+      "title": "Purgatorio — Canto VI",
+      "wordCount": 1172
+    },
+    {
+      "id": "ch-41",
+      "title": "Purgatorio — Canto VII",
+      "wordCount": 1083
+    },
+    {
+      "id": "ch-42",
+      "title": "Purgatorio — Canto VIII",
+      "wordCount": 1134
+    },
+    {
+      "id": "ch-43",
+      "title": "Purgatorio — Canto IX",
+      "wordCount": 1159
+    },
+    {
+      "id": "ch-44",
+      "title": "Purgatorio — Canto X",
+      "wordCount": 1104
+    },
+    {
+      "id": "ch-45",
+      "title": "Purgatorio — Canto XI",
+      "wordCount": 1150
+    },
+    {
+      "id": "ch-46",
+      "title": "Purgatorio — Canto XII",
+      "wordCount": 1068
+    },
+    {
+      "id": "ch-47",
+      "title": "Purgatorio — Canto XIII",
+      "wordCount": 1257
+    },
+    {
+      "id": "ch-48",
+      "title": "Purgatorio — Canto XIV",
+      "wordCount": 1192
+    },
+    {
+      "id": "ch-49",
+      "title": "Purgatorio — Canto XV",
+      "wordCount": 1150
+    },
+    {
+      "id": "ch-50",
+      "title": "Purgatorio — Canto XVI",
+      "wordCount": 1185
+    },
+    {
+      "id": "ch-51",
+      "title": "Purgatorio — Canto XVII",
+      "wordCount": 1104
+    },
+    {
+      "id": "ch-52",
+      "title": "Purgatorio — Canto XVIII",
+      "wordCount": 1124
+    },
+    {
+      "id": "ch-53",
+      "title": "Purgatorio — Canto XIX",
+      "wordCount": 1177
+    },
+    {
+      "id": "ch-54",
+      "title": "Purgatorio — Canto XX",
+      "wordCount": 1170
+    },
+    {
+      "id": "ch-55",
+      "title": "Purgatorio — Canto XXI",
+      "wordCount": 1113
+    },
+    {
+      "id": "ch-56",
+      "title": "Purgatorio — Canto XXII",
+      "wordCount": 1163
+    },
+    {
+      "id": "ch-57",
+      "title": "Purgatorio — Canto XXIII",
+      "wordCount": 1066
+    },
+    {
+      "id": "ch-58",
+      "title": "Purgatorio — Canto XXIV",
+      "wordCount": 1239
+    },
+    {
+      "id": "ch-59",
+      "title": "Purgatorio — Canto XXV",
+      "wordCount": 1113
+    },
+    {
+      "id": "ch-60",
+      "title": "Purgatorio — Canto XXVI",
+      "wordCount": 1171
+    },
+    {
+      "id": "ch-61",
+      "title": "Purgatorio — Canto XXVII",
+      "wordCount": 1133
+    },
+    {
+      "id": "ch-62",
+      "title": "Purgatorio — Canto XXVIII",
+      "wordCount": 1153
+    },
+    {
+      "id": "ch-63",
+      "title": "Purgatorio — Canto XXIX",
+      "wordCount": 1183
+    },
+    {
+      "id": "ch-64",
+      "title": "Purgatorio — Canto XXX",
+      "wordCount": 1104
+    },
+    {
+      "id": "ch-65",
+      "title": "Purgatorio — Canto XXXI",
+      "wordCount": 1155
+    },
+    {
+      "id": "ch-66",
+      "title": "Purgatorio — Canto XXXII",
+      "wordCount": 1250
+    },
+    {
+      "id": "ch-67",
+      "title": "Purgatorio — Canto XXXIII",
+      "wordCount": 1139
+    },
+    {
+      "id": "ch-68",
+      "title": "Paradiso — Canto I",
+      "wordCount": 1093
+    },
+    {
+      "id": "ch-69",
+      "title": "Paradiso — Canto II",
+      "wordCount": 1150
+    },
+    {
+      "id": "ch-70",
+      "title": "Paradiso — Canto III",
+      "wordCount": 1029
+    },
+    {
+      "id": "ch-71",
+      "title": "Paradiso — Canto IV",
+      "wordCount": 1093
+    },
+    {
+      "id": "ch-72",
+      "title": "Paradiso — Canto V",
+      "wordCount": 1114
+    },
+    {
+      "id": "ch-73",
+      "title": "Paradiso — Canto VI",
+      "wordCount": 1100
+    },
+    {
+      "id": "ch-74",
+      "title": "Paradiso — Canto VII",
+      "wordCount": 1125
+    },
+    {
+      "id": "ch-75",
+      "title": "Paradiso — Canto VIII",
+      "wordCount": 1168
+    },
+    {
+      "id": "ch-76",
+      "title": "Paradiso — Canto IX",
+      "wordCount": 1095
+    },
+    {
+      "id": "ch-77",
+      "title": "Paradiso — Canto X",
+      "wordCount": 1168
+    },
+    {
+      "id": "ch-78",
+      "title": "Paradiso — Canto XI",
+      "wordCount": 1058
+    },
+    {
+      "id": "ch-79",
+      "title": "Paradiso — Canto XII",
+      "wordCount": 1096
+    },
+    {
+      "id": "ch-80",
+      "title": "Paradiso — Canto XIII",
+      "wordCount": 1123
+    },
+    {
+      "id": "ch-81",
+      "title": "Paradiso — Canto XIV",
+      "wordCount": 1086
+    },
+    {
+      "id": "ch-82",
+      "title": "Paradiso — Canto XV",
+      "wordCount": 1137
+    },
+    {
+      "id": "ch-83",
+      "title": "Paradiso — Canto XVI",
+      "wordCount": 1165
+    },
+    {
+      "id": "ch-84",
+      "title": "Paradiso — Canto XVII",
+      "wordCount": 1120
+    },
+    {
+      "id": "ch-85",
+      "title": "Paradiso — Canto XVIII",
+      "wordCount": 1058
+    },
+    {
+      "id": "ch-86",
+      "title": "Paradiso — Canto XIX",
+      "wordCount": 1155
+    },
+    {
+      "id": "ch-87",
+      "title": "Paradiso — Canto XX",
+      "wordCount": 1151
+    },
+    {
+      "id": "ch-88",
+      "title": "Paradiso — Canto XXI",
+      "wordCount": 1129
+    },
+    {
+      "id": "ch-89",
+      "title": "Paradiso — Canto XXII",
+      "wordCount": 1235
+    },
+    {
+      "id": "ch-90",
+      "title": "Paradiso — Canto XXIII",
+      "wordCount": 1060
+    },
+    {
+      "id": "ch-91",
+      "title": "Paradiso — Canto XXIV",
+      "wordCount": 1184
+    },
+    {
+      "id": "ch-92",
+      "title": "Paradiso — Canto XXV",
+      "wordCount": 1085
+    },
+    {
+      "id": "ch-93",
+      "title": "Paradiso — Canto XXVI",
+      "wordCount": 1123
+    },
+    {
+      "id": "ch-94",
+      "title": "Paradiso — Canto XXVII",
+      "wordCount": 1160
+    },
+    {
+      "id": "ch-95",
+      "title": "Paradiso — Canto XXVIII",
+      "wordCount": 1071
+    },
+    {
+      "id": "ch-96",
+      "title": "Paradiso — Canto XXIX",
+      "wordCount": 1129
+    },
+    {
+      "id": "ch-97",
+      "title": "Paradiso — Canto XXX",
+      "wordCount": 1171
+    },
+    {
+      "id": "ch-98",
+      "title": "Paradiso — Canto XXXI",
+      "wordCount": 1102
+    },
+    {
+      "id": "ch-99",
+      "title": "Paradiso — Canto XXXII",
+      "wordCount": 1148
+    },
+    {
+      "id": "ch-100",
+      "title": "Paradiso — Canto XXXIII",
+      "wordCount": 1122
     }
   ]
 }

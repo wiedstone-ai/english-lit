@@ -84,17 +84,29 @@ def analyze_paragraphs(paragraphs: list[str]):
     return ch_words, ch_lemmas
 
 
-def parse_standard_ebooks_xhtml(path: Path) -> tuple[str, list[str]]:
+def parse_standard_ebooks_xhtml(path: Path, book_id: str = "") -> tuple[str, list[str], dict | None]:
     tree = ET.parse(path)
     root = tree.getroot()
     title = ""
     paragraphs = []
+    illustration = None
     for elem in root.iter():
         tag = elem.tag.split("}")[-1]
         if not title and tag in ("h1", "h2", "h3"):
             t = re.sub(r"\s+", " ", "".join(elem.itertext())).strip()
             if t:
                 title = t
+        if tag == "img" and illustration is None and book_id:
+            src = elem.attrib.get("src", "")
+            if src:
+                fname = Path(src).name
+                img_path = ROOT / "public" / "images" / book_id / fname
+                if img_path.exists():
+                    alt = re.sub(r"\s+", " ", elem.attrib.get("alt", "")).strip()
+                    illustration = {
+                        "src": f"images/{book_id}/{fname}",
+                        "caption": alt or f"Ilustrasi dari {title or path.stem}",
+                    }
         if tag in ("p", "blockquote"):
             if tag == "blockquote" and any(c.tag.split("}")[-1] == "p" for c in elem):
                 continue
@@ -103,7 +115,36 @@ def parse_standard_ebooks_xhtml(path: Path) -> tuple[str, list[str]]:
                 paragraphs.append(text)
     if not title:
         title = path.stem.replace("-", " ").title()
-    return title, paragraphs
+    return title, paragraphs, illustration
+
+
+def parse_split_sections(path: Path, split_tag: str, prefix: str = "") -> list[dict]:
+    """Split a large XHTML file (e.g. Plato's Republic or Dante's Divine Comedy) by heading tag."""
+    tree = ET.parse(path)
+    root = tree.getroot()
+    sections = []
+    current_title = None
+    current_paras: list[str] = []
+
+    for elem in root.iter():
+        tag = elem.tag.split("}")[-1]
+        if tag == split_tag:
+            heading = re.sub(r"\s+", " ", "".join(elem.itertext())).strip()
+            if heading:
+                if current_title and current_paras:
+                    sections.append({"title": current_title, "paragraphs": current_paras})
+                current_title = f"{prefix}{heading}" if prefix else heading
+                current_paras = []
+        elif current_title and tag in ("p", "blockquote"):
+            if tag == "blockquote" and any(c.tag.split("}")[-1] == "p" for c in elem):
+                continue
+            text = re.sub(r"\s+", " ", "".join(elem.itertext())).strip()
+            if text:
+                current_paras.append(text)
+
+    if current_title and current_paras:
+        sections.append({"title": current_title, "paragraphs": current_paras})
+    return sections
 
 
 def load_raw_book_chapters(book_id: str) -> list[dict]:
@@ -113,19 +154,50 @@ def load_raw_book_chapters(book_id: str) -> list[dict]:
         return []
     files = json.loads(order_file.read_text(encoding="utf-8"))
     chapters = []
+
+    if book_id == "plato-republic":
+        fpath = book_raw / "republic.xhtml"
+        if fpath.exists():
+            secs = parse_split_sections(fpath, "h4")
+            for idx, sec in enumerate(secs, start=1):
+                chapters.append({
+                    "id": f"ch-{idx}",
+                    "title": sec["title"],
+                    "paragraphs": sec["paragraphs"],
+                })
+        return chapters
+
+    if book_id == "dante-divine-comedy":
+        idx_counter = 1
+        for part_file, part_label in [("inferno.xhtml", "Inferno — "), ("purgatorio.xhtml", "Purgatorio — "), ("paradiso.xhtml", "Paradiso — ")]:
+            fpath = book_raw / part_file
+            if fpath.exists():
+                secs = parse_split_sections(fpath, "h3", prefix=part_label)
+                for sec in secs:
+                    chapters.append({
+                        "id": f"ch-{idx_counter}",
+                        "title": sec["title"],
+                        "paragraphs": sec["paragraphs"],
+                    })
+                    idx_counter += 1
+        return chapters
+
     for idx, fname in enumerate(files, start=1):
         fpath = book_raw / fname
         if not fpath.exists():
             continue
         if fname.endswith(".xhtml"):
-            title, paras = parse_standard_ebooks_xhtml(fpath)
+            title, paras, illust = parse_standard_ebooks_xhtml(fpath, book_id=book_id)
             if not paras:
                 continue
-            chapters.append({
+            ch_obj = {
                 "id": f"ch-{idx}",
                 "title": title,
                 "paragraphs": paras,
-            })
+            }
+            if illust:
+                ch_obj["illustration"] = illust
+            chapters.append(ch_obj)
         elif fname.endswith(".json"):
             data = json.loads(fpath.read_text(encoding="utf-8"))
             paras = data.get("paragraphs", [])
@@ -155,7 +227,7 @@ def load_frankenstein_chapters():
         p = RAW_DIR / "frankenstein" / f"letter-{i}.xhtml"
         if p.exists():
             ch_id = f"letter-{i}"
-            _, paras = parse_standard_ebooks_xhtml(p)
+            _, paras, _ = parse_standard_ebooks_xhtml(p)
             chapters.append({
                 "id": ch_id,
                 "title": f"Letter {i}",
@@ -166,7 +238,7 @@ def load_frankenstein_chapters():
         p = RAW_DIR / "frankenstein" / f"chapter-{i}.xhtml"
         if p.exists():
             ch_id = f"chapter-{i}"
-            _, paras = parse_standard_ebooks_xhtml(p)
+            _, paras, _ = parse_standard_ebooks_xhtml(p)
             chapters.append({
                 "id": ch_id,
                 "title": f"Chapter {i}",
@@ -180,7 +252,7 @@ def load_telltale_heart():
     p = RAW_DIR / "poe" / "the-telltale-heart.xhtml"
     if not p.exists():
         return []
-    _, paras = parse_standard_ebooks_xhtml(p)
+    _, paras, _ = parse_standard_ebooks_xhtml(p)
     return [{
         "id": "story-1",
         "title": "The Tell-Tale Heart (Unabridged)",
@@ -410,13 +482,11 @@ for bid, title, author, cefr, ibt, itp, pages, est_time, color, cat, canon, desc
     chapters = load_raw_book_chapters(bid)
     if chapters:
         art = ILLUST_MANIFEST.get(bid, {})
-        if art.get("cover") and len(chapters) >= 1:
+        if art.get("cover") and len(chapters) >= 1 and not chapters[0].get("illustration"):
             chapters[0]["illustration"] = art["cover"]
         if art.get("interior"):
             target_idx = 1 if len(chapters) > 1 else 0
-            if target_idx == 0 and chapters[0].get("illustration"):
-                pass
-            else:
+            if not chapters[target_idx].get("illustration"):
                 chapters[target_idx]["illustration"] = art["interior"]
 
         FICTION_CATS = ("Sastra & Epik", "Sastra & Drama", "Sastra & Novel")
