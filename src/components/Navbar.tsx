@@ -38,11 +38,13 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
       <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-3">
           <a href={`${base}index.html`} className="flex items-center gap-2.5 text-slate-900">
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-white font-serif-reader font-bold text-lg">
-              E
+            <div className="flex h-9 min-w-[2.5rem] px-1.5 items-center justify-center rounded-lg bg-slate-900 text-amber-300 font-classic-brand font-bold text-base shadow-sm">
+              EL
             </div>
             <div>
-              <span className="font-bold tracking-tight text-lg">English Literature</span>
+              <span className="font-classic-brand font-bold text-lg sm:text-xl text-slate-900">
+                English Literature
+              </span>
               <span className="hidden lg:inline-block ml-2 rounded-full bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
                 Graded Classics
               </span>
@@ -57,12 +59,12 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
                   key={page}
                   href={href}
                   className={`rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium transition-colors ${active
-                      ? isUnabridged
-                        ? 'bg-rose-700 text-white'
-                        : 'bg-slate-900 text-white'
-                      : isUnabridged
-                        ? 'text-rose-700 hover:bg-rose-50'
-                        : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+                    ? isUnabridged
+                      ? 'bg-rose-700 text-white'
+                      : 'bg-slate-900 text-white'
+                    : isUnabridged
+                      ? 'text-rose-700 hover:bg-rose-50'
+                      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
                     }`}
                 >
                   {page === 'home' && <Library className="inline h-3.5 w-3.5 mr-1 -mt-0.5" />}
@@ -76,8 +78,8 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
             <a
               href={`${base}vocab.html`}
               className={`flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium transition-colors ${currentPage === 'vocab'
-                  ? 'bg-slate-900 text-white'
-                  : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+                ? 'bg-slate-900 text-white'
+                : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
                 }`}
             >
               <BookOpen className="h-3.5 w-3.5" />
@@ -87,8 +89,8 @@ export const Navbar: React.FC<{ currentPage: PageKind }> = ({ currentPage }) => 
             <a
               href={`${base}review.html`}
               className={`flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-medium transition-colors ${currentPage === 'review'
-                  ? 'bg-slate-900 text-white'
-                  : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
+                ? 'bg-slate-900 text-white'
+                : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
                 }`}
             >
               <Layers className="h-3.5 w-3.5" />

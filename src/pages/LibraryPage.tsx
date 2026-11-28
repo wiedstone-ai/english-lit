@@ -262,29 +262,49 @@ export const LibraryPage: React.FC<LibraryPageProps> = ({ mode, level }) => {
 
     return (
       <main className="mx-auto max-w-5xl px-4 py-8">
-        <section className="mb-8 rounded-2xl bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 p-6 sm:p-8 text-white shadow-sm">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <section className="relative mb-8 overflow-hidden rounded-2xl bg-slate-950 p-6 sm:p-8 text-white shadow-lg border border-amber-500/20">
+          <img
+            src={`${base}images/hero-library.jpg`}
+            alt="Grand Citadel of Books Library"
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-55"
+          />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-slate-950/95 via-slate-900/82 to-slate-950/70" />
+          <div className="relative z-10 flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-xl">
-              <div className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-amber-300 mb-3">
+              <div className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 px-3 py-1 text-xs font-medium text-amber-300 mb-3">
                 <Sparkles className="h-3.5 w-3.5" />
                 Graded Classic Readings (Public Domain)
               </div>
               <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
                 Master Vocabulary Through Classic English Literature
               </h1>
-              <p className="mt-2 text-sm sm:text-base text-slate-300 leading-relaxed">
+              <p className="mt-2 text-sm sm:text-base text-slate-200 leading-relaxed">
                 Each reading level has its own dedicated page for easy selection, alongside
                 dedicated <strong>Unabridged</strong> collections for full-text classics.
               </p>
             </div>
-            <div className="flex gap-3 sm:flex-col sm:text-right shrink-0">
-              <div className="rounded-xl bg-white/10 px-4 py-2.5">
-                <div className="text-xs text-slate-300">Words Known</div>
-                <div className="text-xl font-bold text-emerald-300">{knownTotal}</div>
+            <div className="flex flex-wrap items-center gap-4 shrink-0">
+              <div className="hidden sm:flex flex-col items-center">
+                <div className="h-28 w-24 overflow-hidden rounded-xl border-2 border-amber-300/60 bg-slate-900 shadow-xl ring-4 ring-amber-400/10">
+                  <img
+                    src={`${base}images/hero-owl.jpg`}
+                    alt="Owl of Wisdom"
+                    className="h-full w-full object-cover object-top"
+                  />
+                </div>
+                <span className="mt-1.5 text-[10px] font-semibold uppercase tracking-wider text-amber-200/90">
+                  Wisdom &amp; Citadel
+                </span>
               </div>
-              <div className="rounded-xl bg-white/10 px-4 py-2.5">
-                <div className="text-xs text-slate-300">Currently Learning</div>
-                <div className="text-xl font-bold text-amber-300">{learningTotal}</div>
+              <div className="flex gap-3 sm:flex-col sm:text-right">
+                <div className="rounded-xl bg-slate-900/80 backdrop-blur-sm border border-white/15 px-4 py-2.5">
+                  <div className="text-xs text-slate-300">Words Known</div>
+                  <div className="text-xl font-bold text-emerald-300">{knownTotal}</div>
+                </div>
+                <div className="rounded-xl bg-slate-900/80 backdrop-blur-sm border border-white/15 px-4 py-2.5">
+                  <div className="text-xs text-slate-300">Currently Learning</div>
+                  <div className="text-xl font-bold text-amber-300">{learningTotal}</div>
+                </div>
               </div>
             </div>
           </div>
